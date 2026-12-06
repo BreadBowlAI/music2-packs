@@ -1,0 +1,430 @@
+# Made by `m2 pack import-sfz` from bassoon-short.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Bassoon (short)"
+category = "Woodwinds"
+description = "A bassoon playing short notes (staccato): bouncy, comic."
+tags = ["orchestra", "woodwinds", "bassoon", "reed", "bass", "short", "staccato"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -1.5
+release = 0.2
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A#1-v2-1.wav"
+root = 34
+keys = [32, 35]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -7.37
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A#1-v2-2.wav"
+root = 34
+keys = [32, 35]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -7.66
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A#1-v2-1.wav"
+root = 34
+keys = [32, 35]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -7.37
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A#1-v2-2.wav"
+root = 34
+keys = [32, 35]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -7.66
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D2-v2-1.wav"
+root = 38
+keys = [36, 39]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -9.93
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D2-v2-2.wav"
+root = 38
+keys = [36, 39]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -8.82
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D2-v2-1.wav"
+root = 38
+keys = [36, 39]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -9.93
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D2-v2-2.wav"
+root = 38
+keys = [36, 39]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.82
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-F2-v1-1.wav"
+root = 41
+keys = [40, 42]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -11.95
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-F2-v1-2.wav"
+root = 41
+keys = [40, 42]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -12.58
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-F2-v2-1.wav"
+root = 41
+keys = [40, 42]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -8.82
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-F2-v2-2.wav"
+root = 41
+keys = [40, 42]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.77
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A2-v1-1.wav"
+root = 45
+keys = [43, 46]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -11.65
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A2-v1-2.wav"
+root = 45
+keys = [43, 46]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -9.8
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A2-v2-1.wav"
+root = 45
+keys = [43, 46]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -7.57
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A2-v2-2.wav"
+root = 45
+keys = [43, 46]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.38
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C3-v1-1.wav"
+root = 48
+keys = [47, 49]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -13.65
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C3-v1-2.wav"
+root = 48
+keys = [47, 49]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -14.28
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C3-v2-1.wav"
+root = 48
+keys = [47, 49]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -9.39
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C3-v2-2.wav"
+root = 48
+keys = [47, 49]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -9.28
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D#3-v2-1.wav"
+root = 51
+keys = [50, 51]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -7.81
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D#3-v2-2.wav"
+root = 51
+keys = [50, 51]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -8.11
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D#3-v2-1.wav"
+root = 51
+keys = [50, 51]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -7.81
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-D#3-v2-2.wav"
+root = 51
+keys = [50, 51]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.11
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E3-v1-1.wav"
+root = 52
+keys = [52, 53]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -11.35
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E3-v1-2.wav"
+root = 52
+keys = [52, 53]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -11.3
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E3-v2-1.wav"
+root = 52
+keys = [52, 53]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -8.25
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E3-v2-2.wav"
+root = 52
+keys = [52, 53]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.3
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G3-v1-1.wav"
+root = 55
+keys = [54, 55]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -12.6
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G3-v1-2.wav"
+root = 55
+keys = [54, 55]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -13.4
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G3-v2-1.wav"
+root = 55
+keys = [54, 55]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -11.42
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G3-v2-2.wav"
+root = 55
+keys = [54, 55]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -10.74
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A3-v1-1.wav"
+root = 57
+keys = [56, 58]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -11.82
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A3-v1-2.wav"
+root = 57
+keys = [56, 58]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -10.69
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A3-v2-1.wav"
+root = 57
+keys = [56, 58]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -10.14
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-A3-v2-2.wav"
+root = 57
+keys = [56, 58]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.3
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C4-v1-1.wav"
+root = 60
+keys = [59, 61]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -12.15
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C4-v1-2.wav"
+root = 60
+keys = [59, 61]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -14.57
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C4-v2-1.wav"
+root = 60
+keys = [59, 61]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -8.6
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C4-v2-2.wav"
+root = 60
+keys = [59, 61]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -7.34
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E4-v1-1.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -13.94
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E4-v1-2.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -14.64
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E4-v2-1.wav"
+root = 64
+keys = [62, 65]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -11.08
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-E4-v2-2.wav"
+root = 64
+keys = [62, 65]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -11.18
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G4-v1-1.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -12.05
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G4-v1-2.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -12.35
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G4-v2-1.wav"
+root = 67
+keys = [66, 69]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -9.72
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-G4-v2-2.wav"
+root = 67
+keys = [66, 69]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.75
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C5-v1-1.wav"
+root = 72
+keys = [70, 74]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -12.25
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C5-v1-2.wav"
+root = 72
+keys = [70, 74]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -13.4
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C5-v2-1.wav"
+root = 72
+keys = [70, 74]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -9.87
+
+[[region]]
+file = "samples/bassoon-short/bassoon-short-C5-v2-2.wav"
+root = 72
+keys = [70, 74]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -8.91

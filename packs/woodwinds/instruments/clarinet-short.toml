@@ -1,0 +1,596 @@
+# Made by `m2 pack import-sfz` from clarinet-short.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Clarinet (short)"
+category = "Woodwinds"
+description = "A clarinet playing short notes (staccato)."
+tags = ["orchestra", "woodwinds", "clarinet", "reed", "short", "staccato"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 2
+release = 0.2
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v1-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 7
+volume = -16.83
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v1-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 11
+volume = -18.64
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v2-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 7
+volume = -14.98
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v2-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 25
+volume = -12.6
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v3-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 13
+volume = -7.82
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D3-v3-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = 11
+volume = -8.36
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F3-v1-1.wav"
+root = 53
+keys = [52, 53]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = -28
+volume = -23.99
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F3-v1-2.wav"
+root = 53
+keys = [52, 53]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -21
+volume = -20.63
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F3-v2-1.wav"
+root = 53
+keys = [52, 53]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 12
+volume = -13.71
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F3-v2-2.wav"
+root = 53
+keys = [52, 53]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -13.55
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F3-v3-1.wav"
+root = 53
+keys = [52, 53]
+velocity = [85, 127]
+volume = -10.14
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F#3-v3-2.wav"
+root = 54
+keys = [54, 55]
+velocity = [1, 42]
+volume = -9.07
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F#3-v3-2.wav"
+root = 54
+keys = [54, 55]
+velocity = [43, 84]
+volume = -9.07
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F#3-v3-2.wav"
+root = 54
+keys = [54, 55]
+velocity = [85, 127]
+volume = -9.07
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v1-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 12
+volume = -23.29
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v1-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 15
+volume = -23.71
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v2-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 19
+volume = -15.45
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v2-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 38
+volume = -15.88
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v3-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -9.67
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#3-v3-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -10.53
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v1-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 33
+volume = -19.76
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v1-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 13
+volume = -20.25
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v2-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 31
+volume = -13.58
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v2-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 30
+volume = -14.48
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v3-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 10
+volume = -8.27
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D4-v3-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = 15
+volume = -9.65
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v1-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 18
+volume = -21.92
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v1-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 21
+volume = -22.56
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v2-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 26
+volume = -16.89
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v2-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 6
+volume = -18.06
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v3-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 29
+volume = -12.09
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F4-v3-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -9.49
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v1-1.wav"
+root = 70
+keys = [68, 71]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = -12
+volume = -22.77
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v1-2.wav"
+root = 70
+keys = [68, 71]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -11
+volume = -21.45
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v2-1.wav"
+root = 70
+keys = [68, 71]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 6
+volume = -12.4
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v2-2.wav"
+root = 70
+keys = [68, 71]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -14.56
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v3-1.wav"
+root = 70
+keys = [68, 71]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -9.29
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#4-v3-2.wav"
+root = 70
+keys = [68, 71]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -8.2
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v1-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -19.25
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v1-2.wav"
+root = 74
+keys = [72, 75]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 12
+volume = -19.72
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v2-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 19
+volume = -15.79
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v2-2.wav"
+root = 74
+keys = [72, 75]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 17
+volume = -11.63
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v3-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 16
+volume = -8.08
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D5-v3-2.wav"
+root = 74
+keys = [72, 75]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = 9
+volume = -6.86
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v1-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 28
+volume = -18.86
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v1-2.wav"
+root = 77
+keys = [76, 79]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 31
+volume = -16.91
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v2-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 19
+volume = -10.58
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v2-2.wav"
+root = 77
+keys = [76, 79]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 21
+volume = -12.45
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v3-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 16
+volume = -6.68
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F5-v3-2.wav"
+root = 77
+keys = [76, 79]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -4.95
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v1-1.wav"
+root = 82
+keys = [80, 83]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -20.83
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v1-2.wav"
+root = 82
+keys = [80, 83]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 25
+volume = -16.03
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v2-1.wav"
+root = 82
+keys = [80, 83]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -13.13
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v2-2.wav"
+root = 82
+keys = [80, 83]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 6
+volume = -13.48
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v3-1.wav"
+root = 82
+keys = [80, 83]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = -6
+volume = -7.72
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-A#5-v3-2.wav"
+root = 82
+keys = [80, 83]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = -6
+volume = -7.14
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v2-1.wav"
+root = 86
+keys = [84, 87]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -13.67
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v2-2.wav"
+root = 86
+keys = [84, 87]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -12.89
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v2-1.wav"
+root = 86
+keys = [84, 87]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -13.67
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v2-2.wav"
+root = 86
+keys = [84, 87]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -12.89
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v3-1.wav"
+root = 86
+keys = [84, 87]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -8.44
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-D6-v3-2.wav"
+root = 86
+keys = [84, 87]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -8.75
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v1-1.wav"
+root = 89
+keys = [88, 91]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -19.5
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v1-2.wav"
+root = 89
+keys = [88, 91]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -17.89
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v2-1.wav"
+root = 89
+keys = [88, 91]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -16.75
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v2-2.wav"
+root = 89
+keys = [88, 91]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = -6
+volume = -14.14
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v3-1.wav"
+root = 89
+keys = [88, 91]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -8.18
+
+[[region]]
+file = "samples/clarinet-short/clarinet-short-F6-v3-2.wav"
+root = 89
+keys = [88, 91]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -8.14

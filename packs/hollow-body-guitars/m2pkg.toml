@@ -1,0 +1,12 @@
+[package]
+name = "@m2/hollow-body-guitars"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Karoryfer Samples' Black and Green Guitars: a Gretsch and a H\u00f6fner hollow-body, picked clean and muted (CC0)"
+authors = ["Karoryfer Samples (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["guitar", "pluck", "clean", "jazz", "acoustic", "warm"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

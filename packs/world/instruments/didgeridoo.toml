@@ -1,0 +1,38 @@
+# Made by `m2 pack import-sfz` from didgeridoo.sfz.
+# Set by hand: the drones loop while held and fade in 0.4 s when let go; its three recordings
+# take turns.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Didgeridoo"
+category = "World"
+description = "A didgeridoo drone: hold a key for the drone, three breathing patterns taking turns; its own note is C#2"
+tags = ["texture", "woodwind", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -2
+release = 0.4
+velocity = 0.6
+voices = 4
+turns = "key"
+
+[[region]]
+file = "samples/didgeridoo/Didgeridoo1_Sus2_Main.wav"
+root = 37
+keys = [32, 42]
+round_robin = [1, 3]
+loop = [31597, 189685]
+
+[[region]]
+file = "samples/didgeridoo/Didgeridoo1_Sus3_Main.wav"
+root = 37
+keys = [32, 42]
+round_robin = [2, 3]
+loop = [81426, 230393]
+tune = 10
+
+[[region]]
+file = "samples/didgeridoo/Didgeridoo1_Sus8_Main.wav"
+root = 37
+keys = [32, 42]
+round_robin = [3, 3]
+loop = [105480, 262054]
+tune = -49

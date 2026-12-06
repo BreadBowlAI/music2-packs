@@ -1,0 +1,13 @@
+{
+ "banjo": -1.0,
+ "bass-guitar": -2.5,
+ "bright-bass": -1.5,
+ "electric-guitar": -10.0,
+ "nylon-guitar": -2.5,
+ "pick-bass": -6.0,
+ "sitar": -6.0,
+ "steel-guitar": -6.0,
+ "twelve-string-guitar": -7.5,
+ "ukulele": -7.0,
+ "upright-bass": -2.5
+}

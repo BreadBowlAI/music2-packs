@@ -1,0 +1,12 @@
+[package]
+name = "@m2/grand-piano"
+version = "0.1.0"
+license = "CC-BY-3.0"
+description = "A recorded grand piano: Salamander Grand Piano V3, lite (CC-BY 3.0)"
+authors = ["Alexander Holm (recordings)", "Markus Fiedler (retuning)", "kinwie (SFZ)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["piano", "keys", "acoustic", "classical"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

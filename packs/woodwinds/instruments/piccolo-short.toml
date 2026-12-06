@@ -1,0 +1,45 @@
+# Made by `m2 pack import-sfz` from piccolo-short.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Piccolo (short)"
+category = "Woodwinds"
+description = "A piccolo playing short notes (staccato)."
+tags = ["orchestra", "woodwinds", "piccolo", "flute", "short", "staccato"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -2.5
+release = 0.2
+velocity = 0.8
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/piccolo-short/piccolo-short-A#5-v1-1.wav"
+root = 82
+keys = [80, 86]
+volume = -13.11
+
+[[region]]
+file = "samples/piccolo-short/piccolo-short-G6-v1-1.wav"
+root = 91
+keys = [87, 92]
+volume = -11.17
+
+[[region]]
+file = "samples/piccolo-short/piccolo-short-A#6-v1-1.wav"
+root = 94
+keys = [93, 98]
+volume = -9.38
+
+[[region]]
+file = "samples/piccolo-short/piccolo-short-G7-v1-1.wav"
+root = 103
+keys = [99, 104]
+volume = -10.95
+
+[[region]]
+file = "samples/piccolo-short/piccolo-short-A#7-v1-1.wav"
+root = 106
+keys = [105, 108]
+tune = -11
+volume = -3.8

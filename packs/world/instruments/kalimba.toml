@@ -1,0 +1,180 @@
+# Made by `m2 pack import-sfz` from kalimba.sfz.
+# Set by hand: a tine rings until it stops, whatever the key does (one-shot); one layer, so
+# velocity sets most of the level.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Kalimba"
+category = "World"
+description = "A Tanzanian kalimba (thumb piano): 27 metal tines, soft bell-like plucks that ring"
+tags = ["pluck", "world", "bells"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -9.5
+velocity = 0.8
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G#1_k11_50_100_rr2.wav"
+root = 44
+keys = [41, 44]
+round_robin = [1, 2]
+tune = -7
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G1_k12_50_100_rr2.wav"
+root = 44
+keys = [41, 44]
+round_robin = [2, 2]
+tune = 38
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_B1_k13_50_100_rr2.wav"
+root = 46
+keys = [45, 47]
+tune = -42
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_C#2_k10_50_100_rr2.wav"
+root = 49
+keys = [48, 49]
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_D#2_k14_50_100_rr2.wav"
+root = 51
+keys = [50, 51]
+tune = -32
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_F2_k9alt_50_100_rr2.wav"
+root = 53
+keys = [52, 53]
+tune = -42
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G2_k15_50_100_rr2.wav"
+root = 55
+keys = [54, 56]
+tune = -36
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_A#2_k8_50_100_rr2.wav"
+root = 59
+keys = [57, 59]
+tune = 44
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_C#3_k16_50_100_rr2.wav"
+root = 61
+keys = [60, 62]
+tune = 45
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_D#3_k7_50_100_rr2.wav"
+root = 64
+keys = [63, 64]
+tune = 50
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_F3_k17_50_100_rr2.wav"
+root = 65
+keys = [65, 65]
+tune = -39
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G3_k6_50_100_rr2.wav"
+root = 67
+keys = [66, 68]
+tune = -16
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_A#3_k18_50_100_rr2.wav"
+root = 70
+keys = [69, 71]
+tune = -49
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_C#4_k5_50_100_rr2.wav"
+root = 73
+keys = [72, 73]
+tune = -9
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_D4_k19_50_100_rr2.wav"
+root = 74
+keys = [74, 74]
+tune = 49
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_D#4_k20_50_100_rr2.wav"
+root = 75
+keys = [75, 75]
+round_robin = [1, 2]
+tune = -15
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_D#4_k4_50_100_rr2.wav"
+root = 75
+keys = [75, 75]
+round_robin = [2, 2]
+tune = -33
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_F4_k21_50_100_rr2.wav"
+root = 77
+keys = [76, 77]
+round_robin = [1, 2]
+tune = -30
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_F4_k3_50_100_rr2.wav"
+root = 77
+keys = [76, 77]
+round_robin = [2, 2]
+tune = -27
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G4_k22_50_100_rr2.wav"
+root = 79
+keys = [78, 80]
+tune = -33
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_A#4_k2_50_100_rr2.wav"
+root = 82
+keys = [81, 82]
+tune = -36
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_B4_k23_50_100_rr2.wav"
+root = 83
+keys = [83, 83]
+tune = 43
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_C#5_k24_50_100_rr2.wav"
+root = 85
+keys = [84, 86]
+tune = -37
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_E5_k25_50_100_rr2.wav"
+root = 88
+keys = [87, 88]
+tune = 22
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_F#5_k1_50_100_rr2.wav"
+root = 90
+keys = [89, 90]
+tune = 21
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_G#5_k26_50_100_rr2.wav"
+root = 92
+keys = [91, 94]
+
+[[region]]
+file = "samples/kalimba/MBira3_pluck_Main_C#6_k27_50_100_rr2.wav"
+root = 97
+keys = [95, 101]
+tune = -32

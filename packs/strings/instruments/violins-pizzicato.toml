@@ -1,0 +1,180 @@
+# Made by `m2 pack import-sfz` from violins-pizzicato.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Violins (pizzicato)"
+category = "Strings"
+description = "A violin section plucking the strings (pizzicato)."
+tags = ["orchestra", "strings", "violin", "pizzicato", "plucked"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 2
+release = 0.3
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-G3-v1-1.wav"
+root = 55
+keys = [53, 55]
+velocity = [1, 63]
+volume = -19.06
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-G3-v2-1.wav"
+root = 55
+keys = [53, 55]
+velocity = [64, 127]
+volume = -14.77
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-A3-v1-1.wav"
+root = 57
+keys = [56, 57]
+velocity = [1, 63]
+tune = 7
+volume = -17.23
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-A3-v2-1.wav"
+root = 57
+keys = [56, 57]
+velocity = [64, 127]
+volume = -14.52
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-B3-v1-1.wav"
+root = 59
+keys = [58, 60]
+velocity = [1, 63]
+volume = -17.85
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-B3-v2-1.wav"
+root = 59
+keys = [58, 60]
+velocity = [64, 127]
+tune = 8
+volume = -11.69
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-D4-v1-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [1, 63]
+tune = -5
+volume = -19
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-D4-v2-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [64, 127]
+tune = 14
+volume = -11.9
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-F#4-v1-1.wav"
+root = 66
+keys = [64, 67]
+velocity = [1, 63]
+tune = 18
+volume = -11.65
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-F#4-v2-1.wav"
+root = 66
+keys = [64, 67]
+velocity = [64, 127]
+volume = -12.32
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-A4-v1-1.wav"
+root = 69
+keys = [68, 70]
+velocity = [1, 63]
+volume = -15.76
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-A4-v2-1.wav"
+root = 69
+keys = [68, 70]
+velocity = [64, 127]
+volume = -10.6
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-C5-v1-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [1, 63]
+tune = -15
+volume = -4.95
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-C5-v2-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [64, 127]
+tune = -12
+volume = -7.35
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-E5-v1-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+tune = 14
+volume = -12.83
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-E5-v2-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+tune = 9
+volume = -8.39
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-G5-v1-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [1, 63]
+tune = 8
+volume = -18.95
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-G5-v2-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [64, 127]
+volume = -6.69
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-B5-v1-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [1, 63]
+tune = 7
+volume = -14.01
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-B5-v2-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [64, 127]
+volume = -5.93
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-D6-v1-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [1, 63]
+volume = -12.69
+
+[[region]]
+file = "samples/violins-pizzicato/violins-pizzicato-D6-v2-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [64, 127]
+tune = 14
+volume = -8.35

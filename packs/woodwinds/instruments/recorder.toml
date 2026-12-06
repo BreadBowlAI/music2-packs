@@ -1,0 +1,155 @@
+# Made by `m2 pack import-sfz` from recorder.sfz.
+# Set by hand: held as long as you hold the key (a loop in the steady part of each recording),
+# and let go over 0.1 s, as the player stops the breath.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Recorder"
+category = "Woodwinds"
+description = "Baroque recorders, bass, tenor, alto and soprano, each in its own range: a pure, breathy, held tone"
+tags = ["woodwind", "classical", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -3.5
+release = 0.1
+velocity = 0.6
+voices = 8
+turns = "key"
+
+[[region]]
+file = "samples/recorder/BassRecorder_Sus_F#2_rr1_Main.wav"
+root = 54
+keys = [50, 54]
+loop = [40275, 112895]
+
+[[region]]
+file = "samples/recorder/BassRecorder_Sus_G#2_rr1_Main.wav"
+root = 56
+keys = [55, 56]
+tune = -4
+loop = [69739, 97215]
+
+[[region]]
+file = "samples/recorder/BassRecorder_Sus_A#2_rr1_Main.wav"
+root = 58
+keys = [57, 58]
+loop = [43949, 90115]
+
+[[region]]
+file = "samples/recorder/TenRecorder_Sus_C3_rr1_Main.wav"
+root = 60
+keys = [59, 60]
+loop = [72289, 122390]
+
+[[region]]
+file = "samples/recorder/TenRecorder_Sus_D3_rr1_Main.wav"
+root = 62
+keys = [61, 62]
+loop = [44007, 78340]
+
+[[region]]
+file = "samples/recorder/TenRecorder_Sus_E3_rr1_Main.wav"
+root = 64
+keys = [63, 64]
+loop = [63846, 110095]
+
+[[region]]
+file = "samples/recorder/AltRecorder_Sus_F3_rr1_Main.wav"
+root = 65
+keys = [65, 66]
+tune = -4
+loop = [63318, 124908]
+
+[[region]]
+file = "samples/recorder/AltRecorder_Sus_G#3_rr1_Main.wav"
+root = 68
+keys = [67, 68]
+loop = [66136, 132862]
+
+[[region]]
+file = "samples/recorder/AltRecorder_Sus_A#3_rr1_Main.wav"
+root = 70
+keys = [69, 70]
+loop = [37474, 83959]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_C4_rr1_Main.wav"
+root = 72
+keys = [71, 72]
+tune = -5
+loop = [31772, 116003]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_D4_rr1_Main.wav"
+root = 74
+keys = [73, 74]
+tune = -3
+loop = [29940, 115752]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_E4_rr1_Main.wav"
+root = 76
+keys = [75, 76]
+loop = [89901, 122391]
+tune = -4
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_F#4_rr1_Main.wav"
+root = 78
+keys = [77, 78]
+loop = [74170, 133536]
+tune = -6
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_G#4_rr1_Main.wav"
+root = 80
+keys = [79, 80]
+loop = [71876, 116834]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_A#4_rr1_Main.wav"
+root = 82
+keys = [81, 82]
+loop = [61729, 132826]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_C5_rr1_Main.wav"
+root = 84
+keys = [83, 84]
+loop = [62352, 127373]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_D5_rr1_Main.wav"
+root = 86
+keys = [85, 86]
+loop = [73784, 132242]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_E5_rr1_Main.wav"
+root = 88
+keys = [87, 88]
+loop = [100421, 124056]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_F#5_rr1_Main.wav"
+root = 90
+keys = [89, 90]
+loop = [105719, 129629]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_G5_rr1_Main.wav"
+root = 91
+keys = [91, 92]
+loop = [87239, 111194]
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_A#5_rr1_Main.wav"
+root = 94
+keys = [93, 94]
+loop = [83605, 103059]
+tune = -3
+
+[[region]]
+file = "samples/recorder/SopRecorder_Sus_C6_rr1_Main.wav"
+root = 96
+keys = [95, 100]
+loop = [115490, 130666]
+tune = -1

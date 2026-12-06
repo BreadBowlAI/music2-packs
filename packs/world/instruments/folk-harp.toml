@@ -1,0 +1,373 @@
+# Made by `m2 pack import-sfz` from folk-harp.sfz.
+# Set by hand: harp strings ring on; a let-go key fades over 1.5 s, as a harpist damps by hand.
+# Two layers; velocity adds half again inside each.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Folk Harp"
+category = "World"
+description = "A small folk (Celtic) harp: warm plucked strings over five octaves that ring on"
+tags = ["strings", "acoustic", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = -1.5
+release = 1.5
+velocity = 0.5
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C1_v2_RR1.wav"
+root = 36
+keys = [34, 36]
+velocity = [1, 63]
+tune = -8
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D1_v2_RR1.wav"
+root = 38
+keys = [37, 38]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E1_v2_RR1.wav"
+root = 40
+keys = [39, 40]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#1_v2_RR1.wav"
+root = 42
+keys = [41, 42]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#1_v2_RR1.wav"
+root = 44
+keys = [43, 44]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#1_v2_RR1.wav"
+root = 46
+keys = [45, 46]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C2_v2_RR1.wav"
+root = 48
+keys = [47, 48]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D2_v2_RR1.wav"
+root = 50
+keys = [49, 50]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E2_v2_RR1.wav"
+root = 52
+keys = [51, 52]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#2_v2_RR1.wav"
+root = 54
+keys = [53, 54]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#2_v2_RR1.wav"
+root = 56
+keys = [55, 56]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#2_v2_RR1.wav"
+root = 58
+keys = [57, 58]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C3_v2_RR1.wav"
+root = 60
+keys = [59, 60]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D3_v2_RR1.wav"
+root = 62
+keys = [61, 62]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E3_v2_RR1.wav"
+root = 64
+keys = [63, 64]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#3_v2_RR1.wav"
+root = 66
+keys = [65, 66]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#3_v2_RR1.wav"
+root = 68
+keys = [67, 68]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#3_v2_RR1.wav"
+root = 70
+keys = [69, 70]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C4_v2_RR1.wav"
+root = 72
+keys = [71, 72]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D4_v2_RR1.wav"
+root = 74
+keys = [73, 74]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E4_v2_RR1.wav"
+root = 76
+keys = [75, 76]
+velocity = [1, 63]
+tune = 6
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#4_v2_RR1.wav"
+root = 78
+keys = [77, 78]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#4_v2_RR1.wav"
+root = 80
+keys = [79, 80]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#4_v2_RR1.wav"
+root = 82
+keys = [81, 82]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C5_v2_RR1.wav"
+root = 84
+keys = [83, 84]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D5_v2_RR1.wav"
+root = 86
+keys = [85, 86]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E5_v2_RR1.wav"
+root = 88
+keys = [87, 88]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#5_v2_RR1.wav"
+root = 90
+keys = [89, 90]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#5_v2_RR1.wav"
+root = 92
+keys = [91, 96]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C1_v3_RR1.wav"
+root = 36
+keys = [34, 36]
+velocity = [64, 127]
+tune = -29
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D1_v3_RR1.wav"
+root = 38
+keys = [37, 38]
+velocity = [64, 127]
+tune = -6
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E1_v3_RR1.wav"
+root = 40
+keys = [39, 40]
+velocity = [64, 127]
+tune = -13
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#1_v3_RR1.wav"
+root = 42
+keys = [41, 42]
+velocity = [64, 127]
+tune = -11
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#1_v3_RR1.wav"
+root = 44
+keys = [43, 44]
+velocity = [64, 127]
+tune = -13
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#1_v3_RR1.wav"
+root = 46
+keys = [45, 46]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C2_v3_RR1.wav"
+root = 48
+keys = [47, 48]
+velocity = [64, 127]
+tune = 8
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D2_v3_RR1.wav"
+root = 50
+keys = [49, 50]
+velocity = [64, 127]
+tune = -7
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E2_v3_RR1.wav"
+root = 52
+keys = [51, 52]
+velocity = [64, 127]
+tune = -5
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#2_v3_RR1.wav"
+root = 54
+keys = [53, 54]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#2_v3_RR1.wav"
+root = 56
+keys = [55, 56]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#2_v3_RR1.wav"
+root = 58
+keys = [57, 58]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C3_v3_RR1.wav"
+root = 60
+keys = [59, 60]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D3_v3_RR1.wav"
+root = 62
+keys = [61, 62]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E3_v3_RR1.wav"
+root = 64
+keys = [63, 64]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#3_v3_RR1.wav"
+root = 66
+keys = [65, 66]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#3_v3_RR1.wav"
+root = 68
+keys = [67, 68]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#3_v3_RR1.wav"
+root = 70
+keys = [69, 70]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C4_v3_RR1.wav"
+root = 72
+keys = [71, 72]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D4_v3_RR1.wav"
+root = 74
+keys = [73, 74]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E4_v3_RR1.wav"
+root = 76
+keys = [75, 76]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#4_v3_RR1.wav"
+root = 78
+keys = [77, 78]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#4_v3_RR1.wav"
+root = 80
+keys = [79, 80]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_A#4_v3_RR1.wav"
+root = 82
+keys = [81, 82]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_C5_v3_RR1.wav"
+root = 84
+keys = [83, 84]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_D5_v3_RR1.wav"
+root = 86
+keys = [85, 86]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_E5_v3_RR1.wav"
+root = 88
+keys = [87, 88]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_F#5_v3_RR1.wav"
+root = 90
+keys = [89, 90]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/folk-harp/EWHarp_Normal_G#5_v3_RR1.wav"
+root = 92
+keys = [91, 96]
+velocity = [64, 127]

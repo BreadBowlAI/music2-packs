@@ -1,0 +1,2263 @@
+# Made by `m2 pack import-sfz` from twelve-string-guitar.sfz.
+# Set by hand: no 12-string recording with a free licence exists, so this is the steel-string guitar's
+# recordings strung as a 12-string: each note on the E, A, D and G strings has an octave string with it (the
+# note an octave up, from the string a guitarist would play it on, 6 dB down), each note on the B and high E
+# strings a second string in unison (the same note played another time, 2 dB down); the second string sounds
+# a few ms later and a few cents sharp, as a 12-string's pairs never quite agree. It plays the steel-string's
+# files, so with both in a song they are held in memory once.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "12-String Guitar"
+category = "Guitar"
+description = "A 12-string acoustic guitar, made from the steel-string's recordings as a 12-string is strung: an octave string beside each low string, a second one beside the two high ones, a little out of step and tune: a shimmering strum"
+tags = ["guitar", "acoustic", "pluck", "bright", "pop", "rock"]
+engine = "std:sampler"
+mode = "gate"
+level = -7.5
+release = 0.3
+velocity = 0.6
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_soft_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [1, 48]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_E3.wav"
+root = 40
+keys = [38, 40]
+velocity = [1, 48]
+tune = 3
+volume = -6.3
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_mid_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [49, 96]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_E3.wav"
+root = 40
+keys = [38, 40]
+velocity = [49, 96]
+tune = 3
+volume = -8.3
+offset = 120
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_hard_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [97, 127]
+tune = -11
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_E3.wav"
+root = 40
+keys = [38, 40]
+velocity = [97, 127]
+tune = 3
+volume = -3.4
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_soft_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 48]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_F3.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 48]
+tune = 3
+volume = -6.2
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_mid_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [49, 96]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_F3.wav"
+root = 41
+keys = [41, 41]
+velocity = [49, 96]
+tune = 3
+volume = -8.1
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_hard_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [97, 127]
+tune = -19
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_F3.wav"
+root = 41
+keys = [41, 41]
+velocity = [97, 127]
+tune = 3
+volume = -3.2
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_soft_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_Fs3.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 48]
+tune = 3
+volume = -6.1
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_mid_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [49, 96]
+tune = -8
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_Fs3.wav"
+root = 42
+keys = [42, 42]
+velocity = [49, 96]
+tune = 3
+volume = -8.1
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_hard_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [97, 127]
+tune = -15
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_Fs3.wav"
+root = 42
+keys = [42, 42]
+velocity = [97, 127]
+tune = 3
+volume = -3.2
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_soft_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 48]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_G3.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 48]
+tune = -3
+volume = -6.2
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_mid_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [49, 96]
+tune = -13
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_G3.wav"
+root = 43
+keys = [43, 43]
+velocity = [49, 96]
+tune = -1
+volume = -8.1
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_hard_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [97, 127]
+tune = -18
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_G3.wav"
+root = 43
+keys = [43, 43]
+velocity = [97, 127]
+tune = -3
+volume = -3.2
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_soft_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 48]
+tune = -11
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_Gs3.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 48]
+tune = -3
+volume = -6.2
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_mid_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [49, 96]
+tune = -10
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_Gs3.wav"
+root = 44
+keys = [44, 44]
+velocity = [49, 96]
+tune = -4
+volume = -8.2
+
+[[region]]
+file = "samples/steel-guitar/steel_LowE_hard_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [97, 127]
+tune = -11
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_Gs3.wav"
+root = 44
+keys = [44, 44]
+velocity = [97, 127]
+tune = -3
+volume = -3.3
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_A_soft_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_A3.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 48]
+tune = -3
+volume = -6.2
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_A_mid_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_A3.wav"
+root = 45
+keys = [45, 45]
+velocity = [49, 96]
+tune = -3
+volume = -8.2
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_A_hard_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [97, 127]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_A3.wav"
+root = 45
+keys = [45, 45]
+velocity = [97, 127]
+tune = -3
+volume = -3.3
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_A_soft_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 48]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_As3.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 48]
+tune = -2
+volume = -6.2
+offset = 144
+
+[[region]]
+file = "samples/steel-guitar/steel_A_mid_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [49, 96]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_As3.wav"
+root = 46
+keys = [46, 46]
+velocity = [49, 96]
+tune = -2
+volume = -8.1
+
+[[region]]
+file = "samples/steel-guitar/steel_A_hard_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_As3.wav"
+root = 46
+keys = [46, 46]
+velocity = [97, 127]
+tune = -2
+volume = -3.2
+
+[[region]]
+file = "samples/steel-guitar/steel_A_soft_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 48]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_B3.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 48]
+tune = -2
+volume = -6.1
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_A_mid_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [49, 96]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_B3.wav"
+root = 47
+keys = [47, 47]
+velocity = [49, 96]
+tune = -4
+volume = -8
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_A_hard_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [97, 127]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_B3.wav"
+root = 47
+keys = [47, 47]
+velocity = [97, 127]
+tune = -2
+volume = -3.1
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_A_soft_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_C4.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 48]
+tune = -10
+volume = -6
+offset = 144
+
+[[region]]
+file = "samples/steel-guitar/steel_A_mid_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [49, 96]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_C4.wav"
+root = 48
+keys = [48, 48]
+velocity = [49, 96]
+tune = -12
+volume = -8
+offset = 24
+
+[[region]]
+file = "samples/steel-guitar/steel_A_hard_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_C4.wav"
+root = 48
+keys = [48, 48]
+velocity = [97, 127]
+tune = -10
+volume = -3
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_A_soft_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Cs4.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 48]
+tune = -4
+volume = -5.9
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_A_mid_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [49, 96]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_Cs4.wav"
+root = 49
+keys = [49, 49]
+velocity = [49, 96]
+tune = -6
+volume = -7.8
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_A_hard_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Cs4.wav"
+root = 49
+keys = [49, 49]
+velocity = [97, 127]
+tune = -4
+volume = -2.9
+offset = 144
+
+[[region]]
+file = "samples/steel-guitar/steel_D_soft_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_D4.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 48]
+tune = -4
+volume = -5.7
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_D4.wav"
+root = 50
+keys = [50, 50]
+velocity = [49, 96]
+tune = -4
+volume = -7.7
+offset = 96
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [97, 127]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_D4.wav"
+root = 50
+keys = [50, 50]
+velocity = [97, 127]
+tune = -4
+volume = -2.8
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_D_soft_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Ds4.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 48]
+tune = -1
+volume = -5.6
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_Ds4.wav"
+root = 51
+keys = [51, 51]
+velocity = [49, 96]
+tune = -1
+volume = -7.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Ds4.wav"
+root = 51
+keys = [51, 51]
+velocity = [97, 127]
+tune = -1
+volume = -2.6
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_D_soft_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E4.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 48]
+tune = -1
+volume = -5.4
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_E4.wav"
+root = 52
+keys = [52, 52]
+velocity = [49, 96]
+volume = -7.4
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E4.wav"
+root = 52
+keys = [52, 52]
+velocity = [97, 127]
+tune = -1
+volume = -2.4
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_D_soft_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 48]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F4.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 48]
+tune = -6
+volume = -5.3
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_F4.wav"
+root = 53
+keys = [53, 53]
+velocity = [49, 96]
+tune = -10
+volume = -7.2
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F4.wav"
+root = 53
+keys = [53, 53]
+velocity = [97, 127]
+tune = -6
+volume = -2.3
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_D_soft_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 48]
+tune = 6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs4.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 48]
+tune = -2
+volume = -5.2
+offset = 24
+
+[[region]]
+file = "samples/steel-guitar/steel_D_mid_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Fs4.wav"
+root = 54
+keys = [54, 54]
+velocity = [49, 96]
+tune = -5
+volume = -7.2
+offset = 96
+
+[[region]]
+file = "samples/steel-guitar/steel_D_hard_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs4.wav"
+root = 54
+keys = [54, 54]
+velocity = [97, 127]
+tune = -2
+volume = -2.3
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_G_soft_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 48]
+tune = -11
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G4.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 48]
+tune = -3
+volume = -5.2
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [49, 96]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_G4.wav"
+root = 55
+keys = [55, 55]
+velocity = [49, 96]
+tune = -5
+volume = -7.2
+offset = 144
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G4.wav"
+root = 55
+keys = [55, 55]
+velocity = [97, 127]
+tune = -3
+volume = -2.3
+offset = 120
+
+[[region]]
+file = "samples/steel-guitar/steel_G_soft_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 48]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs4.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 48]
+volume = -5.3
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [49, 96]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Gs4.wav"
+root = 56
+keys = [56, 56]
+velocity = [49, 96]
+tune = -4
+volume = -7.3
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs4.wav"
+root = 56
+keys = [56, 56]
+velocity = [97, 127]
+volume = -2.4
+offset = 120
+
+[[region]]
+file = "samples/steel-guitar/steel_G_soft_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 48]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A4.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 48]
+tune = 3
+volume = -5.4
+offset = 24
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [49, 96]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_A4.wav"
+root = 57
+keys = [57, 57]
+velocity = [49, 96]
+tune = -1
+volume = -7.3
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [97, 127]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A4.wav"
+root = 57
+keys = [57, 57]
+velocity = [97, 127]
+tune = 3
+volume = -2.4
+offset = 144
+
+[[region]]
+file = "samples/steel-guitar/steel_G_soft_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 48]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As4.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 48]
+tune = 3
+volume = -5.4
+
+[[region]]
+file = "samples/steel-guitar/steel_G_mid_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [49, 96]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_As4.wav"
+root = 58
+keys = [58, 58]
+velocity = [49, 96]
+tune = 3
+volume = -7.4
+offset = 48
+
+[[region]]
+file = "samples/steel-guitar/steel_G_hard_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [97, 127]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As4.wav"
+root = 58
+keys = [58, 58]
+velocity = [97, 127]
+tune = 3
+volume = -2.5
+offset = 72
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 48]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 48]
+tune = -1
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [49, 96]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [49, 96]
+tune = -1
+volume = -1.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [97, 127]
+tune = -1
+volume = 0.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 48]
+tune = -10
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 48]
+tune = -9
+volume = -2.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [49, 96]
+tune = -13
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [49, 96]
+tune = -6
+volume = -1.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [97, 127]
+tune = -15
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [97, 127]
+tune = -9
+volume = 0.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 48]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 48]
+tune = -3
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [49, 96]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [49, 96]
+volume = -1.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [97, 127]
+tune = -9
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [97, 127]
+tune = -3
+volume = 0.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 48]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 48]
+tune = -3
+volume = -2.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [49, 96]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [49, 96]
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [97, 127]
+tune = -3
+volume = 0.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 48]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 48]
+volume = -2.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [49, 96]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_soft_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [49, 96]
+tune = 2
+volume = -1.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_B_hard_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_B_mid_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [97, 127]
+volume = 0.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 48]
+volume = -2.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [49, 96]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [97, 127]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [97, 127]
+volume = 0.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 48]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 48]
+tune = -5
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [49, 96]
+tune = -9
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [49, 96]
+tune = -3
+volume = -1.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [97, 127]
+tune = -13
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [97, 127]
+tune = -5
+volume = 0.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 48]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 48]
+tune = -1
+volume = -2.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [49, 96]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [49, 96]
+tune = -1
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [97, 127]
+tune = -8
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [97, 127]
+tune = -1
+volume = 0.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 48]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 48]
+tune = -2
+volume = -2.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [49, 96]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [49, 96]
+volume = -1.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [97, 127]
+tune = -8
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [97, 127]
+tune = -2
+volume = 0.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 48]
+tune = 1
+volume = -2.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [49, 96]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [97, 127]
+tune = 1
+volume = 0.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [97, 127]
+tune = -4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 48]
+tune = 2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [49, 96]
+tune = 6
+volume = -1.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [1, 48]
+tune = 2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [49, 96]
+tune = 6
+volume = -1.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [97, 127]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [1, 48]
+tune = 4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [49, 96]
+tune = 8
+volume = -1.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 48]
+tune = 1
+volume = -2.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [49, 96]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 288
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [97, 127]
+tune = -7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [97, 127]
+tune = 1
+volume = 0.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 48]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 48]
+tune = -1
+volume = -2.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [49, 96]
+tune = -5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [49, 96]
+tune = 4
+volume = -1.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [97, 127]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [97, 127]
+tune = -1
+volume = 0.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 48]
+tune = 4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 48]
+tune = 7
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [49, 96]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [49, 96]
+tune = 8
+volume = -1.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [97, 127]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [97, 127]
+tune = 7
+volume = 0.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [1, 48]
+tune = 7
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [1, 48]
+tune = 7
+volume = -2.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [49, 96]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [49, 96]
+tune = 11
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [97, 127]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [97, 127]
+tune = 7
+volume = 0.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [1, 48]
+tune = 4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [1, 48]
+tune = 6
+volume = -2.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [49, 96]
+tune = 2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [49, 96]
+tune = 8
+volume = -1.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [97, 127]
+tune = 6
+volume = 0.5
+offset = 312
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 48]
+tune = 4
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 48]
+tune = 6
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [49, 96]
+tune = 2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [49, 96]
+tune = 8
+volume = -1.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [97, 127]
+tune = 6
+volume = 0.5
+offset = 240
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 48]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 48]
+tune = 4
+volume = -2.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [49, 96]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [49, 96]
+tune = 7
+volume = -1.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [97, 127]
+tune = -2
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [97, 127]
+tune = 4
+volume = 0.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [1, 48]
+tune = 6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [1, 48]
+tune = 7
+volume = -2.5
+offset = 264
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [49, 96]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [49, 96]
+tune = 10
+volume = -1.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [97, 127]
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [97, 127]
+tune = 7
+volume = 0.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [1, 48]
+tune = 3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [1, 48]
+tune = 1
+volume = -2.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [49, 96]
+tune = -3
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [49, 96]
+tune = 7
+volume = -1.5
+offset = 216
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [97, 127]
+tune = -6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_B5.wav"
+root = 83
+keys = [83, 83]
+velocity = [97, 127]
+tune = 1
+volume = 0.5
+offset = 192
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [1, 48]
+tune = 12
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [1, 48]
+tune = 10
+volume = -2.5
+offset = 336
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [49, 96]
+tune = 6
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_soft_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [49, 96]
+tune = 16
+volume = -1.5
+offset = 168
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_hard_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [97, 127]
+tune = 5
+offset = 480
+
+[[region]]
+file = "samples/steel-guitar/steel_HighE_mid_C6.wav"
+root = 84
+keys = [84, 87]
+velocity = [97, 127]
+tune = 10
+volume = 0.5
+offset = 240

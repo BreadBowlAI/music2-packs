@@ -1,0 +1,337 @@
+# Made by `m2 pack import-sfz` from tenor-sax.sfz (in the first round's @m2/orchestral-extras, as `tenor-sax`).
+# Set by hand: held as long as you hold the key (a loop in the steady part of each recording),
+# and let go over 0.12 s, as the player stops the breath.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Tenor Sax (sustain)"
+category = "Woodwinds"
+description = "A tenor saxophone, straight tone: warm and breathy when soft, edgy when hard, held as long as you hold the key"
+tags = ["woodwind", "jazz", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -9
+release = 0.12
+velocity = 0.5
+voices = 8
+turns = "key"
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#1_vl2_rr1.wav"
+root = 44
+keys = [41, 44]
+velocity = [1, 63]
+loop = [104432, 124310]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#1_vl2_rr1.wav"
+root = 46
+keys = [45, 46]
+velocity = [1, 63]
+loop = [55142, 76969]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C2_vl2_rr1.wav"
+root = 48
+keys = [47, 48]
+velocity = [1, 63]
+loop = [101915, 134202]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D2_vl2_rr1.wav"
+root = 50
+keys = [49, 50]
+velocity = [1, 63]
+loop = [73227, 115398]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E2_vl2_rr1.wav"
+root = 52
+keys = [51, 52]
+velocity = [1, 63]
+loop = [67350, 112194]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#2_vl2_rr1.wav"
+root = 54
+keys = [53, 54]
+velocity = [1, 63]
+loop = [95041, 132665]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#2_vl2_rr1.wav"
+root = 56
+keys = [55, 56]
+velocity = [1, 63]
+loop = [105581, 121529]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#2_vl2_rr1.wav"
+root = 58
+keys = [57, 58]
+velocity = [1, 63]
+loop = [59102, 91844]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C3_vl2_rr1.wav"
+root = 60
+keys = [59, 60]
+velocity = [1, 63]
+loop = [25711, 41670]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D3_vl2_rr1.wav"
+root = 62
+keys = [61, 62]
+velocity = [1, 63]
+loop = [83921, 98792]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E3_vl2_rr1.wav"
+root = 64
+keys = [63, 64]
+velocity = [1, 63]
+loop = [102038, 134509]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#3_vl2_rr1.wav"
+root = 66
+keys = [65, 66]
+velocity = [1, 63]
+loop = [70114, 115004]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#3_vl2_rr1.wav"
+root = 68
+keys = [67, 68]
+velocity = [1, 63]
+loop = [62965, 98327]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#3_vl2_rr1.wav"
+root = 70
+keys = [69, 70]
+velocity = [1, 63]
+loop = [90223, 108135]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C4_vl2_rr1.wav"
+root = 72
+keys = [71, 72]
+velocity = [1, 63]
+loop = [73258, 93714]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D4_vl2_rr1.wav"
+root = 74
+keys = [73, 74]
+velocity = [1, 63]
+loop = [94683, 128923]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E4_vl2_rr1.wav"
+root = 76
+keys = [75, 76]
+velocity = [1, 63]
+loop = [33841, 114512]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#4_vl2_rr1.wav"
+root = 78
+keys = [77, 78]
+velocity = [1, 63]
+loop = [73541, 133416]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#4_vl2_rr1.wav"
+root = 80
+keys = [79, 80]
+velocity = [1, 63]
+loop = [36850, 122372]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#4_vl2_rr1.wav"
+root = 82
+keys = [81, 82]
+velocity = [1, 63]
+loop = [21521, 92977]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C5_vl2_rr1.wav"
+root = 84
+keys = [83, 84]
+velocity = [1, 63]
+loop = [34963, 70921]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D5_vl2_rr1.wav"
+root = 86
+keys = [85, 86]
+velocity = [1, 63]
+loop = [42276, 131032]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E5_vl2_rr1.wav"
+root = 88
+keys = [87, 92]
+velocity = [1, 63]
+loop = [81508, 102515]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#1_vl3_rr1.wav"
+root = 44
+keys = [41, 44]
+velocity = [64, 127]
+loop = [94312, 117426]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#1_vl3_rr1.wav"
+root = 46
+keys = [45, 46]
+velocity = [64, 127]
+loop = [80498, 108506]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C2_vl3_rr1.wav"
+root = 48
+keys = [47, 48]
+velocity = [64, 127]
+loop = [57285, 96912]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D2_vl3_rr1.wav"
+root = 50
+keys = [49, 50]
+velocity = [64, 127]
+loop = [72073, 112930]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E2_vl3_rr1.wav"
+root = 52
+keys = [51, 52]
+velocity = [64, 127]
+loop = [104034, 131120]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#2_vl3_rr1.wav"
+root = 54
+keys = [53, 54]
+velocity = [64, 127]
+loop = [94254, 124871]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#2_vl3_rr1.wav"
+root = 56
+keys = [55, 56]
+velocity = [64, 127]
+loop = [93747, 108538]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#2_vl3_rr1.wav"
+root = 58
+keys = [57, 58]
+velocity = [64, 127]
+loop = [84496, 107769]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C3_vl3_rr1.wav"
+root = 60
+keys = [59, 60]
+velocity = [64, 127]
+loop = [45455, 64902]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D3_vl3_rr1.wav"
+root = 62
+keys = [61, 62]
+velocity = [64, 127]
+loop = [54368, 77091]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E3_vl3_rr1.wav"
+root = 64
+keys = [63, 64]
+velocity = [64, 127]
+loop = [105710, 130759]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#3_vl3_rr1.wav"
+root = 66
+keys = [65, 66]
+velocity = [64, 127]
+loop = [71900, 90060]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#3_vl3_rr1.wav"
+root = 68
+keys = [67, 68]
+velocity = [64, 127]
+loop = [80354, 133754]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#3_vl3_rr1.wav"
+root = 70
+keys = [69, 70]
+velocity = [64, 127]
+loop = [61862, 76277]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C4_vl3_rr1.wav"
+root = 72
+keys = [71, 72]
+velocity = [64, 127]
+loop = [92865, 107997]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D4_vl3_rr1.wav"
+root = 74
+keys = [73, 74]
+velocity = [64, 127]
+loop = [69800, 95458]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E4_vl3_rr1.wav"
+root = 76
+keys = [75, 76]
+velocity = [64, 127]
+loop = [80502, 102344]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_F#4_vl3_rr1.wav"
+root = 78
+keys = [77, 78]
+velocity = [64, 127]
+loop = [62803, 97179]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_G#4_vl3_rr1.wav"
+root = 80
+keys = [79, 80]
+velocity = [64, 127]
+loop = [91125, 115686]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_A#4_vl3_rr1.wav"
+root = 82
+keys = [81, 82]
+velocity = [64, 127]
+loop = [77075, 92778]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_C5_vl3_rr1.wav"
+root = 84
+keys = [83, 84]
+velocity = [64, 127]
+loop = [62221, 96482]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_D5_vl3_rr1.wav"
+root = 86
+keys = [85, 86]
+velocity = [64, 127]
+loop = [109457, 130298]
+
+[[region]]
+file = "samples/tenor-sax-sustain/BrettTenor_NV_Main_E5_vl3_rr1.wav"
+root = 88
+keys = [87, 92]
+velocity = [64, 127]
+loop = [81471, 123558]

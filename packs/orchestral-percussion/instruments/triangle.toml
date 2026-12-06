@@ -1,0 +1,102 @@
+# Made by `m2 pack import-sfz` from triangle.sfz.
+# Set by hand: each hit rings to its end (one-shot); two layers, and velocity adds half again.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Triangle"
+category = "Percussion"
+description = "An orchestral triangle: C4 open hit, D4 muted hit, E4 a hit muted by a finger, F4 a roll"
+tags = ["perc", "orchestral", "bright"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -3.5
+velocity = 0.5
+voices = 8
+turns = "key"
+
+[[region]]
+file = "samples/triangle/Triangle6_Hit_v1_rr1_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_Hit_v1_rr2_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_Hit_v2_rr1_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_Hit_v2_rr2_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitFM_v1_rr1_Mid.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitFM_v1_rr2_Mid.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitFM_v2_rr1_Mid.wav"
+root = 64
+keys = [64, 64]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitFM_v2_rr2_Mid.wav"
+root = 64
+keys = [64, 64]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitM_v1_rr1_Mid.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitM_v1_rr2_Mid.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitM_v2_rr1_Mid.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_HitM_v2_rr2_Mid.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/triangle/Triangle6_Roll_v2_rr1_Mid.wav"
+root = 65
+keys = [65, 65]

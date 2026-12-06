@@ -1,0 +1,114 @@
+# Made by `m2 pack import-sfz` from hand-chimes.sfz.
+# Set by hand: the chime rings on for 2 s after you let go, then is damped against the body, as
+# ringers do. One layer, so velocity sets most of the level.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Hand Chimes"
+category = "World"
+description = "Hand chimes: pure, soft bell tones that ring for seconds"
+tags = ["bells", "classical"]
+engine = "std:sampler"
+mode = "gate"
+level = -13
+release = 2
+velocity = 0.8
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/hand-chimes/sus_C3_r01_main.wav"
+root = 60
+keys = [56, 60]
+tune = -14
+
+[[region]]
+file = "samples/hand-chimes/sus_D3_r01_main.wav"
+root = 62
+keys = [61, 62]
+tune = -12
+
+[[region]]
+file = "samples/hand-chimes/sus_E3_r01_main.wav"
+root = 64
+keys = [63, 64]
+tune = -7
+
+[[region]]
+file = "samples/hand-chimes/sus_F#3_r01_main.wav"
+root = 66
+keys = [65, 66]
+tune = -12
+
+[[region]]
+file = "samples/hand-chimes/sus_G#3_r01_main.wav"
+root = 68
+keys = [67, 68]
+
+[[region]]
+file = "samples/hand-chimes/sus_A#3_r01_main.wav"
+root = 70
+keys = [69, 70]
+
+[[region]]
+file = "samples/hand-chimes/sus_C4_r01_main.wav"
+root = 72
+keys = [71, 72]
+
+[[region]]
+file = "samples/hand-chimes/sus_D4_r01_main.wav"
+root = 74
+keys = [73, 74]
+
+[[region]]
+file = "samples/hand-chimes/sus_E4_r01_main.wav"
+root = 76
+keys = [75, 76]
+
+[[region]]
+file = "samples/hand-chimes/sus_F#4_r01_main.wav"
+root = 78
+keys = [77, 78]
+
+[[region]]
+file = "samples/hand-chimes/sus_G#4_r01_main.wav"
+root = 80
+keys = [79, 80]
+
+[[region]]
+file = "samples/hand-chimes/sus_A4_r01_main.wav"
+root = 81
+keys = [81, 82]
+
+[[region]]
+file = "samples/hand-chimes/sus_C5_r01_main.wav"
+root = 84
+keys = [83, 84]
+
+[[region]]
+file = "samples/hand-chimes/sus_D5_r01_main.wav"
+root = 86
+keys = [85, 86]
+
+[[region]]
+file = "samples/hand-chimes/sus_E5_r01_main.wav"
+root = 88
+keys = [87, 88]
+
+[[region]]
+file = "samples/hand-chimes/sus_F#5_r01_main.wav"
+root = 90
+keys = [89, 90]
+
+[[region]]
+file = "samples/hand-chimes/sus_G#5_r01_main.wav"
+root = 92
+keys = [91, 92]
+
+[[region]]
+file = "samples/hand-chimes/sus_A#5_r01_main.wav"
+root = 94
+keys = [93, 94]
+
+[[region]]
+file = "samples/hand-chimes/sus_C6_r01_main.wav"
+root = 96
+keys = [95, 101]

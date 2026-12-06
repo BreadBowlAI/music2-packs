@@ -1,0 +1,1301 @@
+# Made by `m2 pack import-sfz` from pick-bass.sfz.
+# Set by hand: every note B0 to D#4; both layers (f, ff) and 2 of their 4 and 8 takes;
+# each note retuned to within a few cents and its level evened out across the keyboard; the layers meet with a
+# small step and velocity adds the rest; the tails cut at 4 s, faded.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Pick Bass"
+category = "Bass"
+description = "An electric bass (five strings, bridge pickup) played with a pick: bright and punchy, every note recorded, for rock and pop"
+tags = ["bass", "bright", "rock", "pop"]
+engine = "std:sampler"
+mode = "gate"
+level = -6
+release = 0.25
+velocity = 0.6
+voices = 16
+turns = "key"
+
+[[region]]
+file = "samples/pick-bass/pick_23_f_1.wav"
+root = 23
+keys = [22, 23]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -8
+
+[[region]]
+file = "samples/pick-bass/pick_23_f_2.wav"
+root = 23
+keys = [22, 23]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -9
+
+[[region]]
+file = "samples/pick-bass/pick_24_f_1.wav"
+root = 24
+keys = [24, 24]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -22
+
+[[region]]
+file = "samples/pick-bass/pick_24_f_2.wav"
+root = 24
+keys = [24, 24]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -20
+
+[[region]]
+file = "samples/pick-bass/pick_25_f_1.wav"
+root = 25
+keys = [25, 25]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -19
+
+[[region]]
+file = "samples/pick-bass/pick_25_f_2.wav"
+root = 25
+keys = [25, 25]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -19
+
+[[region]]
+file = "samples/pick-bass/pick_26_f_1.wav"
+root = 26
+keys = [26, 26]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -13
+
+[[region]]
+file = "samples/pick-bass/pick_26_f_2.wav"
+root = 26
+keys = [26, 26]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -13
+
+[[region]]
+file = "samples/pick-bass/pick_27_f_1.wav"
+root = 27
+keys = [27, 27]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -13
+
+[[region]]
+file = "samples/pick-bass/pick_27_f_2.wav"
+root = 27
+keys = [27, 27]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -15
+
+[[region]]
+file = "samples/pick-bass/pick_28_f_1.wav"
+root = 28
+keys = [28, 28]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -9
+
+[[region]]
+file = "samples/pick-bass/pick_28_f_2.wav"
+root = 28
+keys = [28, 28]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -8
+
+[[region]]
+file = "samples/pick-bass/pick_29_f_1.wav"
+root = 29
+keys = [29, 29]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_29_f_2.wav"
+root = 29
+keys = [29, 29]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_30_f_1.wav"
+root = 30
+keys = [30, 30]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_30_f_2.wav"
+root = 30
+keys = [30, 30]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -9
+
+[[region]]
+file = "samples/pick-bass/pick_31_f_1.wav"
+root = 31
+keys = [31, 31]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_31_f_2.wav"
+root = 31
+keys = [31, 31]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_32_f_1.wav"
+root = 32
+keys = [32, 32]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -6
+
+[[region]]
+file = "samples/pick-bass/pick_32_f_2.wav"
+root = 32
+keys = [32, 32]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -6
+
+[[region]]
+file = "samples/pick-bass/pick_33_f_1.wav"
+root = 33
+keys = [33, 33]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_33_f_2.wav"
+root = 33
+keys = [33, 33]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_34_f_1.wav"
+root = 34
+keys = [34, 34]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -2
+
+[[region]]
+file = "samples/pick-bass/pick_34_f_2.wav"
+root = 34
+keys = [34, 34]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -3
+
+[[region]]
+file = "samples/pick-bass/pick_35_f_1.wav"
+root = 35
+keys = [35, 35]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_35_f_2.wav"
+root = 35
+keys = [35, 35]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_36_f_1.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_36_f_2.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_37_f_1.wav"
+root = 37
+keys = [37, 37]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_37_f_2.wav"
+root = 37
+keys = [37, 37]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_38_f_1.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_38_f_2.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_39_f_1.wav"
+root = 39
+keys = [39, 39]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_39_f_2.wav"
+root = 39
+keys = [39, 39]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_40_f_1.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_40_f_2.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_41_f_1.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -5
+
+[[region]]
+file = "samples/pick-bass/pick_41_f_2.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -5
+
+[[region]]
+file = "samples/pick-bass/pick_42_f_1.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_42_f_2.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = -2
+
+[[region]]
+file = "samples/pick-bass/pick_43_f_1.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_43_f_2.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 2
+
+[[region]]
+file = "samples/pick-bass/pick_44_f_1.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_44_f_2.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_45_f_1.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_45_f_2.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_46_f_1.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 6
+
+[[region]]
+file = "samples/pick-bass/pick_46_f_2.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 6
+
+[[region]]
+file = "samples/pick-bass/pick_47_f_1.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 9
+
+[[region]]
+file = "samples/pick-bass/pick_47_f_2.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 8
+
+[[region]]
+file = "samples/pick-bass/pick_48_f_1.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_48_f_2.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_49_f_1.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 8
+
+[[region]]
+file = "samples/pick-bass/pick_49_f_2.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_50_f_1.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/pick-bass/pick_50_f_2.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 10
+
+[[region]]
+file = "samples/pick-bass/pick_51_f_1.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 11
+
+[[region]]
+file = "samples/pick-bass/pick_51_f_2.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/pick-bass/pick_52_f_1.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 15
+
+[[region]]
+file = "samples/pick-bass/pick_52_f_2.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 16
+
+[[region]]
+file = "samples/pick-bass/pick_53_f_1.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 15
+
+[[region]]
+file = "samples/pick-bass/pick_53_f_2.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_54_f_1.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 18
+
+[[region]]
+file = "samples/pick-bass/pick_54_f_2.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_55_f_1.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_55_f_2.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_56_f_1.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 5
+
+[[region]]
+file = "samples/pick-bass/pick_56_f_2.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 6
+
+[[region]]
+file = "samples/pick-bass/pick_57_f_1.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 6
+
+[[region]]
+file = "samples/pick-bass/pick_57_f_2.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 6
+
+[[region]]
+file = "samples/pick-bass/pick_58_f_1.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_58_f_2.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_59_f_1.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 11
+
+[[region]]
+file = "samples/pick-bass/pick_59_f_2.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 12
+
+[[region]]
+file = "samples/pick-bass/pick_60_f_1.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_60_f_2.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_61_f_1.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 16
+
+[[region]]
+file = "samples/pick-bass/pick_61_f_2.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 15
+
+[[region]]
+file = "samples/pick-bass/pick_62_f_1.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_62_f_2.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_63_f_1.wav"
+root = 63
+keys = [63, 66]
+velocity = [1, 63]
+round_robin = [1, 2]
+tune = 17
+
+[[region]]
+file = "samples/pick-bass/pick_63_f_2.wav"
+root = 63
+keys = [63, 66]
+velocity = [1, 63]
+round_robin = [2, 2]
+tune = 17
+
+[[region]]
+file = "samples/pick-bass/pick_23_ff_1.wav"
+root = 23
+keys = [22, 23]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -11
+
+[[region]]
+file = "samples/pick-bass/pick_23_ff_2.wav"
+root = 23
+keys = [22, 23]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -11
+
+[[region]]
+file = "samples/pick-bass/pick_24_ff_1.wav"
+root = 24
+keys = [24, 24]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -26
+
+[[region]]
+file = "samples/pick-bass/pick_24_ff_2.wav"
+root = 24
+keys = [24, 24]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -24
+
+[[region]]
+file = "samples/pick-bass/pick_25_ff_1.wav"
+root = 25
+keys = [25, 25]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -21
+
+[[region]]
+file = "samples/pick-bass/pick_25_ff_2.wav"
+root = 25
+keys = [25, 25]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -20
+
+[[region]]
+file = "samples/pick-bass/pick_26_ff_1.wav"
+root = 26
+keys = [26, 26]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -20
+
+[[region]]
+file = "samples/pick-bass/pick_26_ff_2.wav"
+root = 26
+keys = [26, 26]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -19
+
+[[region]]
+file = "samples/pick-bass/pick_27_ff_1.wav"
+root = 27
+keys = [27, 27]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -13
+
+[[region]]
+file = "samples/pick-bass/pick_27_ff_2.wav"
+root = 27
+keys = [27, 27]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -16
+
+[[region]]
+file = "samples/pick-bass/pick_28_ff_1.wav"
+root = 28
+keys = [28, 28]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_28_ff_2.wav"
+root = 28
+keys = [28, 28]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -9
+
+[[region]]
+file = "samples/pick-bass/pick_29_ff_1.wav"
+root = 29
+keys = [29, 29]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -12
+
+[[region]]
+file = "samples/pick-bass/pick_29_ff_2.wav"
+root = 29
+keys = [29, 29]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_30_ff_1.wav"
+root = 30
+keys = [30, 30]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -12
+
+[[region]]
+file = "samples/pick-bass/pick_30_ff_2.wav"
+root = 30
+keys = [30, 30]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -11
+
+[[region]]
+file = "samples/pick-bass/pick_31_ff_1.wav"
+root = 31
+keys = [31, 31]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -12
+
+[[region]]
+file = "samples/pick-bass/pick_31_ff_2.wav"
+root = 31
+keys = [31, 31]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/pick-bass/pick_32_ff_1.wav"
+root = 32
+keys = [32, 32]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -6
+
+[[region]]
+file = "samples/pick-bass/pick_32_ff_2.wav"
+root = 32
+keys = [32, 32]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -6
+
+[[region]]
+file = "samples/pick-bass/pick_33_ff_1.wav"
+root = 33
+keys = [33, 33]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -5
+
+[[region]]
+file = "samples/pick-bass/pick_33_ff_2.wav"
+root = 33
+keys = [33, 33]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -5
+
+[[region]]
+file = "samples/pick-bass/pick_34_ff_1.wav"
+root = 34
+keys = [34, 34]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_34_ff_2.wav"
+root = 34
+keys = [34, 34]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_35_ff_1.wav"
+root = 35
+keys = [35, 35]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_35_ff_2.wav"
+root = 35
+keys = [35, 35]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_36_ff_1.wav"
+root = 36
+keys = [36, 36]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 2
+
+[[region]]
+file = "samples/pick-bass/pick_36_ff_2.wav"
+root = 36
+keys = [36, 36]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_37_ff_1.wav"
+root = 37
+keys = [37, 37]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_37_ff_2.wav"
+root = 37
+keys = [37, 37]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_38_ff_1.wav"
+root = 38
+keys = [38, 38]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_38_ff_2.wav"
+root = 38
+keys = [38, 38]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -2
+
+[[region]]
+file = "samples/pick-bass/pick_39_ff_1.wav"
+root = 39
+keys = [39, 39]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_39_ff_2.wav"
+root = 39
+keys = [39, 39]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_40_ff_1.wav"
+root = 40
+keys = [40, 40]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_40_ff_2.wav"
+root = 40
+keys = [40, 40]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_41_ff_1.wav"
+root = 41
+keys = [41, 41]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_41_ff_2.wav"
+root = 41
+keys = [41, 41]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_42_ff_1.wav"
+root = 42
+keys = [42, 42]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = -5
+
+[[region]]
+file = "samples/pick-bass/pick_42_ff_2.wav"
+root = 42
+keys = [42, 42]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = -4
+
+[[region]]
+file = "samples/pick-bass/pick_43_ff_1.wav"
+root = 43
+keys = [43, 43]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_43_ff_2.wav"
+root = 43
+keys = [43, 43]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_44_ff_1.wav"
+root = 44
+keys = [44, 44]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_44_ff_2.wav"
+root = 44
+keys = [44, 44]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_45_ff_1.wav"
+root = 45
+keys = [45, 45]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_45_ff_2.wav"
+root = 45
+keys = [45, 45]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_46_ff_1.wav"
+root = 46
+keys = [46, 46]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_46_ff_2.wav"
+root = 46
+keys = [46, 46]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/pick-bass/pick_47_ff_1.wav"
+root = 47
+keys = [47, 47]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_47_ff_2.wav"
+root = 47
+keys = [47, 47]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 10
+
+[[region]]
+file = "samples/pick-bass/pick_48_ff_1.wav"
+root = 48
+keys = [48, 48]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_48_ff_2.wav"
+root = 48
+keys = [48, 48]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 2
+
+[[region]]
+file = "samples/pick-bass/pick_49_ff_1.wav"
+root = 49
+keys = [49, 49]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_49_ff_2.wav"
+root = 49
+keys = [49, 49]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_50_ff_1.wav"
+root = 50
+keys = [50, 50]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/pick-bass/pick_50_ff_2.wav"
+root = 50
+keys = [50, 50]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_51_ff_1.wav"
+root = 51
+keys = [51, 51]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 13
+
+[[region]]
+file = "samples/pick-bass/pick_51_ff_2.wav"
+root = 51
+keys = [51, 51]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 12
+
+[[region]]
+file = "samples/pick-bass/pick_52_ff_1.wav"
+root = 52
+keys = [52, 52]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 16
+
+[[region]]
+file = "samples/pick-bass/pick_52_ff_2.wav"
+root = 52
+keys = [52, 52]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 17
+
+[[region]]
+file = "samples/pick-bass/pick_53_ff_1.wav"
+root = 53
+keys = [53, 53]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_53_ff_2.wav"
+root = 53
+keys = [53, 53]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 13
+
+[[region]]
+file = "samples/pick-bass/pick_54_ff_1.wav"
+root = 54
+keys = [54, 54]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_54_ff_2.wav"
+root = 54
+keys = [54, 54]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_55_ff_1.wav"
+root = 55
+keys = [55, 55]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_55_ff_2.wav"
+root = 55
+keys = [55, 55]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 3
+
+[[region]]
+file = "samples/pick-bass/pick_56_ff_1.wav"
+root = 56
+keys = [56, 56]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_56_ff_2.wav"
+root = 56
+keys = [56, 56]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 4
+
+[[region]]
+file = "samples/pick-bass/pick_57_ff_1.wav"
+root = 57
+keys = [57, 57]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_57_ff_2.wav"
+root = 57
+keys = [57, 57]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_58_ff_1.wav"
+root = 58
+keys = [58, 58]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_58_ff_2.wav"
+root = 58
+keys = [58, 58]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/pick-bass/pick_59_ff_1.wav"
+root = 59
+keys = [59, 59]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 12
+
+[[region]]
+file = "samples/pick-bass/pick_59_ff_2.wav"
+root = 59
+keys = [59, 59]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/pick-bass/pick_60_ff_1.wav"
+root = 60
+keys = [60, 60]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_60_ff_2.wav"
+root = 60
+keys = [60, 60]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_61_ff_1.wav"
+root = 61
+keys = [61, 61]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 14
+
+[[region]]
+file = "samples/pick-bass/pick_61_ff_2.wav"
+root = 61
+keys = [61, 61]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 15
+
+[[region]]
+file = "samples/pick-bass/pick_62_ff_1.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 18
+
+[[region]]
+file = "samples/pick-bass/pick_62_ff_2.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 19
+
+[[region]]
+file = "samples/pick-bass/pick_63_ff_1.wav"
+root = 63
+keys = [63, 66]
+velocity = [64, 127]
+round_robin = [1, 2]
+tune = 15
+
+[[region]]
+file = "samples/pick-bass/pick_63_ff_2.wav"
+root = 63
+keys = [63, 66]
+velocity = [64, 127]
+round_robin = [2, 2]
+tune = 17

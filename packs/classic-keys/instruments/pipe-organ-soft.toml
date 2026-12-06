@@ -1,0 +1,273 @@
+# Made by `m2 pack import-sfz` from pipe-organ-soft.sfz.
+# Set by hand: an organ plays every key at one loudness (velocity 0); the room's own
+# decay plays as a release sound, so the held note itself ends in 0.12 s.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Pipe Organ (Soft)"
+category = "Organ"
+description = "The same church organ on a quiet stop: soft, breathy flue pipes for hymns and pads"
+tags = ["organ", "classical", "soft", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -4
+release = 0.12
+velocity = 0
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C1_rr1.wav"
+root = 36
+keys = [27, 37]
+loop = [57046, 130279]
+tune = 9
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#1_rr1.wav"
+root = 39
+keys = [38, 40]
+loop = [68935, 110273]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#1_rr1.wav"
+root = 42
+keys = [41, 43]
+loop = [81032, 119729]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A1_rr1.wav"
+root = 45
+keys = [44, 46]
+loop = [48102, 123068]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C2_rr1.wav"
+root = 48
+keys = [47, 49]
+loop = [66867, 131635]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#2_rr1.wav"
+root = 51
+keys = [50, 52]
+loop = [83320, 126929]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#2_rr1.wav"
+root = 54
+keys = [53, 55]
+loop = [54619, 135660]
+tune = -5
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A2_rr1.wav"
+root = 57
+keys = [56, 58]
+loop = [79251, 112061]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C3_rr1.wav"
+root = 60
+keys = [59, 61]
+loop = [53018, 100147]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#3_rr1.wav"
+root = 63
+keys = [62, 64]
+loop = [65090, 136660]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#3_rr1.wav"
+root = 66
+keys = [65, 67]
+loop = [45902, 124072]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A3_rr1.wav"
+root = 69
+keys = [68, 70]
+loop = [90499, 122334]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C4_rr1.wav"
+root = 72
+keys = [71, 73]
+loop = [50491, 114341]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#4_rr1.wav"
+root = 75
+keys = [74, 76]
+loop = [30464, 118004]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#4_rr1.wav"
+root = 78
+keys = [77, 79]
+loop = [62799, 102798]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A4_rr1.wav"
+root = 81
+keys = [80, 82]
+loop = [42113, 111824]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C5_rr1.wav"
+root = 84
+keys = [83, 85]
+loop = [49021, 117037]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#5_rr1.wav"
+root = 87
+keys = [86, 88]
+loop = [25775, 71744]
+tune = 8
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#5_rr1.wav"
+root = 90
+keys = [89, 91]
+loop = [48705, 98219]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A5_rr1.wav"
+root = 93
+keys = [92, 94]
+loop = [55388, 127788]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C6_rr1.wav"
+root = 96
+keys = [95, 103]
+loop = [43225, 91053]
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C1_rr1_tail.wav"
+root = 36
+keys = [27, 37]
+trigger = "release"
+tune = 9
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#1_rr1_tail.wav"
+root = 39
+keys = [38, 40]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#1_rr1_tail.wav"
+root = 42
+keys = [41, 43]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A1_rr1_tail.wav"
+root = 45
+keys = [44, 46]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C2_rr1_tail.wav"
+root = 48
+keys = [47, 49]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#2_rr1_tail.wav"
+root = 51
+keys = [50, 52]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#2_rr1_tail.wav"
+root = 54
+keys = [53, 55]
+trigger = "release"
+tune = -5
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A2_rr1_tail.wav"
+root = 57
+keys = [56, 58]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C3_rr1_tail.wav"
+root = 60
+keys = [59, 61]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#3_rr1_tail.wav"
+root = 63
+keys = [62, 64]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#3_rr1_tail.wav"
+root = 66
+keys = [65, 67]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A3_rr1_tail.wav"
+root = 69
+keys = [68, 70]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C4_rr1_tail.wav"
+root = 72
+keys = [71, 73]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#4_rr1_tail.wav"
+root = 75
+keys = [74, 76]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#4_rr1_tail.wav"
+root = 78
+keys = [77, 79]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A4_rr1_tail.wav"
+root = 81
+keys = [80, 82]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C5_rr1_tail.wav"
+root = 84
+keys = [83, 85]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_D#5_rr1_tail.wav"
+root = 87
+keys = [86, 88]
+trigger = "release"
+tune = 8
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_F#5_rr1_tail.wav"
+root = 90
+keys = [89, 91]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_A5_rr1_tail.wav"
+root = 93
+keys = [92, 94]
+trigger = "release"
+
+[[region]]
+file = "samples/pipe-organ-soft/NT5_Man3Quiet_C6_rr1_tail.wav"
+root = 96
+keys = [95, 103]
+trigger = "release"

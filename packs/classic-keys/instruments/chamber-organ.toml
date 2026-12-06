@@ -1,0 +1,345 @@
+# Made by `m2 pack import-sfz` from chamber-organ.sfz.
+# Set by hand: an organ plays every key at one loudness (velocity 0); the room's own
+# decay plays as a release sound, so the held note itself ends in 0.12 s.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Chamber Organ"
+category = "Organ"
+description = "A small Renaissance chamber organ with all its stops out: bright, reedy and close"
+tags = ["organ", "classical", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -10.5
+release = 0.12
+velocity = 0
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C1_rr1.wav"
+root = 36
+keys = [31, 36]
+loop = [31419, 88153]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D1_rr1.wav"
+root = 38
+keys = [37, 38]
+loop = [35713, 55134]
+tune = 17
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E1_rr1.wav"
+root = 40
+keys = [39, 40]
+loop = [108368, 126030]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#1_rr1.wav"
+root = 42
+keys = [41, 42]
+loop = [31226, 57934]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#1_rr1.wav"
+root = 44
+keys = [43, 44]
+loop = [65244, 117205]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#1_rr1.wav"
+root = 46
+keys = [45, 46]
+loop = [17984, 128085]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C2_rr1.wav"
+root = 48
+keys = [47, 48]
+loop = [18672, 124037]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D2_rr1.wav"
+root = 50
+keys = [49, 50]
+loop = [28290, 46009]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E2_rr1.wav"
+root = 52
+keys = [51, 52]
+loop = [44802, 124516]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#2_rr1.wav"
+root = 54
+keys = [53, 54]
+loop = [72902, 90777]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#2_rr1.wav"
+root = 56
+keys = [55, 56]
+loop = [15195, 70671]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#2_rr1.wav"
+root = 58
+keys = [57, 58]
+loop = [31388, 49178]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C3_rr1.wav"
+root = 60
+keys = [59, 60]
+loop = [38304, 123158]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D3_rr1.wav"
+root = 62
+keys = [61, 62]
+loop = [24697, 70034]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E3_rr1.wav"
+root = 64
+keys = [63, 64]
+loop = [76354, 115083]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#3_rr1.wav"
+root = 66
+keys = [65, 66]
+loop = [84892, 115605]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#3_rr1.wav"
+root = 68
+keys = [67, 68]
+loop = [81302, 112511]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#3_rr1.wav"
+root = 70
+keys = [69, 70]
+loop = [20646, 86959]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C4_rr1.wav"
+root = 72
+keys = [71, 72]
+loop = [26385, 121878]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D4_rr1.wav"
+root = 74
+keys = [73, 74]
+loop = [26564, 53536]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E4_rr1.wav"
+root = 76
+keys = [75, 76]
+loop = [17901, 91349]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#4_rr1.wav"
+root = 78
+keys = [77, 78]
+loop = [53948, 102746]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#4_rr1.wav"
+root = 80
+keys = [79, 80]
+loop = [74205, 121798]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#4_rr1.wav"
+root = 82
+keys = [81, 82]
+loop = [53504, 81716]
+tune = 10
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C5_rr1.wav"
+root = 84
+keys = [83, 84]
+loop = [36244, 81413]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D5_rr1.wav"
+root = 86
+keys = [85, 86]
+loop = [25291, 119381]
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E5_rr1.wav"
+root = 88
+keys = [87, 95]
+loop = [52219, 114740]
+tune = 6
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C1_rr1_tail.wav"
+root = 36
+keys = [31, 36]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D1_rr1_tail.wav"
+root = 38
+keys = [37, 38]
+trigger = "release"
+tune = 17
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E1_rr1_tail.wav"
+root = 40
+keys = [39, 40]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#1_rr1_tail.wav"
+root = 42
+keys = [41, 42]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#1_rr1_tail.wav"
+root = 44
+keys = [43, 44]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#1_rr1_tail.wav"
+root = 46
+keys = [45, 46]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C2_rr1_tail.wav"
+root = 48
+keys = [47, 48]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D2_rr1_tail.wav"
+root = 50
+keys = [49, 50]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E2_rr1_tail.wav"
+root = 52
+keys = [51, 52]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#2_rr1_tail.wav"
+root = 54
+keys = [53, 54]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#2_rr1_tail.wav"
+root = 56
+keys = [55, 56]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#2_rr1_tail.wav"
+root = 58
+keys = [57, 58]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C3_rr1_tail.wav"
+root = 60
+keys = [59, 60]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D3_rr1_tail.wav"
+root = 62
+keys = [61, 62]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E3_rr1_tail.wav"
+root = 64
+keys = [63, 64]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#3_rr1_tail.wav"
+root = 66
+keys = [65, 66]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#3_rr1_tail.wav"
+root = 68
+keys = [67, 68]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#3_rr1_tail.wav"
+root = 70
+keys = [69, 70]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C4_rr1_tail.wav"
+root = 72
+keys = [71, 72]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D4_rr1_tail.wav"
+root = 74
+keys = [73, 74]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E4_rr1_tail.wav"
+root = 76
+keys = [75, 76]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_F#4_rr1_tail.wav"
+root = 78
+keys = [77, 78]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_G#4_rr1_tail.wav"
+root = 80
+keys = [79, 80]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_A#4_rr1_tail.wav"
+root = 82
+keys = [81, 82]
+trigger = "release"
+tune = 10
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_C5_rr1_tail.wav"
+root = 84
+keys = [83, 84]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_D5_rr1_tail.wav"
+root = 86
+keys = [85, 86]
+trigger = "release"
+
+[[region]]
+file = "samples/chamber-organ/RenOrgan_Full_Room_E5_rr1_tail.wav"
+root = 88
+keys = [87, 95]
+trigger = "release"
+tune = 6

@@ -1,0 +1,13 @@
+[package]
+name = "@m2/orchestral-percussion"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Recorded orchestral percussion: timpani (hits and rolls), a gong, a suspended cymbal, a triangle and a kit of the orchestra's drums and cymbals (VSCO 2 Community Edition and VCSL, CC0)"
+authors = ["Versilian Studios (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["perc", "drums", "cymbal", "orchestral", "cinematic", "classical"]
+
+[dependencies]
+# As `m2 pack import-sfz` writes them: data instruments, played by std's Sampler.
+"@m2/core" = "2"
+std = "0.10"

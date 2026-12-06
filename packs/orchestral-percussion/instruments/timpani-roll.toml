@@ -1,0 +1,104 @@
+# Made by `m2 pack import-sfz` from timpani-roll.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Timpani (roll)"
+category = "Percussion"
+description = "A timpani roll held as long as the key: rumbles and swells."
+tags = ["orchestra", "percussion", "timpani", "roll", "drum", "epic"]
+engine = "std:sampler"
+mode = "gate"
+level = 4
+release = 0.8
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-F#2-v1-1.wav"
+root = 42
+keys = [36, 44]
+velocity = [1, 63]
+loop = [65990, 114223]
+tune = 34
+volume = -21.12
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-F#2-v2-1.wav"
+root = 42
+keys = [36, 44]
+velocity = [64, 127]
+loop = [32803, 108713]
+tune = -7
+volume = -14.12
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-C3-v1-1.wav"
+root = 48
+keys = [45, 48]
+velocity = [1, 63]
+loop = [56501, 123039]
+tune = 53
+volume = -18.26
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-C3-v2-1.wav"
+root = 48
+keys = [45, 48]
+velocity = [64, 127]
+loop = [29890, 92183]
+tune = 39
+volume = -9.58
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-C#3-v1-1.wav"
+root = 49
+keys = [49, 50]
+velocity = [1, 63]
+loop = [29636, 114223]
+tune = -41
+volume = -19.74
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-C#3-v2-1.wav"
+root = 49
+keys = [49, 50]
+velocity = [64, 127]
+loop = [33169, 81163]
+tune = -40
+volume = -9.94
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-E3-v1-1.wav"
+root = 52
+keys = [51, 53]
+velocity = [1, 63]
+loop = [40853, 125243]
+tune = -15
+volume = -15.74
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-E3-v2-1.wav"
+root = 52
+keys = [51, 53]
+velocity = [64, 127]
+loop = [53488, 97693]
+tune = -52
+volume = -10.29
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-G#3-v1-1.wav"
+root = 56
+keys = [54, 58]
+velocity = [1, 63]
+loop = [25627, 109815]
+tune = 31
+volume = -17.3
+
+[[region]]
+file = "samples/timpani-roll/timpani-roll-G#3-v1-1.wav"
+root = 56
+keys = [54, 58]
+velocity = [64, 127]
+loop = [25627, 109815]
+tune = 31
+volume = -17.3

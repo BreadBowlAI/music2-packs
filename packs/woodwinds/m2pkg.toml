@@ -1,0 +1,13 @@
+[package]
+name = "@m2/woodwinds"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Recorded woodwinds: flute, piccolo, oboe, clarinet and bassoon (sustain, short), a tenor sax (sustain, vibrato, short) and recorders (VSCO 2 Community Edition and VCSL, CC0)"
+authors = ["Versilian Studios (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["woodwind", "orchestral", "classical", "cinematic", "jazz", "acoustic"]
+
+[dependencies]
+# As `m2 pack import-sfz` writes them: data instruments, played by std's Sampler.
+"@m2/core" = "2"
+std = "0.10"

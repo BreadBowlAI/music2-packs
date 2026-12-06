@@ -1,0 +1,131 @@
+# Made by `m2 pack import-sfz` from balafon.sfz.
+# Set by hand: a bar rings until it stops (one-shot); its three layers get louder and harder,
+# velocity adds half again inside each.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Balafon"
+category = "World"
+description = "A West African balafon: wooden bars over gourds that buzz, played with traditional mallets"
+tags = ["perc", "world", "warm"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 0.5
+velocity = 0.5
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C#3_vl1_rr1_Mid.wav"
+root = 61
+keys = [57, 62]
+velocity = [1, 42]
+tune = -10
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F3_vl1_rr1_Mid.wav"
+root = 65
+keys = [63, 68]
+velocity = [1, 42]
+tune = -19
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C4_vl1_rr1_Mid.wav"
+root = 72
+keys = [69, 74]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F4_vl1_rr1_Mid.wav"
+root = 77
+keys = [75, 80]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C5_vl1_rr1_Mid.wav"
+root = 84
+keys = [81, 86]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F5_vl1_rr1_Mid.wav"
+root = 89
+keys = [87, 94]
+velocity = [1, 42]
+tune = 14
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C#3_vl2_rr1_Mid.wav"
+root = 61
+keys = [57, 62]
+velocity = [43, 85]
+tune = -10
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F3_vl2_rr1_Mid.wav"
+root = 65
+keys = [63, 68]
+velocity = [43, 85]
+tune = -18
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C4_vl2_rr1_Mid.wav"
+root = 72
+keys = [69, 74]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F4_vl2_rr1_Mid.wav"
+root = 77
+keys = [75, 80]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C5_vl2_rr1_Mid.wav"
+root = 84
+keys = [81, 86]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F5_vl2_rr1_Mid.wav"
+root = 89
+keys = [87, 94]
+velocity = [43, 85]
+tune = 14
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C#3_vl3_rr1_Mid.wav"
+root = 61
+keys = [57, 62]
+velocity = [86, 127]
+tune = -9
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F3_vl3_rr1_Mid.wav"
+root = 65
+keys = [63, 68]
+velocity = [86, 127]
+tune = -17
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C4_vl3_rr1_Mid.wav"
+root = 72
+keys = [69, 74]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F4_vl3_rr1_Mid.wav"
+root = 77
+keys = [75, 80]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_C5_vl3_rr1_Mid.wav"
+root = 84
+keys = [81, 86]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/balafon/EthnicXylo_tradM_F5_vl3_rr1_Mid.wav"
+root = 89
+keys = [87, 94]
+velocity = [86, 127]
+tune = 15

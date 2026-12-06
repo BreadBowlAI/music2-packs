@@ -1,0 +1,278 @@
+# Made by `m2 pack import-sfz` from trombone-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Trombone (sustain)"
+category = "Brass"
+description = "A tenor trombone holding notes."
+tags = ["orchestra", "brass", "trombone", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = 11
+release = 0.2
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#1-v1-1.wav"
+root = 34
+keys = [32, 35]
+velocity = [1, 42]
+loop = [27210, 93063]
+volume = -28.19
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#1-v2-1.wav"
+root = 34
+keys = [32, 35]
+velocity = [43, 84]
+loop = [61566, 108491]
+volume = -20.94
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#1-v2-1.wav"
+root = 34
+keys = [32, 35]
+velocity = [85, 127]
+loop = [61566, 108491]
+volume = -20.94
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#2-v1-1.wav"
+root = 37
+keys = [36, 37]
+velocity = [1, 42]
+loop = [42200, 88655]
+volume = -29.36
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#2-v2-1.wav"
+root = 37
+keys = [36, 37]
+velocity = [43, 84]
+loop = [55842, 107389]
+volume = -24.75
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#2-v2-1.wav"
+root = 37
+keys = [36, 37]
+velocity = [85, 127]
+loop = [55842, 107389]
+volume = -24.75
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#2-v1-1.wav"
+root = 39
+keys = [38, 39]
+velocity = [1, 42]
+loop = [51938, 104083]
+volume = -29.28
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#2-v2-1.wav"
+root = 39
+keys = [38, 39]
+velocity = [43, 84]
+loop = [39291, 89757]
+volume = -24.17
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#2-v3-1.wav"
+root = 39
+keys = [38, 39]
+velocity = [85, 127]
+loop = [31083, 118409]
+volume = -20.46
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F2-v1-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [1, 42]
+loop = [15971, 83145]
+volume = -28.61
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F2-v2-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [43, 84]
+loop = [47042, 98573]
+volume = -24.52
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F2-v3-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [85, 127]
+loop = [42870, 90859]
+volume = -20.63
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#2-v1-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [1, 42]
+loop = [17177, 62207]
+volume = -30.77
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#2-v2-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [43, 84]
+loop = [31959, 86451]
+volume = -21.76
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-A#2-v3-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [85, 127]
+loop = [46108, 119511]
+volume = -15.25
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D3-v1-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+loop = [74455, 119511]
+volume = -35.47
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D3-v2-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+loop = [37609, 105185]
+volume = -28.96
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D3-v3-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+loop = [55934, 111797]
+volume = -23.02
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F3-v1-1.wav"
+root = 53
+keys = [52, 56]
+velocity = [1, 42]
+loop = [31368, 95267]
+volume = -34.41
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F3-v2-1.wav"
+root = 53
+keys = [52, 56]
+velocity = [43, 84]
+loop = [34977, 80941]
+volume = -26.18
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F3-v3-1.wav"
+root = 53
+keys = [52, 56]
+velocity = [85, 127]
+loop = [50469, 118409]
+volume = -20.69
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C4-v1-1.wav"
+root = 60
+keys = [57, 60]
+velocity = [1, 42]
+loop = [42443, 112899]
+volume = -33.83
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C4-v2-1.wav"
+root = 60
+keys = [57, 60]
+velocity = [43, 84]
+loop = [21817, 73227]
+volume = -25.17
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C4-v3-1.wav"
+root = 60
+keys = [57, 60]
+velocity = [85, 127]
+loop = [30916, 87553]
+volume = -18.51
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#4-v1-1.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 42]
+loop = [39303, 106287]
+volume = -30.47
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#4-v2-1.wav"
+root = 61
+keys = [61, 61]
+velocity = [43, 84]
+loop = [48832, 93063]
+volume = -26.16
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-C#4-v3-1.wav"
+root = 61
+keys = [61, 61]
+velocity = [85, 127]
+loop = [19079, 63309]
+volume = -19.92
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#4-v1-1.wav"
+root = 63
+keys = [62, 63]
+velocity = [1, 42]
+loop = [16399, 97471]
+volume = -34.48
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#4-v2-1.wav"
+root = 63
+keys = [62, 63]
+velocity = [43, 84]
+loop = [63692, 118409]
+volume = -27.62
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-D#4-v3-1.wav"
+root = 63
+keys = [62, 63]
+velocity = [85, 127]
+loop = [51133, 111797]
+volume = -21.39
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F4-v1-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [1, 42]
+loop = [69123, 119511]
+volume = -27.75
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F4-v2-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [43, 84]
+loop = [25725, 69921]
+volume = -22.73
+
+[[region]]
+file = "samples/trombone-sustain/trombone-sustain-F4-v3-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [85, 127]
+loop = [55293, 121715]
+volume = -17.3

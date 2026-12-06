@@ -1,0 +1,12 @@
+[package]
+name = "@m2/classic-keys"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Harpsichord, pipe organ and upright piano, recorded (VCSL, CC0)"
+authors = ["Versilian Studios (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["keys", "piano", "organ", "classical", "acoustic", "vintage"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

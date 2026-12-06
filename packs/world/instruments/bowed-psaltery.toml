@@ -1,0 +1,81 @@
+# Made by `m2 pack import-sfz` from bowed-psaltery.sfz.
+# Set by hand: held while the key is held (looped), and let ring for 0.6 s as the bow leaves.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Bowed Psaltery"
+category = "World"
+description = "A bowed psaltery: a triangle of strings played with a bow, an airy, glassy held tone"
+tags = ["strings", "acoustic", "classical", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -3
+attack = 0.05
+release = 0.6
+velocity = 0.6
+voices = 8
+turns = "key"
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_A#3_Main_LongBow_rr2.wav"
+root = 70
+keys = [65, 70]
+loop = [34016, 61810]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_C4_Main_LongBow_rr1.wav"
+root = 72
+keys = [71, 72]
+loop = [47209, 85323]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_D4_Main_LongBow_rr1.wav"
+root = 74
+keys = [73, 74]
+loop = [38263, 65414]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_E4_Main_LongBow_rr2.wav"
+root = 76
+keys = [75, 76]
+loop = [59112, 86834]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_F#4_Main_LongBow_rr1.wav"
+root = 78
+keys = [77, 78]
+loop = [21813, 65892]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_G#4_Main_LongBow_rr1.wav"
+root = 80
+keys = [79, 80]
+loop = [67369, 94424]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_A#4_Main_LongBow_rr2.wav"
+root = 82
+keys = [81, 82]
+loop = [24999, 51509]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_C5_Main_LongBow_rr1.wav"
+root = 84
+keys = [83, 84]
+loop = [31864, 81547]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_D5_Main_LongBow_rr2.wav"
+root = 86
+keys = [85, 86]
+loop = [45678, 74756]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_E5_Main_LongBow_rr2.wav"
+root = 88
+keys = [87, 88]
+loop = [30593, 72997]
+
+[[region]]
+file = "samples/bowed-psaltery/BowedPsaltery_F#5_Main_LongBow_rr2.wav"
+root = 90
+keys = [89, 95]
+loop = [21524, 58695]

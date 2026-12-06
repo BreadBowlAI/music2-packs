@@ -1,0 +1,475 @@
+# Made by `m2 pack import-sfz` from trombone-short.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Trombone (short)"
+category = "Brass"
+description = "A tenor trombone playing short notes (staccato)."
+tags = ["orchestra", "brass", "trombone", "short", "staccato"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -3
+release = 0.2
+velocity = 0.5
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v1-1.wav"
+root = 34
+keys = [32, 37]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -26.25
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v1-2.wav"
+root = 34
+keys = [32, 37]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -26.11
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v2-1.wav"
+root = 34
+keys = [32, 37]
+velocity = [32, 63]
+round_robin = [1, 2]
+tune = 33
+volume = -22.09
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v2-2.wav"
+root = 34
+keys = [32, 37]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -21.92
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v3-1.wav"
+root = 34
+keys = [32, 37]
+velocity = [64, 95]
+round_robin = [1, 2]
+tune = 13
+volume = -18.39
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v3-2.wav"
+root = 34
+keys = [32, 37]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -17.8
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v4-1.wav"
+root = 34
+keys = [32, 37]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -13.91
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#1-v4-2.wav"
+root = 34
+keys = [32, 37]
+velocity = [96, 127]
+round_robin = [2, 2]
+tune = -12
+volume = -12.67
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v1-1.wav"
+root = 41
+keys = [38, 43]
+velocity = [1, 31]
+round_robin = [1, 2]
+tune = -5
+volume = -25.01
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v1-2.wav"
+root = 41
+keys = [38, 43]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -24.64
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v2-1.wav"
+root = 41
+keys = [38, 43]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -18.94
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v2-2.wav"
+root = 41
+keys = [38, 43]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -17.9
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v3-1.wav"
+root = 41
+keys = [38, 43]
+velocity = [64, 95]
+round_robin = [1, 2]
+tune = 6
+volume = -13.49
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v3-2.wav"
+root = 41
+keys = [38, 43]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -13.26
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v4-1.wav"
+root = 41
+keys = [38, 43]
+velocity = [96, 127]
+round_robin = [1, 2]
+tune = -6
+volume = -9.8
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F2-v4-2.wav"
+root = 41
+keys = [38, 43]
+velocity = [96, 127]
+round_robin = [2, 2]
+tune = -8
+volume = -7.4
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v1-1.wav"
+root = 46
+keys = [44, 49]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -25.64
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v1-2.wav"
+root = 46
+keys = [44, 49]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -23.74
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v2-1.wav"
+root = 46
+keys = [44, 49]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -18.28
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v2-2.wav"
+root = 46
+keys = [44, 49]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -17.76
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v3-1.wav"
+root = 46
+keys = [44, 49]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -8.55
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v3-2.wav"
+root = 46
+keys = [44, 49]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -7.55
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v4-1.wav"
+root = 46
+keys = [44, 49]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -2.7
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#2-v4-2.wav"
+root = 46
+keys = [44, 49]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -1.5
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v1-1.wav"
+root = 53
+keys = [50, 55]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -29.91
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v1-2.wav"
+root = 53
+keys = [50, 55]
+velocity = [1, 31]
+round_robin = [2, 2]
+tune = 7
+volume = -29.56
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v2-1.wav"
+root = 53
+keys = [50, 55]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -21.78
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v2-2.wav"
+root = 53
+keys = [50, 55]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -21.61
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v3-1.wav"
+root = 53
+keys = [50, 55]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -17.16
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v3-2.wav"
+root = 53
+keys = [50, 55]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -16.6
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v4-1.wav"
+root = 53
+keys = [50, 55]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -7.16
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F3-v4-2.wav"
+root = 53
+keys = [50, 55]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -4.14
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v1-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -23.69
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v1-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [1, 31]
+round_robin = [2, 2]
+tune = -9
+volume = -22.98
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v2-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -18.34
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v2-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -17.39
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v3-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -11.57
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v3-2.wav"
+root = 58
+keys = [56, 59]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -11.07
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v4-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -1.99
+
+[[region]]
+file = "samples/trombone-short/trombone-short-A#3-v4-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -2.32
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v1-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -27.67
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v1-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -27.17
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v2-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -22.33
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v2-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -22.24
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v3-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -16.96
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v3-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -16.58
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v4-1.wav"
+root = 62
+keys = [60, 63]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5.87
+
+[[region]]
+file = "samples/trombone-short/trombone-short-D4-v4-2.wav"
+root = 62
+keys = [60, 63]
+velocity = [96, 127]
+round_robin = [2, 2]
+tune = 9
+volume = -4.76
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v1-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [1, 31]
+round_robin = [1, 2]
+tune = 14
+volume = -23.09
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v1-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [1, 31]
+round_robin = [2, 2]
+tune = -8
+volume = -22
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v2-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -18.69
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v2-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -17.35
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v3-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -13.59
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v3-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [64, 95]
+round_robin = [2, 2]
+tune = 5
+volume = -10.65
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v4-1.wav"
+root = 65
+keys = [64, 67]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -4.07
+
+[[region]]
+file = "samples/trombone-short/trombone-short-F4-v4-2.wav"
+root = 65
+keys = [64, 67]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -3.21

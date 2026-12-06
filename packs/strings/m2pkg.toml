@@ -1,0 +1,13 @@
+[package]
+name = "@m2/strings"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Recorded orchestral strings: violin, viola and cello sections (sustain, short, pizzicato), a solo violin, a double bass and a harp, from VSCO 2 Community Edition"
+authors = ["Versilian Studios (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["strings", "orchestral", "cinematic", "classical", "acoustic"]
+
+[dependencies]
+# As `m2 pack import-sfz` writes them: data instruments, played by std's Sampler.
+"@m2/core" = "2"
+std = "0.10"

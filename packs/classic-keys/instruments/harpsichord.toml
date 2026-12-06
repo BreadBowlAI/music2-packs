@@ -1,0 +1,694 @@
+# Made by `m2 pack import-sfz` from harpsichord.sfz.
+# Set by hand: a harpsichord barely changes loudness with touch, so velocity moves the level only a
+# quarter as much as a piano; its dampers stop a string in about 0.15 s once the key is up.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Harpsichord"
+category = "Keys"
+description = "A double-manual harpsichord, every note of its five octaves recorded, with the sound of its jacks falling back as you let go"
+tags = ["keys", "classical", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = -8.5
+release = 0.15
+velocity = 0.25
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F0_rr1.wav"
+root = 29
+keys = [27, 29]
+tune = 8
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F#0_rr1.wav"
+root = 30
+keys = [30, 30]
+tune = 16
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G0_rr1.wav"
+root = 31
+keys = [31, 31]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G#0_rr1.wav"
+root = 32
+keys = [32, 32]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A0_rr1.wav"
+root = 33
+keys = [33, 33]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A#0_rr1.wav"
+root = 34
+keys = [34, 34]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_B0_rr1.wav"
+root = 35
+keys = [35, 35]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C1_rr1.wav"
+root = 36
+keys = [36, 36]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C#1_rr1.wav"
+root = 37
+keys = [37, 37]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D1_rr1.wav"
+root = 38
+keys = [38, 38]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D#1_rr1.wav"
+root = 39
+keys = [39, 39]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_E1_rr1.wav"
+root = 40
+keys = [40, 40]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F1_rr1.wav"
+root = 41
+keys = [41, 41]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F#1_rr1.wav"
+root = 42
+keys = [42, 42]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G1_rr1.wav"
+root = 43
+keys = [43, 43]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G#1_rr1.wav"
+root = 44
+keys = [44, 44]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A1_rr1.wav"
+root = 45
+keys = [45, 45]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A#1_rr1.wav"
+root = 46
+keys = [46, 46]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_B1_rr1.wav"
+root = 47
+keys = [47, 47]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C2_rr1.wav"
+root = 48
+keys = [48, 48]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C#2_rr1.wav"
+root = 49
+keys = [49, 49]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D2_rr1.wav"
+root = 50
+keys = [50, 50]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D#2_rr1.wav"
+root = 51
+keys = [51, 51]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_E2_rr1.wav"
+root = 52
+keys = [52, 52]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F2_rr1.wav"
+root = 53
+keys = [53, 53]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F#2_rr1.wav"
+root = 54
+keys = [54, 54]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G2_rr1.wav"
+root = 55
+keys = [55, 55]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G#2_rr1.wav"
+root = 56
+keys = [56, 56]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A2_rr1.wav"
+root = 57
+keys = [57, 57]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A#2_rr1.wav"
+root = 58
+keys = [58, 58]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_B2_rr1.wav"
+root = 59
+keys = [59, 59]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C3_rr1.wav"
+root = 60
+keys = [60, 60]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C#3_rr1.wav"
+root = 61
+keys = [61, 61]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D3_rr1.wav"
+root = 62
+keys = [62, 62]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D#3_rr1.wav"
+root = 63
+keys = [63, 63]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_E3_rr1.wav"
+root = 64
+keys = [64, 64]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F3_rr1.wav"
+root = 65
+keys = [65, 65]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F#3_rr1.wav"
+root = 66
+keys = [66, 66]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G3_rr1.wav"
+root = 67
+keys = [67, 67]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G#3_rr1.wav"
+root = 68
+keys = [68, 68]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A3_rr1.wav"
+root = 69
+keys = [69, 69]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A#3_rr1.wav"
+root = 70
+keys = [70, 70]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_B3_rr1.wav"
+root = 71
+keys = [71, 71]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C4_rr1.wav"
+root = 72
+keys = [72, 72]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C#4_rr1.wav"
+root = 73
+keys = [73, 73]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D4_rr1.wav"
+root = 74
+keys = [74, 74]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D#4_rr1.wav"
+root = 75
+keys = [75, 75]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_E4_rr1.wav"
+root = 76
+keys = [76, 76]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F4_rr1.wav"
+root = 77
+keys = [77, 77]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F#4_rr1.wav"
+root = 78
+keys = [78, 78]
+tune = 7
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G4_rr1.wav"
+root = 79
+keys = [79, 79]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_G#4_rr1.wav"
+root = 80
+keys = [80, 80]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A4_rr1.wav"
+root = 81
+keys = [81, 81]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_A#4_rr1.wav"
+root = 82
+keys = [82, 82]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_B4_rr1.wav"
+root = 83
+keys = [83, 83]
+tune = 9
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C5_rr1.wav"
+root = 84
+keys = [84, 84]
+tune = 6
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_C#5_rr1.wav"
+root = 85
+keys = [85, 85]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D5_rr1.wav"
+root = 86
+keys = [86, 86]
+tune = 6
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_D#5_rr1.wav"
+root = 87
+keys = [87, 87]
+tune = 7
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_E5_rr1.wav"
+root = 88
+keys = [88, 88]
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Sus_Main_F5_rr1.wav"
+root = 89
+keys = [89, 92]
+tune = 6
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F0_rr1.wav"
+root = 29
+keys = [27, 29]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F#0_rr1.wav"
+root = 30
+keys = [30, 30]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G0_rr1.wav"
+root = 31
+keys = [31, 31]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G#0_rr1.wav"
+root = 32
+keys = [32, 32]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A0_rr1.wav"
+root = 33
+keys = [33, 33]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A#0_rr1.wav"
+root = 34
+keys = [34, 34]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_B0_rr1.wav"
+root = 35
+keys = [35, 35]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C1_rr1.wav"
+root = 36
+keys = [36, 36]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C#1_rr1.wav"
+root = 37
+keys = [37, 37]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D1_rr1.wav"
+root = 38
+keys = [38, 38]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D#1_rr1.wav"
+root = 39
+keys = [39, 39]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_E1_rr1.wav"
+root = 40
+keys = [40, 40]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F1_rr1.wav"
+root = 41
+keys = [41, 41]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F#1_rr1.wav"
+root = 42
+keys = [42, 42]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G1_rr1.wav"
+root = 43
+keys = [43, 43]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G#1_rr1.wav"
+root = 44
+keys = [44, 44]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A1_rr1.wav"
+root = 45
+keys = [45, 45]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A#1_rr1.wav"
+root = 46
+keys = [46, 46]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_B1_rr1.wav"
+root = 47
+keys = [47, 47]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C2_rr1.wav"
+root = 48
+keys = [48, 48]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C#2_rr1.wav"
+root = 49
+keys = [49, 49]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D2_rr1.wav"
+root = 50
+keys = [50, 50]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D#2_rr1.wav"
+root = 51
+keys = [51, 51]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_E2_rr1.wav"
+root = 52
+keys = [52, 52]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F2_rr1.wav"
+root = 53
+keys = [53, 53]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F#2_rr1.wav"
+root = 54
+keys = [54, 54]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G2_rr1.wav"
+root = 55
+keys = [55, 55]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G#2_rr1.wav"
+root = 56
+keys = [56, 56]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A2_rr1.wav"
+root = 57
+keys = [57, 57]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A#2_rr1.wav"
+root = 58
+keys = [58, 58]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_B2_rr1.wav"
+root = 59
+keys = [59, 59]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C3_rr1.wav"
+root = 60
+keys = [60, 60]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C#3_rr1.wav"
+root = 61
+keys = [61, 61]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D3_rr1.wav"
+root = 62
+keys = [62, 62]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D#3_rr1.wav"
+root = 63
+keys = [63, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_E3_rr1.wav"
+root = 64
+keys = [64, 64]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F3_rr1.wav"
+root = 65
+keys = [65, 65]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F#3_rr1.wav"
+root = 66
+keys = [66, 66]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G3_rr1.wav"
+root = 67
+keys = [67, 67]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G#3_rr1.wav"
+root = 68
+keys = [68, 68]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A3_rr1.wav"
+root = 69
+keys = [69, 69]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A#3_rr1.wav"
+root = 70
+keys = [70, 70]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_B3_rr1.wav"
+root = 71
+keys = [71, 71]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C4_rr1.wav"
+root = 72
+keys = [72, 72]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C#4_rr1.wav"
+root = 73
+keys = [73, 73]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D4_rr1.wav"
+root = 74
+keys = [74, 74]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D#4_rr1.wav"
+root = 75
+keys = [75, 75]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_E4_rr1.wav"
+root = 76
+keys = [76, 76]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F4_rr1.wav"
+root = 77
+keys = [77, 77]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F#4_rr1.wav"
+root = 78
+keys = [78, 78]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G4_rr1.wav"
+root = 79
+keys = [79, 79]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_G#4_rr1.wav"
+root = 80
+keys = [80, 80]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A4_rr1.wav"
+root = 81
+keys = [81, 81]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_A#4_rr1.wav"
+root = 82
+keys = [82, 82]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_B4_rr1.wav"
+root = 83
+keys = [83, 83]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C5_rr1.wav"
+root = 84
+keys = [84, 84]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_C#5_rr1.wav"
+root = 85
+keys = [85, 85]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D5_rr1.wav"
+root = 86
+keys = [86, 86]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_D#5_rr1.wav"
+root = 87
+keys = [87, 87]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_E5_rr1.wav"
+root = 88
+keys = [88, 88]
+trigger = "release"
+
+[[region]]
+file = "samples/harpsichord/Harpsi4_Rel_Main_F5_rr1.wav"
+root = 89
+keys = [89, 92]
+trigger = "release"

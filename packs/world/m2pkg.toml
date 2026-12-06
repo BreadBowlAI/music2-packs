@@ -1,0 +1,12 @@
+[package]
+name = "@m2/world"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Kalimba, mbira, balafon, dan tranh, sitar, harmonicas, ocarina, didgeridoo, strumstick, folk harp, hand chimes, bowed psaltery and hand percussion, recorded (VCSL and the Discord SFZ GM Bank, CC0)"
+authors = ["Versilian Studios (recordings)", "Dr. Narayan Bhagawan Raikar (sitar recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["world", "pluck", "perc", "drums", "acoustic", "bells"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

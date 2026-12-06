@@ -1,0 +1,651 @@
+# Made by `m2 pack import-sfz` from m2-08-black_staccato.sfz.
+# Set by hand: 2 of its 4 takes (memory); release sounds 12.2 dB down, as the SFZ's Release volume
+# (CC 27) starts; velocity 0.5, as its layers each reach full level at their top velocity.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Black Guitar (Muted)"
+category = "Guitar"
+description = "The black H\u00f6fner played short and palm-muted: soft, thumpy notes for riffs"
+tags = ["guitar", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = -4
+attack = 0.01
+release = 0.25
+velocity = 0.5
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/black/stac/staccato_e3_rr2.wav"
+root = 40
+keys = [40, 40]
+round_robin = [2, 2]
+tune = -27
+
+[[region]]
+file = "samples/black/stac/staccato_e3_rr1.wav"
+root = 40
+keys = [40, 40]
+round_robin = [1, 2]
+tune = -14
+
+[[region]]
+file = "samples/black/stac/staccato_f3_rr2.wav"
+root = 41
+keys = [41, 41]
+round_robin = [2, 2]
+tune = -17
+
+[[region]]
+file = "samples/black/stac/staccato_f3_rr1.wav"
+root = 41
+keys = [41, 41]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_gb3_rr2.wav"
+root = 42
+keys = [42, 42]
+round_robin = [2, 2]
+tune = -6
+
+[[region]]
+file = "samples/black/stac/staccato_gb3_rr1.wav"
+root = 42
+keys = [42, 42]
+round_robin = [1, 2]
+tune = -15
+
+[[region]]
+file = "samples/black/stac/staccato_g3_rr2.wav"
+root = 43
+keys = [43, 43]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_g3_rr1.wav"
+root = 43
+keys = [43, 43]
+round_robin = [1, 2]
+tune = -5
+
+[[region]]
+file = "samples/black/stac/staccato_ab3_rr2.wav"
+root = 44
+keys = [44, 44]
+round_robin = [2, 2]
+tune = 24
+
+[[region]]
+file = "samples/black/stac/staccato_ab3_rr1.wav"
+root = 44
+keys = [44, 44]
+round_robin = [1, 2]
+tune = 21
+
+[[region]]
+file = "samples/black/stac/staccato_a3_rr2.wav"
+root = 45
+keys = [45, 45]
+round_robin = [2, 2]
+tune = -5
+
+[[region]]
+file = "samples/black/stac/staccato_a3_rr1.wav"
+root = 45
+keys = [45, 45]
+round_robin = [1, 2]
+tune = -5
+
+[[region]]
+file = "samples/black/stac/staccato_bb3_rr2.wav"
+root = 46
+keys = [46, 46]
+round_robin = [2, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_bb3_rr1.wav"
+root = 46
+keys = [46, 46]
+round_robin = [1, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_b3_rr2.wav"
+root = 47
+keys = [47, 47]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_b3_rr1.wav"
+root = 47
+keys = [47, 47]
+round_robin = [1, 2]
+tune = 31
+
+[[region]]
+file = "samples/black/stac/staccato_c4_rr2.wav"
+root = 48
+keys = [48, 48]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_c4_rr1.wav"
+root = 48
+keys = [48, 48]
+round_robin = [1, 2]
+tune = 6
+
+[[region]]
+file = "samples/black/stac/staccato_db4_rr2.wav"
+root = 49
+keys = [49, 49]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_db4_rr1.wav"
+root = 49
+keys = [49, 49]
+round_robin = [1, 2]
+tune = 16
+
+[[region]]
+file = "samples/black/stac/staccato_d4_rr2.wav"
+root = 50
+keys = [50, 50]
+round_robin = [2, 2]
+tune = -23
+
+[[region]]
+file = "samples/black/stac/staccato_d4_rr1.wav"
+root = 50
+keys = [50, 50]
+round_robin = [1, 2]
+tune = -26
+
+[[region]]
+file = "samples/black/stac/staccato_eb4_rr2.wav"
+root = 51
+keys = [51, 51]
+round_robin = [2, 2]
+tune = -18
+
+[[region]]
+file = "samples/black/stac/staccato_eb4_rr1.wav"
+root = 51
+keys = [51, 51]
+round_robin = [1, 2]
+tune = -6
+
+[[region]]
+file = "samples/black/stac/staccato_e4_rr2.wav"
+root = 52
+keys = [52, 52]
+round_robin = [2, 2]
+tune = -17
+
+[[region]]
+file = "samples/black/stac/staccato_e4_rr1.wav"
+root = 52
+keys = [52, 52]
+round_robin = [1, 2]
+tune = -16
+
+[[region]]
+file = "samples/black/stac/staccato_f4_rr2.wav"
+root = 53
+keys = [53, 53]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/black/stac/staccato_f4_rr1.wav"
+root = 53
+keys = [53, 53]
+round_robin = [1, 2]
+tune = -13
+
+[[region]]
+file = "samples/black/stac/staccato_gb4_rr2.wav"
+root = 54
+keys = [54, 54]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/black/stac/staccato_gb4_rr1.wav"
+root = 54
+keys = [54, 54]
+round_robin = [1, 2]
+tune = -7
+
+[[region]]
+file = "samples/black/stac/staccato_g4_rr2.wav"
+root = 55
+keys = [55, 55]
+round_robin = [2, 2]
+tune = -10
+
+[[region]]
+file = "samples/black/stac/staccato_g4_rr1.wav"
+root = 55
+keys = [55, 55]
+round_robin = [1, 2]
+tune = -11
+
+[[region]]
+file = "samples/black/stac/staccato_ab4_rr2.wav"
+root = 56
+keys = [56, 56]
+round_robin = [2, 2]
+tune = -6
+
+[[region]]
+file = "samples/black/stac/staccato_ab4_rr1.wav"
+root = 56
+keys = [56, 56]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_a4_rr2.wav"
+root = 57
+keys = [57, 57]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_a4_rr1.wav"
+root = 57
+keys = [57, 57]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_bb4_rr2.wav"
+root = 58
+keys = [58, 58]
+round_robin = [2, 2]
+tune = -6
+
+[[region]]
+file = "samples/black/stac/staccato_bb4_rr1.wav"
+root = 58
+keys = [58, 58]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_b4_rr2.wav"
+root = 59
+keys = [59, 59]
+round_robin = [2, 2]
+tune = -7
+
+[[region]]
+file = "samples/black/stac/staccato_b4_rr1.wav"
+root = 59
+keys = [59, 59]
+round_robin = [1, 2]
+tune = -15
+
+[[region]]
+file = "samples/black/stac/staccato_c5_rr2.wav"
+root = 60
+keys = [60, 60]
+round_robin = [2, 2]
+tune = 18
+
+[[region]]
+file = "samples/black/stac/staccato_c5_rr1.wav"
+root = 60
+keys = [60, 60]
+round_robin = [1, 2]
+tune = 17
+
+[[region]]
+file = "samples/black/stac/staccato_db5_rr2.wav"
+root = 61
+keys = [61, 61]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_db5_rr1.wav"
+root = 61
+keys = [61, 61]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_d5_rr2.wav"
+root = 62
+keys = [62, 62]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_d5_rr1.wav"
+root = 62
+keys = [62, 62]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_eb5_rr2.wav"
+root = 63
+keys = [63, 63]
+round_robin = [2, 2]
+tune = 5
+
+[[region]]
+file = "samples/black/stac/staccato_eb5_rr1.wav"
+root = 63
+keys = [63, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_e5_rr2.wav"
+root = 64
+keys = [64, 64]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_e5_rr1.wav"
+root = 64
+keys = [64, 64]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_f5_rr2.wav"
+root = 65
+keys = [65, 65]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_f5_rr1.wav"
+root = 65
+keys = [65, 65]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_gb5_rr2.wav"
+root = 66
+keys = [66, 66]
+round_robin = [2, 2]
+tune = 15
+
+[[region]]
+file = "samples/black/stac/staccato_gb5_rr1.wav"
+root = 66
+keys = [66, 66]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_g5_rr2.wav"
+root = 67
+keys = [67, 67]
+round_robin = [2, 2]
+tune = 20
+
+[[region]]
+file = "samples/black/stac/staccato_g5_rr1.wav"
+root = 67
+keys = [67, 67]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_ab5_rr2.wav"
+root = 68
+keys = [68, 68]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_ab5_rr1.wav"
+root = 68
+keys = [68, 68]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_a5_rr2.wav"
+root = 69
+keys = [69, 69]
+round_robin = [2, 2]
+tune = 8
+
+[[region]]
+file = "samples/black/stac/staccato_a5_rr1.wav"
+root = 69
+keys = [69, 69]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_bb5_rr2.wav"
+root = 70
+keys = [70, 70]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/black/stac/staccato_bb5_rr1.wav"
+root = 70
+keys = [70, 70]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/black/stac/staccato_b5_rr2.wav"
+root = 71
+keys = [71, 71]
+round_robin = [2, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_b5_rr1.wav"
+root = 71
+keys = [71, 71]
+round_robin = [1, 2]
+tune = 5
+
+[[region]]
+file = "samples/black/stac/staccato_c6_rr2.wav"
+root = 72
+keys = [72, 72]
+round_robin = [2, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_c6_rr1.wav"
+root = 72
+keys = [72, 72]
+round_robin = [1, 2]
+tune = 5
+
+[[region]]
+file = "samples/black/stac/staccato_db6_rr2.wav"
+root = 73
+keys = [73, 73]
+round_robin = [2, 2]
+tune = 6
+
+[[region]]
+file = "samples/black/stac/staccato_db6_rr1.wav"
+root = 73
+keys = [73, 73]
+round_robin = [1, 2]
+tune = 12
+
+[[region]]
+file = "samples/black/stac/staccato_d6_rr2.wav"
+root = 74
+keys = [74, 74]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/black/stac/staccato_d6_rr1.wav"
+root = 74
+keys = [74, 74]
+round_robin = [1, 2]
+tune = 20
+
+[[region]]
+file = "samples/black/stac/staccato_eb6_rr2.wav"
+root = 75
+keys = [75, 75]
+round_robin = [2, 2]
+tune = 13
+
+[[region]]
+file = "samples/black/stac/staccato_eb6_rr1.wav"
+root = 75
+keys = [75, 75]
+round_robin = [1, 2]
+tune = 12
+
+[[region]]
+file = "samples/black/stac/staccato_e6_rr2.wav"
+root = 76
+keys = [76, 76]
+round_robin = [2, 2]
+tune = 7
+
+[[region]]
+file = "samples/black/stac/staccato_e6_rr1.wav"
+root = 76
+keys = [76, 76]
+round_robin = [1, 2]
+tune = 17
+
+[[region]]
+file = "samples/black/stac/staccato_f6_rr2.wav"
+root = 77
+keys = [77, 77]
+round_robin = [2, 2]
+tune = 8
+
+[[region]]
+file = "samples/black/stac/staccato_f6_rr1.wav"
+root = 77
+keys = [77, 77]
+round_robin = [1, 2]
+tune = 7
+
+[[region]]
+file = "samples/black/stac/staccato_gb6_rr2.wav"
+root = 78
+keys = [78, 78]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/black/stac/staccato_gb6_rr1.wav"
+root = 78
+keys = [78, 78]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_g6_rr2.wav"
+root = 79
+keys = [79, 79]
+round_robin = [2, 2]
+tune = 20
+
+[[region]]
+file = "samples/black/stac/staccato_g6_rr1.wav"
+root = 79
+keys = [79, 79]
+round_robin = [1, 2]
+tune = 17
+
+[[region]]
+file = "samples/black/stac/staccato_ab6_rr2.wav"
+root = 80
+keys = [80, 80]
+round_robin = [2, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_ab6_rr1.wav"
+root = 80
+keys = [80, 80]
+round_robin = [1, 2]
+tune = 13
+
+[[region]]
+file = "samples/black/stac/staccato_a6_rr2.wav"
+root = 81
+keys = [81, 81]
+round_robin = [2, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_a6_rr1.wav"
+root = 81
+keys = [81, 81]
+round_robin = [1, 2]
+tune = 6
+
+[[region]]
+file = "samples/black/stac/staccato_bb6_rr2.wav"
+root = 82
+keys = [82, 82]
+round_robin = [2, 2]
+tune = 15
+
+[[region]]
+file = "samples/black/stac/staccato_bb6_rr1.wav"
+root = 82
+keys = [82, 82]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_b6_rr2.wav"
+root = 83
+keys = [83, 83]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/black/stac/staccato_b6_rr1.wav"
+root = 83
+keys = [83, 83]
+round_robin = [1, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_c7_rr2.wav"
+root = 84
+keys = [84, 84]
+round_robin = [2, 2]
+tune = 9
+
+[[region]]
+file = "samples/black/stac/staccato_c7_rr1.wav"
+root = 84
+keys = [84, 84]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_db7_rr2.wav"
+root = 85
+keys = [85, 85]
+round_robin = [2, 2]
+tune = 11
+
+[[region]]
+file = "samples/black/stac/staccato_db7_rr1.wav"
+root = 85
+keys = [85, 85]
+round_robin = [1, 2]
+tune = 10
+
+[[region]]
+file = "samples/black/stac/staccato_d7_rr2.wav"
+root = 86
+keys = [86, 86]
+round_robin = [2, 2]
+tune = 13
+
+[[region]]
+file = "samples/black/stac/staccato_d7_rr1.wav"
+root = 86
+keys = [86, 86]
+round_robin = [1, 2]
+tune = 10

@@ -1,0 +1,54 @@
+# Made by `m2 pack import-sfz` from gong.sfz.
+# Set by hand: a gong rings to its end (one-shot); four layers on C4, and velocity adds 40% again.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Gong"
+category = "Percussion"
+description = "An orchestral gong (tam-tam): C4 a hit, soft to very loud; D4 a second gong; E4 a scrape"
+tags = ["cymbal", "orchestral"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -7.5
+velocity = 0.4
+voices = 6
+turns = "key"
+
+[[region]]
+file = "samples/gong/gong_p.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 32]
+
+[[region]]
+file = "samples/gong/gong_mf.wav"
+root = 60
+keys = [60, 60]
+velocity = [33, 63]
+
+[[region]]
+file = "samples/gong/gong_f.wav"
+root = 60
+keys = [60, 60]
+velocity = [64, 95]
+
+[[region]]
+file = "samples/gong/gong_fff.wav"
+root = 60
+keys = [60, 60]
+velocity = [96, 127]
+
+[[region]]
+file = "samples/gong/gong_2_mp.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/gong/gong_2_f.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/gong/gong_scrape_mf.wav"
+root = 64
+keys = [64, 64]

@@ -1,0 +1,1150 @@
+# Made by `m2 pack import-sfz` from orchestral-kit.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Orchestral Percussion Kit"
+category = "Percussion"
+description = "The orchestra's drums and cymbals on one keyboard, on the General MIDI keys: concert bass drum (C1), snare (D1), crash cymbals (C#2), gong (A#1), triangle (G#4, A4) and more."
+tags = ["orchestra", "percussion", "drums", "cymbals", "gong", "triangle", "snare", "bass drum", "kit"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 0
+release = 1
+velocity = 0.5
+voices = 64
+turns = "key"
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v1-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 18]
+round_robin = [1, 2]
+volume = -32.1
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v1-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 18]
+round_robin = [2, 2]
+volume = -31.12
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v2-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [19, 36]
+round_robin = [1, 2]
+volume = -24.02
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v2-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [19, 36]
+round_robin = [2, 2]
+volume = -25.61
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v3-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [37, 54]
+round_robin = [1, 2]
+volume = -20.65
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v3-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [37, 54]
+round_robin = [2, 2]
+volume = -22.2
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v4-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [55, 72]
+round_robin = [1, 2]
+volume = -16.24
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v4-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [55, 72]
+round_robin = [2, 2]
+volume = -19.09
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v5-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [73, 90]
+round_robin = [1, 2]
+volume = -12.74
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v5-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [73, 90]
+round_robin = [2, 2]
+volume = -13.48
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v6-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [91, 108]
+round_robin = [1, 2]
+volume = -9.29
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v6-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [91, 108]
+round_robin = [2, 2]
+volume = -9.1
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v7-rr1-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [109, 127]
+round_robin = [1, 2]
+volume = -5.44
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/36-bass-drum-BDrumNewhit-v7-rr2-Sum.wav"
+root = 36
+keys = [36, 36]
+velocity = [109, 127]
+round_robin = [2, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v1-rr1-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -23.52
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v1-rr2-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -23.15
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v2-rr1-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -16.85
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v2-rr2-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -15.01
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v3-rr1-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -10.28
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v3-rr2-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -6.68
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v4-rr1-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/37-snare-drum-taps-Snare2-taps-v4-rr2-Sum.wav"
+root = 37
+keys = [37, 37]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -5.88
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v1-rr1-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 25]
+round_robin = [1, 2]
+volume = -33.3
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v1-rr2-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 25]
+round_robin = [2, 2]
+volume = -33.31
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v3-rr1-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [26, 50]
+round_robin = [1, 2]
+volume = -26.21
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v3-rr2-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [26, 50]
+round_robin = [2, 2]
+volume = -25.02
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v5-rr1-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [51, 76]
+round_robin = [1, 2]
+volume = -15.93
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v5-rr2-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [51, 76]
+round_robin = [2, 2]
+volume = -16.52
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v7-rr1-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [77, 101]
+round_robin = [1, 2]
+volume = -7.9
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v7-rr2-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [77, 101]
+round_robin = [2, 2]
+volume = -9.27
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v9-rr1-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [102, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/38-snare-drum-Snare2-HitSN-v9-rr2-Sum.wav"
+root = 38
+keys = [38, 38]
+velocity = [102, 127]
+round_robin = [2, 2]
+volume = -5.44
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/39-snare-drum-roll-Snare2-rollSN-v1-rr1-Sum.wav"
+root = 39
+keys = [39, 39]
+velocity = [1, 42]
+volume = -21.59
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/39-snare-drum-roll-Snare2-rollSN-v3-rr1-Sum.wav"
+root = 39
+keys = [39, 39]
+velocity = [43, 84]
+volume = -13.36
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/39-snare-drum-roll-Snare2-rollSN-v5-rr1-Sum.wav"
+root = 39
+keys = [39, 39]
+velocity = [85, 127]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v1-rr1-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -26.33
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v1-rr2-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -24.62
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v3-rr1-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -16.61
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v3-rr2-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -16.86
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v5-rr1-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -8.86
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v5-rr2-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -8.81
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v6-rr1-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5.14
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/40-snare-drum-snares-off-Snare2-HitNS-v6-rr2-Sum.wav"
+root = 40
+keys = [40, 40]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/46-gong-tam-tam-gongHit-p.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 31]
+volume = -23.99
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/46-gong-tam-tam-gongHit-mf.wav"
+root = 46
+keys = [46, 46]
+velocity = [32, 63]
+volume = -14.52
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/46-gong-tam-tam-gongHit-f.wav"
+root = 46
+keys = [46, 46]
+velocity = [64, 95]
+volume = -9.8
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/46-gong-tam-tam-gongHit-fff.wav"
+root = 46
+keys = [46, 46]
+velocity = [96, 127]
+volume = -5.01
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/47-suspended-cymbal-swell-short-susCymb1-cresc-Short-v1.wav"
+root = 47
+keys = [47, 47]
+volume = -10.46
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/48-suspended-cymbal-swell-long-susCymb1-cresc-Long-v1.wav"
+root = 48
+keys = [48, 48]
+volume = -10.41
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-pp-rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -20.88
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-pp-rr2.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -21.48
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-mp-rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -13.69
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-mp-rr2.wav"
+root = 49
+keys = [49, 49]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -12.31
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-mf-rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -8.95
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-mf-rr2.wav"
+root = 49
+keys = [49, 49]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -7.35
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-ff-rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/49-crash-cymbals-pair-cymbal-crash1-ff-rr2.wav"
+root = 49
+keys = [49, 49]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -6.82
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-pp-rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -31.72
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-pp-rr2.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -27.68
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-mp-rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -20.28
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-mp-rr2.wav"
+root = 51
+keys = [51, 51]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -20.93
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-f-rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -13.23
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-f-rr2.wav"
+root = 51
+keys = [51, 51]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -14.24
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-fff-rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/51-suspended-cymbal-soft-mallet-susCymb1-hit-fff-rr2.wav"
+root = 51
+keys = [51, 51]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -8.4
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/53-tambourine-shake-Tamb1-Shake-v1-rr1-Sum.wav"
+root = 53
+keys = [53, 53]
+round_robin = [1, 2]
+volume = -9.79
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/53-tambourine-shake-Tamb1-Shake-v1-rr2-Sum.wav"
+root = 53
+keys = [53, 53]
+round_robin = [2, 2]
+volume = -5.96
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/54-tambourine-Tamb1-Hit-v1-rr1-Sum.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -16.66
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/54-tambourine-Tamb1-Hit-v1-rr2-Sum.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -17.03
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/54-tambourine-Tamb1-Hit-v2-rr1-Sum.wav"
+root = 54
+keys = [54, 54]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -9.51
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/54-tambourine-Tamb1-Hit-v2-rr2-Sum.wav"
+root = 54
+keys = [54, 54]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -6.92
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/55-tambourine-roll-Tamb1-Roll-v1-rr1-Sum.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 42]
+volume = -20.55
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/55-tambourine-roll-Tamb1-Roll-v2-rr1-Sum.wav"
+root = 55
+keys = [55, 55]
+velocity = [43, 84]
+volume = -14.46
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/55-tambourine-roll-Tamb1-Roll-v3-rr1-Sum.wav"
+root = 55
+keys = [55, 55]
+velocity = [85, 127]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v1-rr1-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -24.12
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v1-rr2-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -21.65
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v2-rr1-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -15.54
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v2-rr2-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -15.93
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v3-rr1-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -10.41
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v3-rr2-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -7.09
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v4-rr1-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/56-cowbell-Cowbell1-Hit-v4-rr2-Sum.wav"
+root = 56
+keys = [56, 56]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -6.35
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-pp-rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 31]
+round_robin = [1, 2]
+volume = -26.53
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-pp-rr2.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 31]
+round_robin = [2, 2]
+volume = -27.93
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-mp-rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [32, 63]
+round_robin = [1, 2]
+volume = -18.09
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-mp-rr2.wav"
+root = 59
+keys = [59, 59]
+velocity = [32, 63]
+round_robin = [2, 2]
+volume = -17.64
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-f-rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [64, 95]
+round_robin = [1, 2]
+volume = -6.59
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-f-rr2.wav"
+root = 59
+keys = [59, 59]
+velocity = [64, 95]
+round_robin = [2, 2]
+volume = -8.53
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-fff-rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [96, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/59-suspended-cymbal-stick-susCymb1-hitstick-fff-rr2.wav"
+root = 59
+keys = [59, 59]
+velocity = [96, 127]
+round_robin = [2, 2]
+volume = -5.79
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/67-anvil-Anvil-Hit1-v1-Sum.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 42]
+volume = -19.45
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/67-anvil-Anvil-Hit1-v2-Sum.wav"
+root = 67
+keys = [67, 67]
+velocity = [43, 84]
+volume = -12.42
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/67-anvil-Anvil-Hit1-v3-Sum.wav"
+root = 67
+keys = [67, 67]
+velocity = [85, 127]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/68-brake-drum-BrakeDrum1-Hammer-v1-Sum.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 42]
+volume = -18.35
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/68-brake-drum-BrakeDrum1-Hammer-v2-Sum.wav"
+root = 68
+keys = [68, 68]
+velocity = [43, 84]
+volume = -10.12
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/68-brake-drum-BrakeDrum1-Hammer-v3-Sum.wav"
+root = 68
+keys = [68, 68]
+velocity = [85, 127]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/69-ratchet-Ratchet1-Crank-v1-rr1-Sum.wav"
+root = 69
+keys = [69, 69]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/69-ratchet-Ratchet1-Crank-v1-rr2-Sum.wav"
+root = 69
+keys = [69, 69]
+round_robin = [2, 2]
+volume = -5.21
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v1-rr1-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -25.26
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v1-rr2-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -27.86
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v2-rr1-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -15.04
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v2-rr2-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -15.62
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v3-rr1-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/75-claves-Claves1-Hit-v3-rr2-Sum.wav"
+root = 75
+keys = [75, 75]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -7.72
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v1-rr1-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -19.61
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v1-rr2-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -20.44
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v2-rr1-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -14.3
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v2-rr2-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -10.44
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v3-rr1-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -6.35
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/76-wood-block-high-LogDrumHi-MedM-v3-rr2-Sum.wav"
+root = 76
+keys = [76, 76]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v1-rr1-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -21.61
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v1-rr2-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -20.81
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v2-rr1-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -14.32
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v2-rr2-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -15.33
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v3-rr1-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -9.64
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/77-wood-block-low-LogDrumLo-MedM-v3-rr2-Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -5
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/80-triangle-muted-Triangle6-HitM-v1-rr1-Sum.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -13.23
+group = 2
+
+[[region]]
+file = "samples/orchestral-kit/80-triangle-muted-Triangle6-HitM-v1-rr2-Sum.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -11.3
+group = 2
+
+[[region]]
+file = "samples/orchestral-kit/80-triangle-muted-Triangle6-HitM-v2-rr1-Sum.wav"
+root = 80
+keys = [80, 80]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -5
+group = 2
+
+[[region]]
+file = "samples/orchestral-kit/80-triangle-muted-Triangle6-HitM-v2-rr2-Sum.wav"
+root = 80
+keys = [80, 80]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -9.48
+group = 2
+
+[[region]]
+file = "samples/orchestral-kit/81-triangle-Triangle6-Hit-v1-rr1-Sum.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 63]
+round_robin = [1, 2]
+volume = -18.5
+group = 1
+off_by = 2
+
+[[region]]
+file = "samples/orchestral-kit/81-triangle-Triangle6-Hit-v1-rr2-Sum.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 63]
+round_robin = [2, 2]
+volume = -14.06
+group = 1
+off_by = 2
+
+[[region]]
+file = "samples/orchestral-kit/81-triangle-Triangle6-Hit-v2-rr1-Sum.wav"
+root = 81
+keys = [81, 81]
+velocity = [64, 127]
+round_robin = [1, 2]
+volume = -5.32
+group = 1
+off_by = 2
+
+[[region]]
+file = "samples/orchestral-kit/81-triangle-Triangle6-Hit-v2-rr2-Sum.wav"
+root = 81
+keys = [81, 81]
+velocity = [64, 127]
+round_robin = [2, 2]
+volume = -5
+group = 1
+off_by = 2
+
+[[region]]
+file = "samples/orchestral-kit/82-triangle-roll-Triangle6-Roll-v2-rr1-Sum.wav"
+root = 82
+keys = [82, 82]
+volume = -10.07
+group = 1
+off_by = 2
+
+[[region]]
+file = "samples/orchestral-kit/83-sleigh-bells-Sleighbells-Hit-v1-rr1-Mid.wav"
+root = 83
+keys = [83, 83]
+round_robin = [1, 2]
+volume = -8.11
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/83-sleigh-bells-Sleighbells-Hit-v1-rr2-Mid.wav"
+root = 83
+keys = [83, 83]
+round_robin = [2, 2]
+volume = -7.91
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/84-bell-tree-BellTree-Stroke1-v1-Sum.wav"
+root = 84
+keys = [84, 84]
+round_robin = [1, 2]
+volume = -14.85
+group = 0
+
+[[region]]
+file = "samples/orchestral-kit/84-bell-tree-BellTree-Stroke2-v1-Sum.wav"
+root = 84
+keys = [84, 84]
+round_robin = [2, 2]
+volume = -7.14
+group = 0

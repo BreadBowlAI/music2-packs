@@ -1,0 +1,380 @@
+# Made by `m2 pack import-sfz` from chromatic-harmonica.sfz.
+# Set by hand: held as long as you hold the key (a loop in the steady part of each recording);
+# the recording's own end plays as you let go, so the held note itself fades in 0.1 s.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Chromatic Harmonica"
+category = "World"
+description = "A Hohner Super 64 chromatic harmonica: every note over four octaves, sweet and held; normal and accented breath"
+tags = ["woodwind", "jazz", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -9
+release = 0.1
+velocity = 0.4
+voices = 12
+turns = "key"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__C2.wav"
+root = 48
+keys = [45, 49]
+velocity = [1, 63]
+loop = [37030, 55929]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__E2.wav"
+root = 52
+keys = [50, 53]
+velocity = [1, 63]
+loop = [71421, 84787]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__G2.wav"
+root = 55
+keys = [54, 57]
+velocity = [1, 63]
+loop = [118886, 134448]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__C3.wav"
+root = 60
+keys = [58, 61]
+velocity = [1, 63]
+loop = [67298, 85344]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+loop = [117786, 131432]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+loop = [59082, 100273]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [1, 63]
+loop = [43739, 73333]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+loop = [124295, 139026]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [1, 63]
+loop = [62418, 81482]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [1, 63]
+loop = [71106, 92692]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [1, 63]
+loop = [81786, 97333]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [1, 63]
+loop = [47819, 61151]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [1, 63]
+loop = [98289, 120511]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_C2.wav"
+root = 48
+keys = [45, 49]
+velocity = [64, 127]
+loop = [70406, 86595]
+tune = 5
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_E2.wav"
+root = 52
+keys = [50, 53]
+velocity = [64, 127]
+loop = [93354, 107789]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_G2.wav"
+root = 55
+keys = [54, 57]
+velocity = [64, 127]
+loop = [76357, 110758]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_C3.wav"
+root = 60
+keys = [58, 61]
+velocity = [64, 127]
+loop = [40609, 66890]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [64, 127]
+loop = [34361, 49755]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [64, 127]
+loop = [19056, 32325]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [64, 127]
+loop = [23201, 44272]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+loop = [107818, 121467]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [64, 127]
+loop = [70305, 84652]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [64, 127]
+loop = [102912, 117282]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [64, 127]
+loop = [88188, 102642]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [64, 127]
+loop = [50507, 65861]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [64, 127]
+loop = [54387, 83375]
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_C2.wav"
+root = 48
+keys = [45, 49]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_E2.wav"
+root = 52
+keys = [50, 53]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_G2.wav"
+root = 55
+keys = [54, 57]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_C3.wav"
+root = 60
+keys = [58, 61]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Normal__rel_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_C2.wav"
+root = 48
+keys = [45, 49]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_E2.wav"
+root = 52
+keys = [50, 53]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_G2.wav"
+root = 55
+keys = [54, 57]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_C3.wav"
+root = 60
+keys = [58, 61]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/chromatic-harmonica/Hohner-Super64_Accented_rel_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [64, 127]
+trigger = "release"

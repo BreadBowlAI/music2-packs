@@ -1,0 +1,1028 @@
+# Made by `m2 pack import-sfz` from hand-percussion.sfz.
+# Set by hand: each hit plays to its end (one-shot); pieces with layers get louder and harder, and
+# velocity adds 60% again. Keys: see the pack's README.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Hand Percussion"
+category = "World"
+description = "A hand percussion kit: cajon, frame drums, darbuka, bongos, congas, agogo, shakers, guiro and more, on General MIDI's keys"
+tags = ["perc", "drums", "world"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -2
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/hand-percussion/Agogo_High_v1_rr1_Mid.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/hand-percussion/Agogo_High_v2_rr1_Mid.wav"
+root = 67
+keys = [67, 67]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/hand-percussion/Agogo_High_v3_rr1_Mid.wav"
+root = 67
+keys = [67, 67]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/hand-percussion/Agogo_Low_v1_rr1_Mid.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/hand-percussion/Agogo_Low_v2_rr1_Mid.wav"
+root = 68
+keys = [68, 68]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/hand-percussion/BellTree_Stroke_1_Mid.wav"
+root = 84
+keys = [84, 84]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BellTree_Stroke_3_Mid.wav"
+root = 84
+keys = [84, 84]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v1_rr1_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v1_rr2_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v2_rr1_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v2_rr2_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v3_rr1_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_Hit1_v3_rr2_Mid.wav"
+root = 60
+keys = [60, 60]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v1_rr1_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v1_rr2_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v2_rr1_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v2_rr2_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v3_rr1_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoH_HitMuted1_v3_rr2_Mid.wav"
+root = 71
+keys = [71, 71]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v1_rr1_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v1_rr2_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v2_rr1_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v2_rr2_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v3_rr1_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_Hit1_v3_rr2_Mid.wav"
+root = 61
+keys = [61, 61]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v1_rr1_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v1_rr2_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v2_rr1_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v2_rr2_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v3_rr1_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/BongoL_HitMuted2_v3_rr2_Mid.wav"
+root = 72
+keys = [72, 72]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cabasa1_Hit_rr1_Mid.wav"
+root = 69
+keys = [69, 69]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cabasa1_Hit_rr2_Mid.wav"
+root = 69
+keys = [69, 69]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_mp_rr1.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_mp_rr2.wav"
+root = 36
+keys = [36, 36]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_f_rr1.wav"
+root = 36
+keys = [36, 36]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_f_rr2.wav"
+root = 36
+keys = [36, 36]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_fff_rr1.wav"
+root = 36
+keys = [36, 36]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit1_fff_rr2.wav"
+root = 36
+keys = [36, 36]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_pp_rr1.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_pp_rr2.wav"
+root = 38
+keys = [38, 38]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_mp_rr1.wav"
+root = 38
+keys = [38, 38]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_mp_rr2.wav"
+root = 38
+keys = [38, 38]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_f_rr1.wav"
+root = 38
+keys = [38, 38]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit2_f_rr2.wav"
+root = 38
+keys = [38, 38]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_p_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_p_rr2.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_mp_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_mp_rr2.wav"
+root = 40
+keys = [40, 40]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_f_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cajon_hit3_f_rr2.wav"
+root = 40
+keys = [40, 40]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Claves1_Hit_v1_rr1_Mid.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/hand-percussion/Claves1_Hit_v2_rr1_Mid.wav"
+root = 75
+keys = [75, 75]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/hand-percussion/Claves1_Hit_v3_rr1_Mid.wav"
+root = 75
+keys = [75, 75]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitFM_v1_rr1_Sum.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitFM_v1_rr2_Sum.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitFM_v2_rr1_Sum.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitFM_v2_rr2_Sum.wav"
+root = 62
+keys = [62, 62]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v1_rr1_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v1_rr2_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v2_rr1_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v2_rr2_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v3_rr1_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Conga_HitN_v3_rr2_Sum.wav"
+root = 63
+keys = [63, 63]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Cowbell1_Hit_v2_rr1_Mid.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/hand-percussion/Cowbell1_Hit_v3_rr1_Mid.wav"
+root = 56
+keys = [56, 56]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/hand-percussion/Cowbell1_Hit_v4_rr1_Mid.wav"
+root = 56
+keys = [56, 56]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/hand-percussion/Cowbell1_Muted_v2_rr1_Mid.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/hand-percussion/Cowbell1_Muted_v3_rr1_Mid.wav"
+root = 57
+keys = [57, 57]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_1_hit_vl1_rr1.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_1_hit_vl1_rr2.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_1_hit_vl2_rr1.wav"
+root = 48
+keys = [48, 48]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_1_hit_vl2_rr2.wav"
+root = 48
+keys = [48, 48]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_2_hit_vl1_rr1.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_2_hit_vl1_rr2.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_2_hit_vl2_rr1.wav"
+root = 50
+keys = [50, 50]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_2_hit_vl2_rr2.wav"
+root = 50
+keys = [50, 50]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_3_hit_vl1_rr1.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_3_hit_vl1_rr2.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_3_hit_vl2_rr1.wav"
+root = 52
+keys = [52, 52]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_3_hit_vl2_rr2.wav"
+root = 52
+keys = [52, 52]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_4_hit_vl1_rr1.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_4_hit_vl1_rr2.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_4_hit_vl2_rr1.wav"
+root = 53
+keys = [53, 53]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_4_hit_vl2_rr2.wav"
+root = 53
+keys = [53, 53]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_5_hit_vl1_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_5_hit_vl1_rr2.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_5_hit_vl2_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Darbuka_5_hit_vl2_rr2.wav"
+root = 55
+keys = [55, 55]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Fing_Cymb.wav"
+root = 85
+keys = [85, 85]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_Hit_v2_rr1_Sum.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_Hit_v2_rr2_Sum.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_Hit_v3_rr1_Sum.wav"
+root = 41
+keys = [41, 41]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_Hit_v3_rr2_Sum.wav"
+root = 41
+keys = [41, 41]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_HitMuted_v2_rr1_Sum.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_HitMuted_v2_rr2_Sum.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_HitMuted_v3_rr1_Sum.wav"
+root = 45
+keys = [45, 45]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumL_HitMuted_v3_rr2_Sum.wav"
+root = 45
+keys = [45, 45]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_Hit_v2_rr1_Sum.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_Hit_v2_rr2_Sum.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_Hit_v3_rr1_Sum.wav"
+root = 43
+keys = [43, 43]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_Hit_v3_rr2_Sum.wav"
+root = 43
+keys = [43, 43]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_HitMuted_v2_rr1_Sum.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_HitMuted_v2_rr2_Sum.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_HitMuted_v3_rr1_Sum.wav"
+root = 47
+keys = [47, 47]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/HDrumS_HitMuted_v3_rr2_Sum.wav"
+root = 47
+keys = [47, 47]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Guiro_Slow_rr2_Mid.wav"
+root = 74
+keys = [74, 74]
+
+[[region]]
+file = "samples/hand-percussion/Guiro_Hit_rr1_Mid.wav"
+root = 73
+keys = [73, 73]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Guiro_Hit_rr2_Mid.wav"
+root = 73
+keys = [73, 73]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/HB_1.wav"
+root = 86
+keys = [86, 86]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v1_rr1_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 42]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v1_rr2_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 42]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v2_rr1_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [43, 85]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v2_rr2_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [43, 85]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v3_rr1_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [86, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitN_v3_rr2_Sum.wav"
+root = 65
+keys = [65, 65]
+velocity = [86, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitFM1_v1_rr1_Sum.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitFM1_v1_rr2_Sum.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitFM1_v2_rr1_Sum.wav"
+root = 66
+keys = [66, 66]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Quinto_HitFM1_v2_rr2_Sum.wav"
+root = 66
+keys = [66, 66]
+velocity = [64, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/LShaker_Shake1D_rr2_Mid.wav"
+root = 82
+keys = [82, 82]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/LShaker_Shake1D_rr3_Mid.wav"
+root = 82
+keys = [82, 82]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/LShaker_Hit_rr1_Mid.wav"
+root = 70
+keys = [70, 70]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/LShaker_Hit_rr2_Mid.wav"
+root = 70
+keys = [70, 70]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Sleighbells_Hit_rr1_Mid.wav"
+root = 83
+keys = [83, 83]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Sleighbells_Hit_rr2_Mid.wav"
+root = 83
+keys = [83, 83]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumHi_MedM_v1_rr1_Sum.wav"
+root = 78
+keys = [78, 78]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumHi_MedM_v2_rr1_Sum.wav"
+root = 78
+keys = [78, 78]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumHi_MedM_v3_rr1_Sum.wav"
+root = 78
+keys = [78, 78]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumLo_MedM_v1_rr1_Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumLo_MedM_v2_rr1_Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/hand-percussion/LogDrumLo_MedM_v3_rr1_Sum.wav"
+root = 77
+keys = [77, 77]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/hand-percussion/Tamb1_Hit_v1_rr1_Mid.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 63]
+
+[[region]]
+file = "samples/hand-percussion/Tamb1_Hit_v2_rr1_Mid.wav"
+root = 54
+keys = [54, 54]
+velocity = [64, 127]
+
+[[region]]
+file = "samples/hand-percussion/Tamb1_Shake_rr1_Mid.wav"
+root = 79
+keys = [79, 79]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tamb1_Shake_rr2_Mid.wav"
+root = 79
+keys = [79, 79]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v1_rr1_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 32]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v1_rr2_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 32]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v2_rr1_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [33, 63]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v2_rr2_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [33, 63]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v3_rr1_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [64, 95]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v3_rr2_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [64, 95]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v4_rr1_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [96, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/Tumba_HitN_v4_rr2_Sum.wav"
+root = 64
+keys = [64, 64]
+velocity = [96, 127]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/vibraslap_rr1.wav"
+root = 58
+keys = [58, 58]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/vibraslap_rr2.wav"
+root = 58
+keys = [58, 58]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/hand-percussion/wood_click_pp_rr1.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 63]
+round_robin = [1, 3]
+
+[[region]]
+file = "samples/hand-percussion/wood_click_pp_rr2.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 63]
+round_robin = [2, 3]
+
+[[region]]
+file = "samples/hand-percussion/wood_click_pp_rr3.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 63]
+round_robin = [3, 3]
+
+[[region]]
+file = "samples/hand-percussion/wood_click_f_rr1.wav"
+root = 76
+keys = [76, 76]
+velocity = [64, 127]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/hand-percussion/wood_click_f_rr2.wav"
+root = 76
+keys = [76, 76]
+velocity = [64, 127]
+round_robin = [2, 2]

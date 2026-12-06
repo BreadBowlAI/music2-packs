@@ -1,0 +1,281 @@
+# Made by `m2 pack import-sfz` from french-horn-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "French Horn (sustain)"
+category = "Brass"
+description = "A French horn holding notes: warm and round, the heroic film sound."
+tags = ["orchestra", "brass", "horn", "french horn", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = 6.5
+release = 0.25
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [1, 42]
+loop = [33718, 82043]
+tune = 8
+volume = -21.77
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [43, 84]
+loop = [33718, 82043]
+tune = 8
+volume = -21.77
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [85, 127]
+loop = [33718, 82043]
+tune = 8
+volume = -21.77
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C2-v1-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [1, 42]
+loop = [22615, 82043]
+volume = -22.42
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C2-v2-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [43, 84]
+loop = [76014, 121715]
+volume = -17.71
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C2-v3-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [85, 127]
+loop = [18446, 88655]
+volume = -13.7
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D#2-v1-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [1, 42]
+loop = [83107, 147093]
+volume = -21.86
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D#2-v2-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [43, 84]
+loop = [37778, 121715]
+volume = -16.87
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D#2-v3-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [85, 127]
+loop = [18237, 111797]
+volume = -12.71
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-G2-v1-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [1, 42]
+loop = [24659, 68819]
+volume = -20.99
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-G2-v2-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [43, 84]
+loop = [98355, 161419]
+volume = -16.08
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-G2-v3-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [85, 127]
+loop = [68351, 112899]
+volume = -12.66
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A#2-v1-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [1, 42]
+loop = [22854, 102981]
+volume = -21.86
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A#2-v2-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [43, 84]
+loop = [76140, 120613]
+volume = -22.21
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A#2-v3-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [85, 127]
+loop = [30601, 107389]
+volume = -16.93
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D3-v1-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+loop = [75641, 129461]
+volume = -30.11
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D3-v2-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+loop = [39124, 87553]
+volume = -24.39
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D3-v3-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+loop = [44979, 100777]
+volume = -16.25
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F3-v1-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [1, 42]
+loop = [76249, 121715]
+volume = -24.59
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F3-v2-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [43, 84]
+loop = [43351, 90859]
+volume = -19.54
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F3-v3-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [85, 127]
+loop = [57663, 119511]
+volume = -14.88
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A3-v1-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [1, 42]
+loop = [59530, 104083]
+volume = -22.33
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A3-v2-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [43, 84]
+loop = [22013, 80941]
+volume = -20.45
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-A3-v3-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [85, 127]
+loop = [77448, 121715]
+volume = -11.74
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C4-v1-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [1, 42]
+loop = [49933, 115103]
+volume = -21.55
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C4-v2-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [43, 84]
+loop = [35618, 79839]
+volume = -20.67
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-C4-v3-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [85, 127]
+loop = [45477, 107389]
+volume = -16.15
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D5-v1-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [1, 42]
+loop = [65189, 121715]
+volume = -13.62
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D5-v1-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [43, 84]
+loop = [65189, 121715]
+volume = -13.62
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-D5-v1-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [85, 127]
+loop = [65189, 121715]
+volume = -13.62
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F5-v1-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [1, 42]
+loop = [53848, 116205]
+volume = -16.28
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F5-v1-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [43, 84]
+loop = [53848, 116205]
+volume = -16.28
+
+[[region]]
+file = "samples/french-horn-sustain/french-horn-sustain-F5-v1-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [85, 127]
+loop = [53848, 116205]
+volume = -16.28

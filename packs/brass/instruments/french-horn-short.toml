@@ -1,0 +1,551 @@
+# Made by `m2 pack import-sfz` from french-horn-short.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "French Horn (short)"
+category = "Brass"
+description = "A French horn playing short notes (staccato)."
+tags = ["orchestra", "brass", "horn", "french horn", "short", "staccato"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -1
+release = 0.2
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 13
+volume = -18.43
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-2.wav"
+root = 33
+keys = [31, 34]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -20
+volume = -17.9
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 13
+volume = -18.43
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-2.wav"
+root = 33
+keys = [31, 34]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = -20
+volume = -17.9
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-1.wav"
+root = 33
+keys = [31, 34]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 13
+volume = -18.43
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A1-v1-2.wav"
+root = 33
+keys = [31, 34]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = -20
+volume = -17.9
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v1-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -17.99
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v1-2.wav"
+root = 36
+keys = [35, 37]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -18
+volume = -17.58
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v2-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = 24
+volume = -13.67
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v2-2.wav"
+root = 36
+keys = [35, 37]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 11
+volume = -13.41
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v2-1.wav"
+root = 36
+keys = [35, 37]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = 24
+volume = -13.67
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C2-v2-2.wav"
+root = 36
+keys = [35, 37]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = 11
+volume = -13.41
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v1-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = -6
+volume = -15.38
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v1-2.wav"
+root = 39
+keys = [38, 40]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -7
+volume = -13.97
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v2-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -12.23
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v2-2.wav"
+root = 39
+keys = [38, 40]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = -6
+volume = -11.75
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v2-1.wav"
+root = 39
+keys = [38, 40]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -12.23
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D#2-v2-2.wav"
+root = 39
+keys = [38, 40]
+velocity = [85, 127]
+round_robin = [2, 2]
+tune = -6
+volume = -11.75
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v1-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = -39
+volume = -15.74
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v1-2.wav"
+root = 43
+keys = [41, 44]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -14.6
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v2-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -11.71
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v2-2.wav"
+root = 43
+keys = [41, 44]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -10
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v2-1.wav"
+root = 43
+keys = [41, 44]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -11.71
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-G2-v2-2.wav"
+root = 43
+keys = [41, 44]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -10
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A#2-v1-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [1, 42]
+volume = -22.63
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A#2-v2-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -19.23
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A#2-v2-2.wav"
+root = 46
+keys = [45, 47]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -18.89
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A#2-v3-1.wav"
+root = 46
+keys = [45, 47]
+velocity = [85, 127]
+round_robin = [1, 2]
+tune = -9
+volume = -15.51
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A#2-v3-2.wav"
+root = 46
+keys = [45, 47]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -14.01
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v1-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -19.4
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v1-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -7
+volume = -18.16
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v2-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -14.96
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v2-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -12.95
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v3-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -10.09
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D3-v3-2.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -8.49
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v1-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -17.62
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v1-2.wav"
+root = 53
+keys = [52, 54]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -17.23
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v2-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -13.66
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v2-2.wav"
+root = 53
+keys = [52, 54]
+velocity = [43, 84]
+round_robin = [2, 2]
+volume = -11.88
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v3-1.wav"
+root = 53
+keys = [52, 54]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -7.6
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F3-v3-2.wav"
+root = 53
+keys = [52, 54]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -7.47
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v1-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -15.7
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v1-2.wav"
+root = 57
+keys = [55, 58]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = 5
+volume = -14.01
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v2-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -10.21
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v2-2.wav"
+root = 57
+keys = [55, 58]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 6
+volume = -9.42
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v3-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -5.58
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-A3-v3-2.wav"
+root = 57
+keys = [55, 58]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -5.44
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v1-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -17.91
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v1-2.wav"
+root = 60
+keys = [59, 66]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -15.68
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v2-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = -14
+volume = -11.67
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v2-2.wav"
+root = 60
+keys = [59, 66]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = -7
+volume = -11.32
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v3-1.wav"
+root = 60
+keys = [59, 66]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -7.09
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-C4-v3-2.wav"
+root = 60
+keys = [59, 66]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -7
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v1-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [1, 42]
+round_robin = [1, 2]
+tune = 8
+volume = -6.55
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v1-2.wav"
+root = 74
+keys = [67, 75]
+velocity = [1, 42]
+round_robin = [2, 2]
+volume = -4.01
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v2-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [43, 84]
+round_robin = [1, 2]
+volume = -2.69
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v2-2.wav"
+root = 74
+keys = [67, 75]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = 6
+volume = -2.44
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v3-1.wav"
+root = 74
+keys = [67, 75]
+velocity = [85, 127]
+round_robin = [1, 2]
+volume = -3.81
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-D5-v3-2.wav"
+root = 74
+keys = [67, 75]
+velocity = [85, 127]
+round_robin = [2, 2]
+volume = -2.47
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F5-v1-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [1, 42]
+round_robin = [1, 2]
+volume = -3.33
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F5-v1-2.wav"
+root = 77
+keys = [76, 79]
+velocity = [1, 42]
+round_robin = [2, 2]
+tune = -7
+volume = -3.21
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F5-v2-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [43, 84]
+round_robin = [1, 2]
+tune = -8
+volume = -2.32
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F5-v2-2.wav"
+root = 77
+keys = [76, 79]
+velocity = [43, 84]
+round_robin = [2, 2]
+tune = -7
+volume = -1.76
+
+[[region]]
+file = "samples/french-horn-short/french-horn-short-F5-v3-1.wav"
+root = 77
+keys = [76, 79]
+velocity = [85, 127]
+volume = -4.23

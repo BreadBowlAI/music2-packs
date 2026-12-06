@@ -1,0 +1,329 @@
+# Made by `m2 pack import-sfz` from dan-tranh.sfz.
+# Set by hand: a string rings on when let go unless damped; 1.2 s lets it ring a little, as a
+# player's hand would. Three layers; velocity adds half again inside each.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Dan Tranh"
+category = "World"
+description = "A Vietnamese dan tranh (16-string zither): bright plucked notes that ring, three loudness layers"
+tags = ["strings", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = -7.5
+release = 1.2
+velocity = 0.5
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/dan-tranh/B1_mf_1.wav"
+root = 47
+keys = [44, 47]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/C#2_mf_1.wav"
+root = 49
+keys = [48, 49]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/D#2_mf_1.wav"
+root = 51
+keys = [50, 52]
+velocity = [1, 42]
+tune = 7
+
+[[region]]
+file = "samples/dan-tranh/F#2_mf_1.wav"
+root = 54
+keys = [53, 54]
+velocity = [1, 42]
+tune = 10
+
+[[region]]
+file = "samples/dan-tranh/G#2_mf_1.wav"
+root = 56
+keys = [55, 57]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/b2_mf_1.wav"
+root = 59
+keys = [58, 59]
+velocity = [1, 42]
+tune = 6
+
+[[region]]
+file = "samples/dan-tranh/C#3_mf_1.wav"
+root = 61
+keys = [60, 61]
+velocity = [1, 42]
+tune = -37
+
+[[region]]
+file = "samples/dan-tranh/D#3_mf_1.wav"
+root = 63
+keys = [62, 64]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/F#3_mf_1.wav"
+root = 66
+keys = [65, 66]
+velocity = [1, 42]
+tune = 12
+
+[[region]]
+file = "samples/dan-tranh/G#3_mf_1.wav"
+root = 68
+keys = [67, 69]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/B3_mf_1.wav"
+root = 71
+keys = [70, 71]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/C#4_mf_1.wav"
+root = 73
+keys = [72, 73]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/D#4_mf_1.wav"
+root = 75
+keys = [74, 76]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/F#4_mf_1.wav"
+root = 78
+keys = [77, 78]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/G#4_mf_1.wav"
+root = 80
+keys = [79, 81]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/B4_mf_1.wav"
+root = 83
+keys = [82, 87]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/dan-tranh/B1_f_1.wav"
+root = 47
+keys = [44, 47]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/C#2_f_1.wav"
+root = 49
+keys = [48, 49]
+velocity = [43, 85]
+tune = -10
+
+[[region]]
+file = "samples/dan-tranh/D#2_f_1.wav"
+root = 51
+keys = [50, 52]
+velocity = [43, 85]
+tune = -6
+
+[[region]]
+file = "samples/dan-tranh/F#2_f_1.wav"
+root = 54
+keys = [53, 54]
+velocity = [43, 85]
+tune = 5
+
+[[region]]
+file = "samples/dan-tranh/G#2_f_1.wav"
+root = 56
+keys = [55, 57]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/B2_f_1.wav"
+root = 59
+keys = [58, 59]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/C#3_f_1.wav"
+root = 61
+keys = [60, 61]
+velocity = [43, 85]
+tune = -42
+
+[[region]]
+file = "samples/dan-tranh/D#3_f_1.wav"
+root = 63
+keys = [62, 64]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/F#3_f_1.wav"
+root = 66
+keys = [65, 66]
+velocity = [43, 85]
+tune = 11
+
+[[region]]
+file = "samples/dan-tranh/G#3_f_1.wav"
+root = 68
+keys = [67, 69]
+velocity = [43, 85]
+tune = 8
+
+[[region]]
+file = "samples/dan-tranh/B3_f_1.wav"
+root = 71
+keys = [70, 71]
+velocity = [43, 85]
+tune = 5
+
+[[region]]
+file = "samples/dan-tranh/C#4_f_1.wav"
+root = 73
+keys = [72, 73]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/D#4_f_1.wav"
+root = 75
+keys = [74, 76]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/dan-tranh/F#4_f_1.wav"
+root = 78
+keys = [77, 78]
+velocity = [43, 85]
+tune = 7
+
+[[region]]
+file = "samples/dan-tranh/G#4_f_1.wav"
+root = 80
+keys = [79, 81]
+velocity = [43, 85]
+tune = 6
+
+[[region]]
+file = "samples/dan-tranh/B4_f_1.wav"
+root = 83
+keys = [82, 87]
+velocity = [43, 85]
+tune = 12
+
+[[region]]
+file = "samples/dan-tranh/B1_ff_1.wav"
+root = 47
+keys = [44, 47]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/dan-tranh/C#2_ff_1.wav"
+root = 49
+keys = [48, 49]
+velocity = [86, 127]
+tune = -10
+
+[[region]]
+file = "samples/dan-tranh/D#2_ff_1.wav"
+root = 51
+keys = [50, 52]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/dan-tranh/F#2_ff_1.wav"
+root = 54
+keys = [53, 54]
+velocity = [86, 127]
+tune = -7
+
+[[region]]
+file = "samples/dan-tranh/G#2_ff_1.wav"
+root = 56
+keys = [55, 57]
+velocity = [86, 127]
+tune = 7
+
+[[region]]
+file = "samples/dan-tranh/B2_ff_1.wav"
+root = 59
+keys = [58, 59]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/dan-tranh/C#3_ff_1.wav"
+root = 61
+keys = [60, 61]
+velocity = [86, 127]
+tune = -43
+
+[[region]]
+file = "samples/dan-tranh/D#3_ff_1.wav"
+root = 63
+keys = [62, 64]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/dan-tranh/F#3_ff_1.wav"
+root = 66
+keys = [65, 66]
+velocity = [86, 127]
+tune = 14
+
+[[region]]
+file = "samples/dan-tranh/G#3_ff_1.wav"
+root = 68
+keys = [67, 69]
+velocity = [86, 127]
+tune = 9
+
+[[region]]
+file = "samples/dan-tranh/B3_ff_1.wav"
+root = 71
+keys = [70, 71]
+velocity = [86, 127]
+tune = 28
+
+[[region]]
+file = "samples/dan-tranh/C#4_ff_1.wav"
+root = 73
+keys = [72, 73]
+velocity = [86, 127]
+tune = 12
+
+[[region]]
+file = "samples/dan-tranh/D#4_ff_1.wav"
+root = 75
+keys = [74, 76]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/dan-tranh/F#4_ff_1.wav"
+root = 78
+keys = [77, 78]
+velocity = [86, 127]
+tune = 13
+
+[[region]]
+file = "samples/dan-tranh/G#4_ff_1.wav"
+root = 80
+keys = [79, 81]
+velocity = [86, 127]
+tune = 7
+
+[[region]]
+file = "samples/dan-tranh/B4_ff_1.wav"
+root = 83
+keys = [82, 87]
+velocity = [86, 127]
+tune = 7

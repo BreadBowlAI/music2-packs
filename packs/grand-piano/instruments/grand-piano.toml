@@ -1,0 +1,1350 @@
+# Made by `m2 pack import-sfz` from Salamander Grand Piano Lite.sfz.
+label = "Grand Piano"
+category = "Keys"
+description = "Grand Piano, from an SFZ instrument"
+engine = "std:sampler"
+mode = "gate"
+# Set by hand after the import: the lite SFZ gives neither. The full Salamander SFZ lets a note go over
+# 1 s (its Release knob where it starts), and its recordings are loud: 8 dB down keeps a loud chord
+# from going over 0 dB.
+level = -8
+release = 1
+velocity = 0.73
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/A0v4.wav"
+root = 21
+keys = [21, 22]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C1v4.wav"
+root = 24
+keys = [23, 25]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#1v4.wav"
+root = 27
+keys = [26, 28]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#1v4.wav"
+root = 30
+keys = [29, 31]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A1v4.wav"
+root = 33
+keys = [32, 34]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C2v4.wav"
+root = 36
+keys = [35, 37]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#2v4.wav"
+root = 39
+keys = [38, 40]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#2v4.wav"
+root = 42
+keys = [41, 43]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A2v4.wav"
+root = 45
+keys = [44, 46]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C3v4.wav"
+root = 48
+keys = [47, 49]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#3v4.wav"
+root = 51
+keys = [50, 52]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#3v4.wav"
+root = 54
+keys = [53, 55]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A3v4.wav"
+root = 57
+keys = [56, 58]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C4v4.wav"
+root = 60
+keys = [59, 61]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#4v4.wav"
+root = 63
+keys = [62, 64]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#4v4.wav"
+root = 66
+keys = [65, 67]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A4v4.wav"
+root = 69
+keys = [68, 70]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C5v4.wav"
+root = 72
+keys = [71, 73]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#5v4.wav"
+root = 75
+keys = [74, 76]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#5v4.wav"
+root = 78
+keys = [77, 79]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A5v4.wav"
+root = 81
+keys = [80, 82]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C6v4.wav"
+root = 84
+keys = [83, 85]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#6v4.wav"
+root = 87
+keys = [86, 88]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#6v4.wav"
+root = 90
+keys = [89, 91]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A6v4.wav"
+root = 93
+keys = [92, 94]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C7v4.wav"
+root = 96
+keys = [95, 97]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/D#7v4.wav"
+root = 99
+keys = [98, 100]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/F#7v4.wav"
+root = 102
+keys = [101, 103]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A7v4.wav"
+root = 105
+keys = [104, 106]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/C8v4.wav"
+root = 108
+keys = [107, 108]
+velocity = [1, 43]
+
+[[region]]
+file = "samples/A0v8.wav"
+root = 21
+keys = [21, 22]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C1v8.wav"
+root = 24
+keys = [23, 25]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#1v8.wav"
+root = 27
+keys = [26, 28]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#1v8.wav"
+root = 30
+keys = [29, 31]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A1v8.wav"
+root = 33
+keys = [32, 34]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C2v8.wav"
+root = 36
+keys = [35, 37]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#2v8.wav"
+root = 39
+keys = [38, 40]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#2v8.wav"
+root = 42
+keys = [41, 43]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A2v8.wav"
+root = 45
+keys = [44, 46]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C3v8.wav"
+root = 48
+keys = [47, 49]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#3v8.wav"
+root = 51
+keys = [50, 52]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#3v8.wav"
+root = 54
+keys = [53, 55]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A3v8.wav"
+root = 57
+keys = [56, 58]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C4v8.wav"
+root = 60
+keys = [59, 61]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#4v8.wav"
+root = 63
+keys = [62, 64]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#4v8.wav"
+root = 66
+keys = [65, 67]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A4v8.wav"
+root = 69
+keys = [68, 70]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C5v8.wav"
+root = 72
+keys = [71, 73]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#5v8.wav"
+root = 75
+keys = [74, 76]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#5v8.wav"
+root = 78
+keys = [77, 79]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A5v8.wav"
+root = 81
+keys = [80, 82]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C6v8.wav"
+root = 84
+keys = [83, 85]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#6v8.wav"
+root = 87
+keys = [86, 88]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#6v8.wav"
+root = 90
+keys = [89, 91]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A6v8.wav"
+root = 93
+keys = [92, 94]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C7v8.wav"
+root = 96
+keys = [95, 97]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/D#7v8.wav"
+root = 99
+keys = [98, 100]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/F#7v8.wav"
+root = 102
+keys = [101, 103]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A7v8.wav"
+root = 105
+keys = [104, 106]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/C8v8.wav"
+root = 108
+keys = [107, 108]
+velocity = [44, 64]
+
+[[region]]
+file = "samples/A0v12.wav"
+root = 21
+keys = [21, 22]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C1v12.wav"
+root = 24
+keys = [23, 25]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#1v12.wav"
+root = 27
+keys = [26, 28]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#1v12.wav"
+root = 30
+keys = [29, 31]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A1v12.wav"
+root = 33
+keys = [32, 34]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C2v12.wav"
+root = 36
+keys = [35, 37]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#2v12.wav"
+root = 39
+keys = [38, 40]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#2v12.wav"
+root = 42
+keys = [41, 43]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A2v12.wav"
+root = 45
+keys = [44, 46]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C3v12.wav"
+root = 48
+keys = [47, 49]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#3v12.wav"
+root = 51
+keys = [50, 52]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#3v12.wav"
+root = 54
+keys = [53, 55]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A3v12.wav"
+root = 57
+keys = [56, 58]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C4v12.wav"
+root = 60
+keys = [59, 61]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#4v12.wav"
+root = 63
+keys = [62, 64]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#4v12.wav"
+root = 66
+keys = [65, 67]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A4v12.wav"
+root = 69
+keys = [68, 70]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C5v12.wav"
+root = 72
+keys = [71, 73]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#5v12.wav"
+root = 75
+keys = [74, 76]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#5v12.wav"
+root = 78
+keys = [77, 79]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A5v12.wav"
+root = 81
+keys = [80, 82]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C6v12.wav"
+root = 84
+keys = [83, 85]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#6v12.wav"
+root = 87
+keys = [86, 88]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#6v12.wav"
+root = 90
+keys = [89, 91]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A6v12.wav"
+root = 93
+keys = [92, 94]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C7v12.wav"
+root = 96
+keys = [95, 97]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/D#7v12.wav"
+root = 99
+keys = [98, 100]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/F#7v12.wav"
+root = 102
+keys = [101, 103]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A7v12.wav"
+root = 105
+keys = [104, 106]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/C8v12.wav"
+root = 108
+keys = [107, 108]
+velocity = [65, 96]
+
+[[region]]
+file = "samples/A0v16.wav"
+root = 21
+keys = [21, 22]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C1v16.wav"
+root = 24
+keys = [23, 25]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#1v16.wav"
+root = 27
+keys = [26, 28]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#1v16.wav"
+root = 30
+keys = [29, 31]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A1v16.wav"
+root = 33
+keys = [32, 34]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C2v16.wav"
+root = 36
+keys = [35, 37]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#2v16.wav"
+root = 39
+keys = [38, 40]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#2v16.wav"
+root = 42
+keys = [41, 43]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A2v16.wav"
+root = 45
+keys = [44, 46]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C3v16.wav"
+root = 48
+keys = [47, 49]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#3v16.wav"
+root = 51
+keys = [50, 52]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#3v16.wav"
+root = 54
+keys = [53, 55]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A3v16.wav"
+root = 57
+keys = [56, 58]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C4v16.wav"
+root = 60
+keys = [59, 61]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#4v16.wav"
+root = 63
+keys = [62, 64]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#4v16.wav"
+root = 66
+keys = [65, 67]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A4v16.wav"
+root = 69
+keys = [68, 70]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C5v16.wav"
+root = 72
+keys = [71, 73]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#5v16.wav"
+root = 75
+keys = [74, 76]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#5v16.wav"
+root = 78
+keys = [77, 79]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A5v16.wav"
+root = 81
+keys = [80, 82]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C6v16.wav"
+root = 84
+keys = [83, 85]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#6v16.wav"
+root = 87
+keys = [86, 88]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#6v16.wav"
+root = 90
+keys = [89, 91]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A6v16.wav"
+root = 93
+keys = [92, 94]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C7v16.wav"
+root = 96
+keys = [95, 97]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/D#7v16.wav"
+root = 99
+keys = [98, 100]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/F#7v16.wav"
+root = 102
+keys = [101, 103]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/A7v16.wav"
+root = 105
+keys = [104, 106]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/C8v16.wav"
+root = 108
+keys = [107, 108]
+velocity = [97, 127]
+
+[[region]]
+file = "samples/rel1.wav"
+root = 21
+keys = [21, 21]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel2.wav"
+root = 22
+keys = [22, 22]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel3.wav"
+root = 23
+keys = [23, 23]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel4.wav"
+root = 24
+keys = [24, 24]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel5.wav"
+root = 25
+keys = [25, 25]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel6.wav"
+root = 26
+keys = [26, 26]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel7.wav"
+root = 27
+keys = [27, 27]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel8.wav"
+root = 28
+keys = [28, 28]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel9.wav"
+root = 29
+keys = [29, 29]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel10.wav"
+root = 30
+keys = [30, 30]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel11.wav"
+root = 31
+keys = [31, 31]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel12.wav"
+root = 32
+keys = [32, 32]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel13.wav"
+root = 33
+keys = [33, 33]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel14.wav"
+root = 34
+keys = [34, 34]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel15.wav"
+root = 35
+keys = [35, 35]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel16.wav"
+root = 36
+keys = [36, 36]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel17.wav"
+root = 37
+keys = [37, 37]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel18.wav"
+root = 38
+keys = [38, 38]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel19.wav"
+root = 39
+keys = [39, 39]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel20.wav"
+root = 40
+keys = [40, 40]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel21.wav"
+root = 41
+keys = [41, 41]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel22.wav"
+root = 42
+keys = [42, 42]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel23.wav"
+root = 43
+keys = [43, 43]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel24.wav"
+root = 44
+keys = [44, 44]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel25.wav"
+root = 45
+keys = [45, 45]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel26.wav"
+root = 46
+keys = [46, 46]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel27.wav"
+root = 47
+keys = [47, 47]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel28.wav"
+root = 48
+keys = [48, 48]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel29.wav"
+root = 49
+keys = [49, 49]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel30.wav"
+root = 50
+keys = [50, 50]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel31.wav"
+root = 51
+keys = [51, 51]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel32.wav"
+root = 52
+keys = [52, 52]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel33.wav"
+root = 53
+keys = [53, 53]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel34.wav"
+root = 54
+keys = [54, 54]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel35.wav"
+root = 55
+keys = [55, 55]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel36.wav"
+root = 56
+keys = [56, 56]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel37.wav"
+root = 57
+keys = [57, 57]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel38.wav"
+root = 58
+keys = [58, 58]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel39.wav"
+root = 59
+keys = [59, 59]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel40.wav"
+root = 60
+keys = [60, 60]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel41.wav"
+root = 61
+keys = [61, 61]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel42.wav"
+root = 62
+keys = [62, 62]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel43.wav"
+root = 63
+keys = [63, 63]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel44.wav"
+root = 64
+keys = [64, 64]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel45.wav"
+root = 65
+keys = [65, 65]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel46.wav"
+root = 66
+keys = [66, 66]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel47.wav"
+root = 67
+keys = [67, 67]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel48.wav"
+root = 68
+keys = [68, 68]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel49.wav"
+root = 69
+keys = [69, 69]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel50.wav"
+root = 70
+keys = [70, 70]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel51.wav"
+root = 71
+keys = [71, 71]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel52.wav"
+root = 72
+keys = [72, 72]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel53.wav"
+root = 73
+keys = [73, 73]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel54.wav"
+root = 74
+keys = [74, 74]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel55.wav"
+root = 75
+keys = [75, 75]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel56.wav"
+root = 76
+keys = [76, 76]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel57.wav"
+root = 77
+keys = [77, 77]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel58.wav"
+root = 78
+keys = [78, 78]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel59.wav"
+root = 79
+keys = [79, 79]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel60.wav"
+root = 80
+keys = [80, 80]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel61.wav"
+root = 81
+keys = [81, 81]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel62.wav"
+root = 82
+keys = [82, 82]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel63.wav"
+root = 83
+keys = [83, 83]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel64.wav"
+root = 84
+keys = [84, 84]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel65.wav"
+root = 85
+keys = [85, 85]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel66.wav"
+root = 86
+keys = [86, 86]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel67.wav"
+root = 87
+keys = [87, 87]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel68.wav"
+root = 88
+keys = [88, 88]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel69.wav"
+root = 89
+keys = [89, 89]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel70.wav"
+root = 90
+keys = [90, 90]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel71.wav"
+root = 91
+keys = [91, 91]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel72.wav"
+root = 92
+keys = [92, 92]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel73.wav"
+root = 93
+keys = [93, 93]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel74.wav"
+root = 94
+keys = [94, 94]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel75.wav"
+root = 95
+keys = [95, 95]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel76.wav"
+root = 96
+keys = [96, 96]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel77.wav"
+root = 97
+keys = [97, 97]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel78.wav"
+root = 98
+keys = [98, 98]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel79.wav"
+root = 99
+keys = [99, 99]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel80.wav"
+root = 100
+keys = [100, 100]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel81.wav"
+root = 101
+keys = [101, 101]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel82.wav"
+root = 102
+keys = [102, 102]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel83.wav"
+root = 103
+keys = [103, 103]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel84.wav"
+root = 104
+keys = [104, 104]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel85.wav"
+root = 105
+keys = [105, 105]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel86.wav"
+root = 106
+keys = [106, 106]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel87.wav"
+root = 107
+keys = [107, 107]
+trigger = "release"
+volume = -37
+
+[[region]]
+file = "samples/rel88.wav"
+root = 108
+keys = [108, 108]
+trigger = "release"
+volume = -37

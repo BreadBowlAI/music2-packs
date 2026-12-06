@@ -1,0 +1,377 @@
+# Made by `m2 pack import-sfz` from sitar.sfz.
+# Set by hand: 26 notes recorded, the white keys from C2 to G5; a black key plays the white key above it, a
+# semitone lower; each retuned to within a few cents and its level evened out; one dynamic was recorded, so soft notes (below
+# velocity 0.51) play it through a gentle low-pass, as its SFZ's filter opened with velocity; its sympathetic
+# strings ring on 1.5 s after the key is let go, as its SFZ has it; tails cut at 5 s, faded.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Sitar"
+category = "World"
+description = "A sitar, the long-necked Indian lute: bright, buzzing plucks with its sympathetic strings ringing on"
+tags = ["world", "pluck", "strings", "bright"]
+engine = "std:sampler"
+mode = "gate"
+level = -6
+release = 1.5
+velocity = 0.6
+voices = 16
+turns = "key"
+
+[[region]]
+file = "samples/sitar/sitar_36_soft.wav"
+root = 36
+keys = [34, 36]
+velocity = [1, 64]
+tune = -15
+
+[[region]]
+file = "samples/sitar/sitar_38_soft.wav"
+root = 38
+keys = [37, 38]
+velocity = [1, 64]
+tune = -23
+
+[[region]]
+file = "samples/sitar/sitar_40_soft.wav"
+root = 40
+keys = [39, 40]
+velocity = [1, 64]
+tune = -21
+
+[[region]]
+file = "samples/sitar/sitar_41_soft.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 64]
+tune = -21
+
+[[region]]
+file = "samples/sitar/sitar_43_soft.wav"
+root = 43
+keys = [42, 43]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/sitar/sitar_45_soft.wav"
+root = 45
+keys = [44, 45]
+velocity = [1, 64]
+tune = -9
+
+[[region]]
+file = "samples/sitar/sitar_47_soft.wav"
+root = 47
+keys = [46, 47]
+velocity = [1, 64]
+tune = -18
+
+[[region]]
+file = "samples/sitar/sitar_48_soft.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 64]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_50_soft.wav"
+root = 50
+keys = [49, 50]
+velocity = [1, 64]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_52_soft.wav"
+root = 52
+keys = [51, 52]
+velocity = [1, 64]
+tune = -16
+
+[[region]]
+file = "samples/sitar/sitar_53_soft.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 64]
+tune = -11
+
+[[region]]
+file = "samples/sitar/sitar_55_soft.wav"
+root = 55
+keys = [54, 55]
+velocity = [1, 64]
+tune = -18
+
+[[region]]
+file = "samples/sitar/sitar_57_soft.wav"
+root = 57
+keys = [56, 57]
+velocity = [1, 64]
+tune = 4
+
+[[region]]
+file = "samples/sitar/sitar_59_soft.wav"
+root = 59
+keys = [58, 59]
+velocity = [1, 64]
+tune = -7
+
+[[region]]
+file = "samples/sitar/sitar_60_soft.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 64]
+tune = -7
+
+[[region]]
+file = "samples/sitar/sitar_62_soft.wav"
+root = 62
+keys = [61, 62]
+velocity = [1, 64]
+tune = -5
+
+[[region]]
+file = "samples/sitar/sitar_64_soft.wav"
+root = 64
+keys = [63, 64]
+velocity = [1, 64]
+tune = 3
+
+[[region]]
+file = "samples/sitar/sitar_65_soft.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/sitar/sitar_67_soft.wav"
+root = 67
+keys = [66, 67]
+velocity = [1, 64]
+tune = -11
+
+[[region]]
+file = "samples/sitar/sitar_69_soft.wav"
+root = 69
+keys = [68, 69]
+velocity = [1, 64]
+tune = 12
+
+[[region]]
+file = "samples/sitar/sitar_71_soft.wav"
+root = 71
+keys = [70, 71]
+velocity = [1, 64]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_72_soft.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 64]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_74_soft.wav"
+root = 74
+keys = [73, 74]
+velocity = [1, 64]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_76_soft.wav"
+root = 76
+keys = [75, 76]
+velocity = [1, 64]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_77_soft.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 64]
+tune = -9
+
+[[region]]
+file = "samples/sitar/sitar_79_soft.wav"
+root = 79
+keys = [78, 81]
+velocity = [1, 64]
+tune = -9
+
+[[region]]
+file = "samples/sitar/sitar_36.wav"
+root = 36
+keys = [34, 36]
+velocity = [65, 127]
+tune = -15
+
+[[region]]
+file = "samples/sitar/sitar_38.wav"
+root = 38
+keys = [37, 38]
+velocity = [65, 127]
+tune = -23
+
+[[region]]
+file = "samples/sitar/sitar_40.wav"
+root = 40
+keys = [39, 40]
+velocity = [65, 127]
+tune = -21
+
+[[region]]
+file = "samples/sitar/sitar_41.wav"
+root = 41
+keys = [41, 41]
+velocity = [65, 127]
+tune = -21
+
+[[region]]
+file = "samples/sitar/sitar_43.wav"
+root = 43
+keys = [42, 43]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/sitar/sitar_45.wav"
+root = 45
+keys = [44, 45]
+velocity = [65, 127]
+tune = -9
+
+[[region]]
+file = "samples/sitar/sitar_47.wav"
+root = 47
+keys = [46, 47]
+velocity = [65, 127]
+tune = -18
+
+[[region]]
+file = "samples/sitar/sitar_48.wav"
+root = 48
+keys = [48, 48]
+velocity = [65, 127]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_50.wav"
+root = 50
+keys = [49, 50]
+velocity = [65, 127]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_52.wav"
+root = 52
+keys = [51, 52]
+velocity = [65, 127]
+tune = -16
+
+[[region]]
+file = "samples/sitar/sitar_53.wav"
+root = 53
+keys = [53, 53]
+velocity = [65, 127]
+tune = -11
+
+[[region]]
+file = "samples/sitar/sitar_55.wav"
+root = 55
+keys = [54, 55]
+velocity = [65, 127]
+tune = -18
+
+[[region]]
+file = "samples/sitar/sitar_57.wav"
+root = 57
+keys = [56, 57]
+velocity = [65, 127]
+tune = 4
+
+[[region]]
+file = "samples/sitar/sitar_59.wav"
+root = 59
+keys = [58, 59]
+velocity = [65, 127]
+tune = -7
+
+[[region]]
+file = "samples/sitar/sitar_60.wav"
+root = 60
+keys = [60, 60]
+velocity = [65, 127]
+tune = -6
+
+[[region]]
+file = "samples/sitar/sitar_62.wav"
+root = 62
+keys = [61, 62]
+velocity = [65, 127]
+tune = -5
+
+[[region]]
+file = "samples/sitar/sitar_64.wav"
+root = 64
+keys = [63, 64]
+velocity = [65, 127]
+tune = 3
+
+[[region]]
+file = "samples/sitar/sitar_65.wav"
+root = 65
+keys = [65, 65]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/sitar/sitar_67.wav"
+root = 67
+keys = [66, 67]
+velocity = [65, 127]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_69.wav"
+root = 69
+keys = [68, 69]
+velocity = [65, 127]
+tune = 12
+
+[[region]]
+file = "samples/sitar/sitar_71.wav"
+root = 71
+keys = [70, 71]
+velocity = [65, 127]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_72.wav"
+root = 72
+keys = [72, 72]
+velocity = [65, 127]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_74.wav"
+root = 74
+keys = [73, 74]
+velocity = [65, 127]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_76.wav"
+root = 76
+keys = [75, 76]
+velocity = [65, 127]
+tune = -12
+
+[[region]]
+file = "samples/sitar/sitar_77.wav"
+root = 77
+keys = [77, 77]
+velocity = [65, 127]
+tune = -10
+
+[[region]]
+file = "samples/sitar/sitar_79.wav"
+root = 79
+keys = [78, 81]
+velocity = [65, 127]
+tune = -9

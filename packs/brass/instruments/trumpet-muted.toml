@@ -1,0 +1,143 @@
+# Made by `m2 pack import-sfz` from trumpet-muted.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Trumpet (muted)"
+category = "Brass"
+description = "A trumpet with a straight mute: thin, distant, buzzy."
+tags = ["orchestra", "brass", "trumpet", "mute", "muted", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = 4
+release = 0.2
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A#3-v1-1.wav"
+root = 58
+keys = [56, 58]
+velocity = [1, 63]
+loop = [15881, 98573]
+tune = 6
+volume = -20.07
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A#3-v2-1.wav"
+root = 58
+keys = [56, 58]
+velocity = [64, 127]
+loop = [47953, 176847]
+volume = -13.21
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-C4-v1-1.wav"
+root = 60
+keys = [59, 60]
+velocity = [1, 63]
+loop = [47095, 109593]
+volume = -21.21
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-C4-v2-1.wav"
+root = 60
+keys = [59, 60]
+velocity = [64, 127]
+loop = [42472, 99675]
+volume = -15.8
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-D4-v1-1.wav"
+root = 62
+keys = [61, 64]
+velocity = [1, 63]
+loop = [77609, 121715]
+volume = -15.91
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-D4-v2-1.wav"
+root = 62
+keys = [61, 64]
+velocity = [64, 127]
+loop = [75224, 119511]
+volume = -18.64
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-G4-v1-1.wav"
+root = 67
+keys = [65, 68]
+velocity = [1, 63]
+loop = [118583, 170235]
+volume = -16.26
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-G4-v2-1.wav"
+root = 67
+keys = [65, 68]
+velocity = [64, 127]
+loop = [70339, 120613]
+volume = -13.55
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A#4-v1-1.wav"
+root = 70
+keys = [69, 71]
+velocity = [1, 63]
+loop = [39032, 83145]
+volume = -16.8
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A#4-v2-1.wav"
+root = 70
+keys = [69, 71]
+velocity = [64, 127]
+loop = [32355, 85349]
+volume = -14.08
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-D5-v1-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [1, 63]
+loop = [68946, 119511]
+volume = -9.3
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-D5-v2-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [64, 127]
+loop = [76589, 121715]
+volume = -9.79
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-F5-v1-1.wav"
+root = 77
+keys = [76, 78]
+velocity = [1, 63]
+loop = [64744, 121715]
+volume = -10.02
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-F5-v2-1.wav"
+root = 77
+keys = [76, 78]
+velocity = [64, 127]
+loop = [30392, 75431]
+volume = -9.45
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A5-v1-1.wav"
+root = 81
+keys = [79, 83]
+velocity = [1, 63]
+loop = [56264, 102981]
+volume = -9.01
+
+[[region]]
+file = "samples/trumpet-muted/trumpet-muted-A5-v2-1.wav"
+root = 81
+keys = [79, 83]
+velocity = [64, 127]
+loop = [66806, 117307]
+volume = -11.08

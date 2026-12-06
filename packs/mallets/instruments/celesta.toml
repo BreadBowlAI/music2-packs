@@ -1,0 +1,709 @@
+# Made by `m2 pack import-sfz` from celesta.sfz, which tools/build.py wrote from the recordings (see the README).
+# Set by hand: a note rings while it is held and is damped over 0.4 s when it ends, as the celesta's felt
+# dampers do (its sustain pedal is a MIDI sustain pedal here); its key coming up knocks softly, 36 dB under
+# a note, as its maker set it. One layer: velocity changes only the level (75%). F5 is F#5 played a
+# semitone down (the real F5 has a fault, a chime, so its maker left it out). A3 to B3 are C4 played lower.
+# level: so the demo phrase plays at about -22 LUFS with peaks under -3 dBFS, as the other recorded packs (levels.py).
+label = "Celesta"
+category = "Mallets"
+description = "A celesta: small hammers on steel plates over wooden resonators, the sugar-plum-fairy sound; a note rings while held and is damped when it ends, as the celesta's pedal does"
+tags = ["bells", "classical", "orchestral", "cinematic", "soft"]
+engine = "std:sampler"
+mode = "gate"
+level = -7.5
+release = 0.4
+velocity = 0.75
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/celesta/celesta-C4-v1-1.wav"
+root = 60
+keys = [57, 60]
+tune = -10
+volume = -4.98
+
+[[region]]
+file = "samples/celesta/celesta-Cs4-v1-1.wav"
+root = 61
+keys = [61, 61]
+tune = -10
+volume = -4.54
+
+[[region]]
+file = "samples/celesta/celesta-D4-v1-1.wav"
+root = 62
+keys = [62, 62]
+tune = -9
+volume = -5.35
+
+[[region]]
+file = "samples/celesta/celesta-Ds4-v1-1.wav"
+root = 63
+keys = [63, 63]
+tune = -10
+volume = -4.3
+
+[[region]]
+file = "samples/celesta/celesta-E4-v1-1.wav"
+root = 64
+keys = [64, 64]
+tune = -9
+volume = -1.76
+
+[[region]]
+file = "samples/celesta/celesta-F4-v1-1.wav"
+root = 65
+keys = [65, 65]
+tune = -8
+volume = -4.7
+
+[[region]]
+file = "samples/celesta/celesta-Fs4-v1-1.wav"
+root = 66
+keys = [66, 66]
+tune = -8
+volume = -6.04
+
+[[region]]
+file = "samples/celesta/celesta-G4-v1-1.wav"
+root = 67
+keys = [67, 67]
+tune = -8
+volume = -5.53
+
+[[region]]
+file = "samples/celesta/celesta-Gs4-v1-1.wav"
+root = 68
+keys = [68, 68]
+tune = -9
+volume = -5.54
+
+[[region]]
+file = "samples/celesta/celesta-A4-v1-1.wav"
+root = 69
+keys = [69, 69]
+volume = -5.67
+
+[[region]]
+file = "samples/celesta/celesta-As4-v1-1.wav"
+root = 70
+keys = [70, 70]
+volume = -5.02
+
+[[region]]
+file = "samples/celesta/celesta-B4-v1-1.wav"
+root = 71
+keys = [71, 71]
+volume = -4.1
+
+[[region]]
+file = "samples/celesta/celesta-C5-v1-1.wav"
+root = 72
+keys = [72, 72]
+tune = -9
+volume = -4.44
+
+[[region]]
+file = "samples/celesta/celesta-Cs5-v1-1.wav"
+root = 73
+keys = [73, 73]
+tune = -9
+volume = -5.95
+
+[[region]]
+file = "samples/celesta/celesta-D5-v1-1.wav"
+root = 74
+keys = [74, 74]
+tune = -9
+volume = -1.91
+
+[[region]]
+file = "samples/celesta/celesta-Ds5-v1-1.wav"
+root = 75
+keys = [75, 75]
+tune = -8
+volume = -4.95
+
+[[region]]
+file = "samples/celesta/celesta-E5-v1-1.wav"
+root = 76
+keys = [76, 76]
+tune = -9
+volume = -5.71
+
+[[region]]
+file = "samples/celesta/celesta-Fs5-v1-1.wav"
+root = 78
+keys = [77, 78]
+tune = -9
+volume = -4.84
+
+[[region]]
+file = "samples/celesta/celesta-G5-v1-1.wav"
+root = 79
+keys = [79, 79]
+tune = -9
+volume = -4.47
+
+[[region]]
+file = "samples/celesta/celesta-Gs5-v1-1.wav"
+root = 80
+keys = [80, 80]
+tune = -8
+volume = -4.29
+
+[[region]]
+file = "samples/celesta/celesta-A5-v1-1.wav"
+root = 81
+keys = [81, 81]
+volume = -5.88
+
+[[region]]
+file = "samples/celesta/celesta-As5-v1-1.wav"
+root = 82
+keys = [82, 82]
+volume = -4.9
+
+[[region]]
+file = "samples/celesta/celesta-B5-v1-1.wav"
+root = 83
+keys = [83, 83]
+tune = -8
+volume = -3.94
+
+[[region]]
+file = "samples/celesta/celesta-C6-v1-1.wav"
+root = 84
+keys = [84, 84]
+tune = -9
+volume = -5.04
+
+[[region]]
+file = "samples/celesta/celesta-Cs6-v1-1.wav"
+root = 85
+keys = [85, 85]
+tune = -10
+volume = -5.63
+
+[[region]]
+file = "samples/celesta/celesta-D6-v1-1.wav"
+root = 86
+keys = [86, 86]
+tune = -9
+volume = -4.67
+
+[[region]]
+file = "samples/celesta/celesta-Ds6-v1-1.wav"
+root = 87
+keys = [87, 87]
+tune = -9
+volume = -4.86
+
+[[region]]
+file = "samples/celesta/celesta-E6-v1-1.wav"
+root = 88
+keys = [88, 88]
+tune = -9
+volume = -4.46
+
+[[region]]
+file = "samples/celesta/celesta-F6-v1-1.wav"
+root = 89
+keys = [89, 89]
+tune = -9
+volume = -5.41
+
+[[region]]
+file = "samples/celesta/celesta-Fs6-v1-1.wav"
+root = 90
+keys = [90, 90]
+tune = -8
+volume = -5.44
+
+[[region]]
+file = "samples/celesta/celesta-G6-v1-1.wav"
+root = 91
+keys = [91, 91]
+tune = -9
+volume = -5.69
+
+[[region]]
+file = "samples/celesta/celesta-Gs6-v1-1.wav"
+root = 92
+keys = [92, 92]
+tune = -9
+volume = -5.88
+
+[[region]]
+file = "samples/celesta/celesta-A6-v1-1.wav"
+root = 93
+keys = [93, 93]
+volume = -2.83
+
+[[region]]
+file = "samples/celesta/celesta-As6-v1-1.wav"
+root = 94
+keys = [94, 94]
+volume = -5.17
+
+[[region]]
+file = "samples/celesta/celesta-B6-v1-1.wav"
+root = 95
+keys = [95, 95]
+volume = -5.16
+
+[[region]]
+file = "samples/celesta/celesta-C7-v1-1.wav"
+root = 96
+keys = [96, 96]
+tune = -9
+volume = -5.46
+
+[[region]]
+file = "samples/celesta/celesta-Cs7-v1-1.wav"
+root = 97
+keys = [97, 97]
+tune = -9
+volume = -6.04
+
+[[region]]
+file = "samples/celesta/celesta-D7-v1-1.wav"
+root = 98
+keys = [98, 98]
+tune = -9
+volume = -5.41
+
+[[region]]
+file = "samples/celesta/celesta-Ds7-v1-1.wav"
+root = 99
+keys = [99, 99]
+tune = -9
+volume = -5.15
+
+[[region]]
+file = "samples/celesta/celesta-E7-v1-1.wav"
+root = 100
+keys = [100, 100]
+tune = -10
+volume = -6.2
+
+[[region]]
+file = "samples/celesta/celesta-F7-v1-1.wav"
+root = 101
+keys = [101, 101]
+tune = -9
+volume = -5.07
+
+[[region]]
+file = "samples/celesta/celesta-Fs7-v1-1.wav"
+root = 102
+keys = [102, 102]
+tune = -10
+volume = -3.58
+
+[[region]]
+file = "samples/celesta/celesta-G7-v1-1.wav"
+root = 103
+keys = [103, 103]
+tune = -10
+volume = -4.48
+
+[[region]]
+file = "samples/celesta/celesta-Gs7-v1-1.wav"
+root = 104
+keys = [104, 104]
+tune = -11
+volume = -4.93
+
+[[region]]
+file = "samples/celesta/celesta-A7-v1-1.wav"
+root = 105
+keys = [105, 105]
+tune = -11
+volume = -3.83
+
+[[region]]
+file = "samples/celesta/celesta-As7-v1-1.wav"
+root = 106
+keys = [106, 106]
+tune = -9
+volume = -3.38
+
+[[region]]
+file = "samples/celesta/celesta-B7-v1-1.wav"
+root = 107
+keys = [107, 107]
+tune = -11
+volume = -3.49
+
+[[region]]
+file = "samples/celesta/celesta-C8-v1-1.wav"
+root = 108
+keys = [108, 108]
+tune = -13
+volume = -5.87
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 57
+keys = [57, 57]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 58
+keys = [58, 58]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 59
+keys = [59, 59]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 60
+keys = [60, 60]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 61
+keys = [61, 61]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 62
+keys = [62, 62]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 63
+keys = [63, 63]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 64
+keys = [64, 64]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 65
+keys = [65, 65]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 66
+keys = [66, 66]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 67
+keys = [67, 67]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 68
+keys = [68, 68]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 69
+keys = [69, 69]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 70
+keys = [70, 70]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 71
+keys = [71, 71]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 72
+keys = [72, 72]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 73
+keys = [73, 73]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 74
+keys = [74, 74]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 75
+keys = [75, 75]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 76
+keys = [76, 76]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 77
+keys = [77, 77]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 78
+keys = [78, 78]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 79
+keys = [79, 79]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 80
+keys = [80, 80]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 81
+keys = [81, 81]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 82
+keys = [82, 82]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 83
+keys = [83, 83]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 84
+keys = [84, 84]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 85
+keys = [85, 85]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 86
+keys = [86, 86]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 87
+keys = [87, 87]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 88
+keys = [88, 88]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 89
+keys = [89, 89]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 90
+keys = [90, 90]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 91
+keys = [91, 91]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 92
+keys = [92, 92]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 93
+keys = [93, 93]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 94
+keys = [94, 94]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 95
+keys = [95, 95]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 96
+keys = [96, 96]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 97
+keys = [97, 97]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 98
+keys = [98, 98]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 99
+keys = [99, 99]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 100
+keys = [100, 100]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 101
+keys = [101, 101]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 102
+keys = [102, 102]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 103
+keys = [103, 103]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 104
+keys = [104, 104]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 105
+keys = [105, 105]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 106
+keys = [106, 106]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 107
+keys = [107, 107]
+trigger = "release"
+volume = -41
+
+[[region]]
+file = "samples/celesta/celesta-key-up.wav"
+root = 108
+keys = [108, 108]
+trigger = "release"
+volume = -41

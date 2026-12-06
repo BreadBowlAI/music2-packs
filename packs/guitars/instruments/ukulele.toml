@@ -1,0 +1,190 @@
+# Made by `m2 pack import-sfz` from ukulele.sfz.
+# Set by hand: 13 notes recorded, a whole tone apart, each also playing the note between; one dynamic
+# was recorded, so soft notes (below velocity 0.51) play it through a gentle low-pass, as a softer pluck
+# has fewer high harmonics; 0.35 s release, as its SFZ has it.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Ukulele"
+category = "Guitar"
+description = "A tenor ukulele (a Flight Fireball): light, sweet plucks for strummed chords and melodies"
+tags = ["guitar", "acoustic", "pluck", "bright", "pop"]
+engine = "std:sampler"
+mode = "gate"
+level = -7
+release = 0.35
+velocity = 0.6
+voices = 16
+turns = "key"
+
+[[region]]
+file = "samples/ukulele/ukulele_C4_soft.wav"
+root = 60
+keys = [58, 60]
+velocity = [1, 64]
+tune = -2
+
+[[region]]
+file = "samples/ukulele/ukulele_D4_soft.wav"
+root = 62
+keys = [61, 62]
+velocity = [1, 64]
+tune = -5
+
+[[region]]
+file = "samples/ukulele/ukulele_E4_soft.wav"
+root = 64
+keys = [63, 64]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/ukulele/ukulele_Fs4_soft.wav"
+root = 66
+keys = [65, 66]
+velocity = [1, 64]
+tune = -8
+
+[[region]]
+file = "samples/ukulele/ukulele_G4_soft.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/ukulele/ukulele_A4_soft.wav"
+root = 69
+keys = [68, 69]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/ukulele/ukulele_B4_soft.wav"
+root = 71
+keys = [70, 71]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/ukulele/ukulele_Cs5_soft.wav"
+root = 73
+keys = [72, 73]
+velocity = [1, 64]
+tune = 3
+
+[[region]]
+file = "samples/ukulele/ukulele_Ds5_soft.wav"
+root = 75
+keys = [74, 75]
+velocity = [1, 64]
+tune = 4
+
+[[region]]
+file = "samples/ukulele/ukulele_F5_soft.wav"
+root = 77
+keys = [76, 77]
+velocity = [1, 64]
+tune = 5
+
+[[region]]
+file = "samples/ukulele/ukulele_G5_soft.wav"
+root = 79
+keys = [78, 79]
+velocity = [1, 64]
+tune = 7
+
+[[region]]
+file = "samples/ukulele/ukulele_A5_soft.wav"
+root = 81
+keys = [80, 82]
+velocity = [1, 64]
+tune = 9
+
+[[region]]
+file = "samples/ukulele/ukulele_C6_soft.wav"
+root = 84
+keys = [83, 86]
+velocity = [1, 64]
+tune = 3
+
+[[region]]
+file = "samples/ukulele/ukulele_C4.wav"
+root = 60
+keys = [58, 60]
+velocity = [65, 127]
+tune = -2
+
+[[region]]
+file = "samples/ukulele/ukulele_D4.wav"
+root = 62
+keys = [61, 62]
+velocity = [65, 127]
+tune = -5
+
+[[region]]
+file = "samples/ukulele/ukulele_E4.wav"
+root = 64
+keys = [63, 64]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/ukulele/ukulele_Fs4.wav"
+root = 66
+keys = [65, 66]
+velocity = [65, 127]
+tune = -8
+
+[[region]]
+file = "samples/ukulele/ukulele_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/ukulele/ukulele_A4.wav"
+root = 69
+keys = [68, 69]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/ukulele/ukulele_B4.wav"
+root = 71
+keys = [70, 71]
+velocity = [65, 127]
+
+[[region]]
+file = "samples/ukulele/ukulele_Cs5.wav"
+root = 73
+keys = [72, 73]
+velocity = [65, 127]
+tune = 3
+
+[[region]]
+file = "samples/ukulele/ukulele_Ds5.wav"
+root = 75
+keys = [74, 75]
+velocity = [65, 127]
+tune = 4
+
+[[region]]
+file = "samples/ukulele/ukulele_F5.wav"
+root = 77
+keys = [76, 77]
+velocity = [65, 127]
+tune = 5
+
+[[region]]
+file = "samples/ukulele/ukulele_G5.wav"
+root = 79
+keys = [78, 79]
+velocity = [65, 127]
+tune = 7
+
+[[region]]
+file = "samples/ukulele/ukulele_A5.wav"
+root = 81
+keys = [80, 82]
+velocity = [65, 127]
+tune = 9
+
+[[region]]
+file = "samples/ukulele/ukulele_C6.wav"
+root = 84
+keys = [83, 86]
+velocity = [65, 127]
+tune = 3

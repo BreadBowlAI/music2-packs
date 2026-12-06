@@ -1,0 +1,231 @@
+# Made by `m2 pack import-sfz` from tuba-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Tuba (sustain)"
+category = "Brass"
+description = "A tuba holding notes: the bass of the brass."
+tags = ["orchestra", "brass", "tuba", "bass", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = 0.5
+release = 0.25
+velocity = 0.6
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F1-v1-1.wav"
+root = 29
+keys = [27, 31]
+velocity = [1, 42]
+loop = [50666, 95488]
+volume = -13.78
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F1-v1-1.wav"
+root = 29
+keys = [27, 31]
+velocity = [43, 84]
+loop = [50666, 95488]
+volume = -13.78
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F1-v1-1.wav"
+root = 29
+keys = [27, 31]
+velocity = [85, 127]
+loop = [50666, 95488]
+volume = -13.78
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#1-v1-1.wav"
+root = 34
+keys = [32, 36]
+velocity = [1, 42]
+loop = [43377, 88876]
+volume = -15.41
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#1-v2-1.wav"
+root = 34
+keys = [32, 36]
+velocity = [43, 84]
+loop = [69894, 115324]
+volume = -14.92
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#1-v3-1.wav"
+root = 34
+keys = [32, 36]
+velocity = [85, 127]
+loop = [36801, 83805]
+volume = -6.6
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D#2-v1-1.wav"
+root = 39
+keys = [37, 39]
+velocity = [1, 42]
+loop = [64486, 109814]
+volume = -17.62
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D#2-v2-1.wav"
+root = 39
+keys = [37, 39]
+velocity = [43, 84]
+loop = [29142, 76754]
+volume = -15.23
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D#2-v3-1.wav"
+root = 39
+keys = [37, 39]
+velocity = [85, 127]
+loop = [17735, 62411]
+volume = -8.05
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F2-v1-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [1, 42]
+loop = [75463, 121936]
+volume = -19.78
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F2-v2-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [43, 84]
+loop = [51126, 95488]
+volume = -12.25
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F2-v3-1.wav"
+root = 41
+keys = [40, 43]
+velocity = [85, 127]
+loop = [19309, 64165]
+volume = -6.06
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#2-v1-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [1, 42]
+loop = [48555, 108712]
+volume = -21.02
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#2-v2-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [43, 84]
+loop = [70150, 119732]
+volume = -16.45
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#2-v3-1.wav"
+root = 46
+keys = [44, 47]
+velocity = [85, 127]
+loop = [22398, 66611]
+volume = -8.34
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D3-v1-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [1, 42]
+loop = [48315, 94386]
+volume = -26.46
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D3-v2-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [43, 84]
+loop = [76361, 123038]
+tune = 6
+volume = -16.04
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D3-v3-1.wav"
+root = 50
+keys = [48, 51]
+velocity = [85, 127]
+loop = [19718, 69040]
+volume = -8.94
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F3-v1-1.wav"
+root = 53
+keys = [52, 55]
+velocity = [1, 42]
+loop = [60093, 104304]
+volume = -23.97
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F3-v2-1.wav"
+root = 53
+keys = [52, 55]
+velocity = [43, 84]
+loop = [20957, 78958]
+volume = -15.94
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-F3-v3-1.wav"
+root = 53
+keys = [52, 55]
+velocity = [85, 127]
+loop = [18119, 62405]
+volume = -7.63
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#3-v1-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [1, 42]
+loop = [21496, 82264]
+volume = -21.79
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#3-v2-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [43, 84]
+loop = [143904, 179272]
+volume = -13.93
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-A#3-v3-1.wav"
+root = 58
+keys = [56, 59]
+velocity = [85, 127]
+loop = [25753, 99896]
+volume = -11.42
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D4-v1-1.wav"
+root = 62
+keys = [60, 64]
+velocity = [1, 42]
+loop = [43983, 109814]
+volume = -21.48
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D4-v1-1.wav"
+root = 62
+keys = [60, 64]
+velocity = [43, 84]
+loop = [43983, 109814]
+volume = -21.48
+
+[[region]]
+file = "samples/tuba-sustain/tuba-sustain-D4-v1-1.wav"
+root = 62
+keys = [60, 64]
+velocity = [85, 127]
+loop = [43983, 109814]
+volume = -21.48

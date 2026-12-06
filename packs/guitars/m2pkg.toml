@@ -1,0 +1,12 @@
+[package]
+name = "@m2/guitars"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Recorded guitars: steel-string, nylon, clean electric and 12-string, a 6-string banjo and a ukulele (CC0)"
+authors = ["Meta Open Sound (recordings)", "FreePats (recordings)", "itsclipping (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["guitar", "acoustic", "pluck", "clean", "bright", "warm"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

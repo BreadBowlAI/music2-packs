@@ -1,0 +1,159 @@
+# Made by `m2 pack import-sfz` from mbira.sfz.
+# Set by hand: a tine rings until it stops (one-shot); one layer, so velocity sets most of the level.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Mbira"
+category = "World"
+description = "A Zimbabwean mbira dzaVadzimu (tuned to Nyamaropa): 24 tines with a buzzing shimmer, retuned to the piano's notes"
+tags = ["pluck", "world"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 5.5
+velocity = 0.8
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_A#1_14_50_100_rr1.wav"
+root = 46
+keys = [43, 48]
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_D#2_12_50_100_rr2.wav"
+root = 51
+keys = [49, 51]
+tune = 21
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_E2_10_50_100_rr3.wav"
+root = 52
+keys = [52, 52]
+tune = -16
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_F#2_8_50_100_rr2.wav"
+root = 54
+keys = [53, 54]
+tune = -10
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_G#2_6_50_100_rr1.wav"
+root = 56
+keys = [55, 56]
+tune = 8
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_A2_4_50_100_rr2.wav"
+root = 57
+keys = [57, 57]
+tune = -19
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_B2_13_50_100_rr3.wav"
+root = 59
+keys = [58, 59]
+tune = -30
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_C#3_2_50_100_rr5.wav"
+root = 61
+keys = [60, 61]
+tune = 7
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_D#3_15_50_100_rr1.wav"
+root = 63
+keys = [62, 63]
+tune = -8
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_E3_9_50_100_rr4.wav"
+root = 64
+keys = [64, 64]
+tune = -11
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_F#3_11_50_100_rr2.wav"
+root = 66
+keys = [65, 66]
+tune = -15
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_G#3_7_50_100_rr2.wav"
+root = 68
+keys = [67, 68]
+tune = -12
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_A3_5_50_100_rr1.wav"
+root = 69
+keys = [69, 69]
+tune = -20
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_B3_16_50_100_rr2.wav"
+root = 71
+keys = [70, 71]
+round_robin = [1, 2]
+tune = -21
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_B3_3_50_100_rr2.wav"
+root = 71
+keys = [70, 71]
+round_robin = [2, 2]
+tune = -12
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_C#4_17_50_100_rr1.wav"
+root = 73
+keys = [72, 73]
+round_robin = [1, 2]
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_C#4_1_50_100_rr1.wav"
+root = 73
+keys = [72, 73]
+round_robin = [2, 2]
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_D#4_18_50_100_rr5.wav"
+root = 75
+keys = [74, 75]
+tune = -8
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_E4_19_50_100_rr2.wav"
+root = 76
+keys = [76, 76]
+tune = -10
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_F#4_20_50_100_rr3.wav"
+root = 78
+keys = [77, 79]
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_A4_22_50_100_rr3.wav"
+root = 81
+keys = [80, 81]
+round_robin = [1, 2]
+tune = -47
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_G#4_21_50_100_rr3.wav"
+root = 81
+keys = [80, 81]
+round_robin = [2, 2]
+tune = 47
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_B4_23_50_100_rr3.wav"
+root = 83
+keys = [82, 84]
+tune = -30
+
+[[region]]
+file = "samples/mbira/MBira4_pluck_Main_C#5_24_50_100_rr5.wav"
+root = 86
+keys = [85, 90]
+tune = 48

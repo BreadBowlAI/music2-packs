@@ -1,0 +1,153 @@
+# Made by `m2 pack import-sfz` from ocarina.sfz.
+# Set by hand: held as long as you hold the key (a loop in the steady part of each recording);
+# the recording's own end plays as you let go, so the held note itself fades in 0.1 s.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Ocarina"
+category = "World"
+description = "A clay ocarina: a pure, round, breathy whistle, held as long as you hold the key"
+tags = ["woodwind", "warm", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -10
+release = 0.1
+velocity = 0.7
+voices = 8
+turns = "key"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A3.wav"
+root = 69
+keys = [64, 69]
+loop = [30878, 119004]
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_B3.wav"
+root = 71
+keys = [70, 71]
+loop = [24019, 103080]
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C#4.wav"
+root = 73
+keys = [72, 73]
+loop = [16037, 104323]
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_D4.wav"
+root = 74
+keys = [74, 74]
+loop = [35066, 106456]
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_E4.wav"
+root = 76
+keys = [75, 76]
+loop = [61255, 125210]
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_F#4.wav"
+root = 78
+keys = [77, 78]
+loop = [17847, 83488]
+tune = -8
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_G#4.wav"
+root = 80
+keys = [79, 80]
+loop = [40272, 90414]
+tune = -7
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A4.wav"
+root = 81
+keys = [81, 81]
+loop = [18531, 77674]
+tune = -5
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A#4.wav"
+root = 82
+keys = [82, 82]
+loop = [35315, 87593]
+tune = -10
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C5.wav"
+root = 84
+keys = [83, 84]
+loop = [26501, 42805]
+tune = -8
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C#5.wav"
+root = 85
+keys = [85, 90]
+loop = [26658, 56800]
+tune = -10
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A3_rel.wav"
+root = 69
+keys = [64, 69]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_B3_rel.wav"
+root = 71
+keys = [70, 71]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C#4_rel.wav"
+root = 73
+keys = [72, 73]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_D4_rel.wav"
+root = 74
+keys = [74, 74]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_E4_rel.wav"
+root = 76
+keys = [75, 76]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_F#4_rel.wav"
+root = 78
+keys = [77, 78]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_G#4_rel.wav"
+root = 80
+keys = [79, 80]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A4_rel.wav"
+root = 81
+keys = [81, 81]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_A#4_rel.wav"
+root = 82
+keys = [82, 82]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C5_rel.wav"
+root = 84
+keys = [83, 84]
+trigger = "release"
+
+[[region]]
+file = "samples/ocarina/StdOcarina_Sus_C#5_rel.wav"
+root = 85
+keys = [85, 90]
+trigger = "release"

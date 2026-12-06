@@ -1,0 +1,227 @@
+# Made by `m2 pack import-sfz` from violas-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Violas (sustain)"
+category = "Strings"
+description = "A viola section holding notes, bowed with vibrato."
+tags = ["orchestra", "strings", "viola", "sustain", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = 1.5
+release = 0.4
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-C3-v1-1.wav"
+root = 48
+keys = [46, 48]
+velocity = [1, 63]
+loop = [41969, 86237]
+volume = -17.66
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-C3-v2-1.wav"
+root = 48
+keys = [46, 48]
+velocity = [64, 127]
+loop = [35910, 80061]
+volume = -11.14
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D3-v1-1.wav"
+root = 50
+keys = [49, 50]
+velocity = [1, 63]
+loop = [54234, 94863]
+volume = -16.34
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D3-v2-1.wav"
+root = 50
+keys = [49, 50]
+velocity = [64, 127]
+loop = [21462, 91081]
+volume = -8.6
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-E3-v1-1.wav"
+root = 52
+keys = [51, 53]
+velocity = [1, 63]
+loop = [169368, 206401]
+volume = -14.77
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-E3-v2-1.wav"
+root = 52
+keys = [51, 53]
+velocity = [64, 127]
+loop = [45734, 104305]
+volume = -10.84
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-G3-v1-1.wav"
+root = 55
+keys = [54, 56]
+velocity = [1, 63]
+loop = [82436, 132527]
+volume = -15.73
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-G3-v2-1.wav"
+root = 55
+keys = [54, 56]
+velocity = [64, 127]
+loop = [65251, 109815]
+volume = -6.7
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-B3-v1-1.wav"
+root = 59
+keys = [57, 60]
+velocity = [1, 63]
+loop = [95802, 144647]
+volume = -16.73
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-B3-v2-1.wav"
+root = 59
+keys = [57, 60]
+velocity = [64, 127]
+loop = [35537, 94387]
+volume = -7.84
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D4-v1-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [1, 63]
+loop = [87022, 206167]
+volume = -14.58
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D4-v2-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [64, 127]
+loop = [46596, 91081]
+volume = -9.6
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-F4-v1-1.wav"
+root = 65
+keys = [64, 66]
+velocity = [1, 63]
+loop = [53184, 118857]
+volume = -15.65
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-F4-v2-1.wav"
+root = 65
+keys = [64, 66]
+velocity = [64, 127]
+loop = [87958, 138499]
+volume = -8.64
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-A4-v1-1.wav"
+root = 69
+keys = [67, 70]
+velocity = [1, 63]
+loop = [35337, 126567]
+volume = -17.09
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-A4-v2-1.wav"
+root = 69
+keys = [67, 70]
+velocity = [64, 127]
+loop = [32832, 84469]
+tune = -6
+volume = -7.1
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-C5-v1-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [1, 63]
+loop = [80928, 137813]
+volume = -14.36
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-C5-v2-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [64, 127]
+loop = [81109, 125243]
+volume = -7.55
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-E5-v1-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+loop = [59158, 109383]
+volume = -15.68
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-E5-v2-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+loop = [123019, 160539]
+volume = -7.97
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-G5-v1-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [1, 63]
+loop = [69757, 119299]
+volume = -11.54
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-G5-v2-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [64, 127]
+loop = [74387, 125243]
+tune = -5
+volume = -8.96
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-B5-v1-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [1, 63]
+loop = [55263, 116655]
+volume = -16.31
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-B5-v2-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [64, 127]
+loop = [85587, 152825]
+tune = 7
+volume = -9.81
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D6-v1-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [1, 63]
+loop = [64800, 120175]
+tune = 10
+volume = -15.16
+
+[[region]]
+file = "samples/violas-sustain/violas-sustain-D6-v2-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [64, 127]
+loop = [19464, 103203]
+tune = 11
+volume = -11.12

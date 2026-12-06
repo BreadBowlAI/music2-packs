@@ -1,0 +1,143 @@
+# Made by `m2 pack import-sfz` from xylophone.sfz, which tools/build.py wrote from the recordings (see the README).
+# Set by hand: a bar rings until it stops, whatever the note's length (one-shot), as a xylophone is played;
+# two layers (pp, ff: the harder, the brighter), and velocity adds 70% again inside each.
+# Recorded about 15 cents sharp (an orchestra's A = 444 Hz): every bar is tuned to A = 440.
+# level: so the demo phrase plays at about -22 LUFS with peaks under -3 dBFS, as the other recorded packs (levels.py).
+label = "Xylophone"
+category = "Mallets"
+description = "A concert xylophone with medium mallets: bright, dry wooden notes, soft and loud"
+tags = ["perc", "bright", "orchestral", "acoustic"]
+engine = "std:sampler"
+mode = "oneshot"
+level = -3
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/xylophone/xylophone-G4-v1-1.wav"
+root = 67
+keys = [64, 69]
+velocity = [1, 64]
+tune = -13
+volume = -9.97
+
+[[region]]
+file = "samples/xylophone/xylophone-C5-v1-1.wav"
+root = 72
+keys = [70, 75]
+velocity = [1, 64]
+tune = -12
+volume = -6.38
+
+[[region]]
+file = "samples/xylophone/xylophone-G5-v1-1.wav"
+root = 79
+keys = [76, 81]
+velocity = [1, 64]
+tune = -14
+volume = -8.59
+
+[[region]]
+file = "samples/xylophone/xylophone-C6-v1-1.wav"
+root = 84
+keys = [82, 87]
+velocity = [1, 64]
+tune = -15
+volume = -12.53
+
+[[region]]
+file = "samples/xylophone/xylophone-G6-v1-1.wav"
+root = 91
+keys = [88, 93]
+velocity = [1, 64]
+tune = -16
+volume = -7.93
+
+[[region]]
+file = "samples/xylophone/xylophone-C7-v1-1.wav"
+root = 96
+keys = [94, 99]
+velocity = [1, 64]
+tune = -16
+volume = -12.25
+
+[[region]]
+file = "samples/xylophone/xylophone-G7-v1-1.wav"
+root = 103
+keys = [100, 105]
+velocity = [1, 64]
+tune = -20
+volume = -12.81
+
+[[region]]
+file = "samples/xylophone/xylophone-C8-v1-1.wav"
+root = 108
+keys = [106, 110]
+velocity = [1, 64]
+tune = -16
+volume = -11.05
+
+[[region]]
+file = "samples/xylophone/xylophone-G4-v2-1.wav"
+root = 67
+keys = [64, 69]
+velocity = [65, 127]
+tune = -12
+volume = -2.74
+
+[[region]]
+file = "samples/xylophone/xylophone-C5-v2-1.wav"
+root = 72
+keys = [70, 75]
+velocity = [65, 127]
+tune = -12
+volume = -2.05
+
+[[region]]
+file = "samples/xylophone/xylophone-G5-v2-1.wav"
+root = 79
+keys = [76, 81]
+velocity = [65, 127]
+tune = -14
+volume = -4.53
+
+[[region]]
+file = "samples/xylophone/xylophone-C6-v2-1.wav"
+root = 84
+keys = [82, 87]
+velocity = [65, 127]
+tune = -15
+volume = -5.47
+
+[[region]]
+file = "samples/xylophone/xylophone-G6-v2-1.wav"
+root = 91
+keys = [88, 93]
+velocity = [65, 127]
+tune = -16
+volume = -3.42
+
+[[region]]
+file = "samples/xylophone/xylophone-C7-v2-1.wav"
+root = 96
+keys = [94, 99]
+velocity = [65, 127]
+tune = -16
+volume = -6.46
+
+[[region]]
+file = "samples/xylophone/xylophone-G7-v2-1.wav"
+root = 103
+keys = [100, 105]
+velocity = [65, 127]
+tune = -20
+volume = -7.37
+
+[[region]]
+file = "samples/xylophone/xylophone-C8-v2-1.wav"
+root = 108
+keys = [106, 110]
+velocity = [65, 127]
+tune = -16
+volume = -5.55

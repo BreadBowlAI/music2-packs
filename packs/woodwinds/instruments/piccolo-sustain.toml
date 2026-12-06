@@ -1,0 +1,52 @@
+# Made by `m2 pack import-sfz` from piccolo-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Piccolo (sustain)"
+category = "Woodwinds"
+description = "A piccolo holding notes: the highest, brightest woodwind."
+tags = ["orchestra", "woodwinds", "piccolo", "flute", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = 2
+release = 0.2
+velocity = 0.8
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/piccolo-sustain/piccolo-sustain-G5-v1-1.wav"
+root = 79
+keys = [77, 81]
+loop = [45035, 91079]
+tune = -6
+volume = -17.58
+
+[[region]]
+file = "samples/piccolo-sustain/piccolo-sustain-C6-v1-1.wav"
+root = 84
+keys = [82, 87]
+loop = [30858, 89977]
+tune = 8
+volume = -15.55
+
+[[region]]
+file = "samples/piccolo-sustain/piccolo-sustain-G6-v1-1.wav"
+root = 91
+keys = [88, 93]
+loop = [47919, 95487]
+volume = -15.52
+
+[[region]]
+file = "samples/piccolo-sustain/piccolo-sustain-C7-v1-1.wav"
+root = 96
+keys = [94, 99]
+loop = [24140, 82263]
+tune = -8
+volume = -14.46
+
+[[region]]
+file = "samples/piccolo-sustain/piccolo-sustain-G7-v1-1.wav"
+root = 103
+keys = [100, 105]
+loop = [45064, 105405]
+volume = -16.63

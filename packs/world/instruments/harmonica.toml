@@ -1,0 +1,281 @@
+# Made by `m2 pack import-sfz` from harmonica.sfz.
+# Set by hand: held as long as you hold the key (a loop in the steady part of each recording);
+# the recording's own end plays as you let go, so the held note itself fades in 0.1 s.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Harmonica"
+category = "World"
+description = "A Hohner Special 20 blues harp in C: reedy, held as long as you hold the key; soft and normal breath"
+tags = ["woodwind", "soul", "acoustic", "pad"]
+engine = "std:sampler"
+mode = "gate"
+level = -10
+release = 0.1
+velocity = 0.4
+voices = 12
+turns = "key"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_C3.wav"
+root = 60
+keys = [55, 61]
+velocity = [1, 63]
+loop = [23978, 38793]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+loop = [20224, 42298]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+loop = [25674, 49184]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [1, 63]
+loop = [26898, 40792]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+loop = [100880, 122366]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [1, 63]
+loop = [101710, 116227]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [1, 63]
+loop = [40638, 54243]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [1, 63]
+loop = [112264, 126355]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [1, 63]
+loop = [65844, 80997]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [1, 63]
+loop = [60771, 74915]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_C3.wav"
+root = 60
+keys = [55, 61]
+velocity = [64, 127]
+loop = [110143, 126659]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_E3.wav"
+root = 64
+keys = [62, 67]
+velocity = [64, 127]
+loop = [49584, 65631]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_C4.wav"
+root = 72
+keys = [68, 73]
+velocity = [64, 127]
+loop = [41624, 56538]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+loop = [109504, 124695]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [64, 127]
+loop = [36858, 54416]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [64, 127]
+loop = [77441, 91109]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [64, 127]
+loop = [57547, 71746]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [64, 127]
+loop = [101576, 116917]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [64, 127]
+loop = [87577, 113404]
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_C3.wav"
+root = 60
+keys = [55, 61]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_E3.wav"
+root = 64
+keys = [62, 65]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_G3.wav"
+root = 67
+keys = [66, 69]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_C4.wav"
+root = 72
+keys = [70, 73]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Soft_rel_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [1, 63]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_C3.wav"
+root = 60
+keys = [55, 61]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_E3.wav"
+root = 64
+keys = [62, 67]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_C4.wav"
+root = 72
+keys = [68, 73]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_E4.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_G4.wav"
+root = 79
+keys = [78, 81]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_C5.wav"
+root = 84
+keys = [82, 85]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_E5.wav"
+root = 88
+keys = [86, 89]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_G5.wav"
+root = 91
+keys = [90, 93]
+velocity = [64, 127]
+trigger = "release"
+
+[[region]]
+file = "samples/harmonica/Hohner-Special20_Normal_rel_C6.wav"
+root = 96
+keys = [94, 101]
+velocity = [64, 127]
+trigger = "release"

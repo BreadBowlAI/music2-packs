@@ -1,0 +1,12 @@
+[package]
+name = "@m2/mallets"
+version = "0.1.0"
+license = "CC0-1.0"
+description = "Recorded mallet instruments: marimba, xylophone, vibraphone, glockenspiel, tubular bells, celesta and steel pan (VCSL, A Sampled Celesta, jSteelDrum: CC0 and public domain)"
+authors = ["Versilian Studios (recordings)", "Neil Bickford (recordings)", "Jeff Learman (recordings)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["perc", "bells", "orchestral", "jazz", "cinematic", "acoustic"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

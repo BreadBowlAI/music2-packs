@@ -1,0 +1,195 @@
+# Made by `m2 pack import-sfz` from violas-pizzicato.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Violas (pizzicato)"
+category = "Strings"
+description = "A viola section plucking the strings (pizzicato)."
+tags = ["orchestra", "strings", "viola", "pizzicato", "plucked"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 4
+release = 0.3
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-C3-v1-1.wav"
+root = 48
+keys = [46, 49]
+velocity = [1, 63]
+volume = -19.8
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-C3-v2-1.wav"
+root = 48
+keys = [46, 49]
+velocity = [64, 127]
+volume = -12.08
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-E3-v1-1.wav"
+root = 52
+keys = [50, 53]
+velocity = [1, 63]
+volume = -19
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-E3-v2-1.wav"
+root = 52
+keys = [50, 53]
+velocity = [64, 127]
+tune = 8
+volume = -11.05
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-G3-v1-1.wav"
+root = 55
+keys = [54, 56]
+velocity = [1, 63]
+tune = 14
+volume = -18.28
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-G3-v2-1.wav"
+root = 55
+keys = [54, 56]
+velocity = [64, 127]
+volume = -11.7
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-B3-v1-1.wav"
+root = 59
+keys = [57, 60]
+velocity = [1, 63]
+tune = 17
+volume = -18.87
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-B3-v2-1.wav"
+root = 59
+keys = [57, 60]
+velocity = [64, 127]
+tune = 16
+volume = -11.15
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-D4-v1-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [1, 63]
+tune = 15
+volume = -16.21
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-D4-v2-1.wav"
+root = 62
+keys = [61, 63]
+velocity = [64, 127]
+volume = -9.16
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-F4-v1-1.wav"
+root = 65
+keys = [64, 66]
+velocity = [1, 63]
+volume = -14.16
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-F4-v2-1.wav"
+root = 65
+keys = [64, 66]
+velocity = [64, 127]
+tune = 11
+volume = -10.68
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-A4-v1-1.wav"
+root = 69
+keys = [67, 70]
+velocity = [1, 63]
+tune = -29
+volume = -17.34
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-A4-v2-1.wav"
+root = 69
+keys = [67, 70]
+velocity = [64, 127]
+volume = -9.04
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-C5-v1-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [1, 63]
+volume = -11.89
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-C5-v2-1.wav"
+root = 72
+keys = [71, 73]
+velocity = [64, 127]
+volume = -10.1
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-E5-v1-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [1, 63]
+tune = -6
+volume = -15.36
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-E5-v2-1.wav"
+root = 76
+keys = [74, 77]
+velocity = [64, 127]
+volume = -13.54
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-G5-v1-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [1, 63]
+tune = -17
+volume = -15.98
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-G5-v2-1.wav"
+root = 79
+keys = [78, 80]
+velocity = [64, 127]
+tune = 6
+volume = -9.53
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-B5-v1-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [1, 63]
+tune = -15
+volume = -13.7
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-B5-v2-1.wav"
+root = 83
+keys = [81, 84]
+velocity = [64, 127]
+volume = -7.96
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-D6-v1-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [1, 63]
+tune = 25
+volume = -11.89
+
+[[region]]
+file = "samples/violas-pizzicato/violas-pizzicato-D6-v1-1.wav"
+root = 86
+keys = [85, 88]
+velocity = [64, 127]
+tune = 25
+volume = -11.89

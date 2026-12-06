@@ -1,0 +1,175 @@
+# Made by `m2 pack import-sfz` from trumpet-sustain.sfz, which tools/build.py wrote from VSCO 2 CE's recordings
+# (pitch measured and tuned, trimmed, looped, levels matched). Then by hand: description, tags,
+# level (each instrument's mezzo-forte note made about as loud as the others'), voices.
+label = "Trumpet (sustain)"
+category = "Brass"
+description = "A trumpet holding notes, straight tone."
+tags = ["orchestra", "brass", "trumpet", "sustain"]
+engine = "std:sampler"
+mode = "gate"
+level = -4
+release = 0.2
+velocity = 0.7
+voices = 32
+turns = "key"
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-F3-v1-1.wav"
+root = 53
+keys = [51, 54]
+velocity = [1, 63]
+loop = [34418, 79839]
+volume = -9.82
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-F3-v2-1.wav"
+root = 53
+keys = [51, 54]
+velocity = [64, 127]
+loop = [86894, 127255]
+volume = -2.58
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A3-v1-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [1, 63]
+loop = [44377, 89757]
+volume = -7.2
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A3-v2-1.wav"
+root = 57
+keys = [55, 58]
+velocity = [64, 127]
+loop = [25427, 75431]
+volume = -3.46
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-C4-v1-1.wav"
+root = 60
+keys = [59, 61]
+velocity = [1, 63]
+loop = [56122, 109593]
+volume = -9.64
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-C4-v2-1.wav"
+root = 60
+keys = [59, 61]
+velocity = [64, 127]
+loop = [65252, 120613]
+volume = -4.63
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-D#4-v1-1.wav"
+root = 63
+keys = [62, 64]
+velocity = [1, 63]
+loop = [58682, 112899]
+volume = -11.72
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-D#4-v2-1.wav"
+root = 63
+keys = [62, 64]
+velocity = [64, 127]
+loop = [59063, 121715]
+volume = -2.85
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-G4-v1-1.wav"
+root = 67
+keys = [65, 68]
+velocity = [1, 63]
+loop = [19283, 71023]
+tune = -8
+volume = -12.95
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-G4-v2-1.wav"
+root = 67
+keys = [65, 68]
+velocity = [64, 127]
+loop = [49159, 110695]
+volume = -3.58
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A#4-v1-1.wav"
+root = 70
+keys = [69, 71]
+velocity = [1, 63]
+loop = [22775, 87553]
+volume = -7.15
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A#4-v2-1.wav"
+root = 70
+keys = [69, 71]
+velocity = [64, 127]
+loop = [32888, 117307]
+volume = -5.29
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-D5-v1-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [1, 63]
+loop = [24266, 73227]
+volume = -2.98
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-D5-v2-1.wav"
+root = 74
+keys = [72, 75]
+velocity = [64, 127]
+loop = [35476, 96369]
+volume = -5.12
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-F5-v1-1.wav"
+root = 77
+keys = [76, 78]
+velocity = [1, 63]
+loop = [63707, 110695]
+volume = -6.15
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-F5-v2-1.wav"
+root = 77
+keys = [76, 78]
+velocity = [64, 127]
+loop = [67871, 119511]
+volume = -6.71
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A5-v1-1.wav"
+root = 81
+keys = [79, 82]
+velocity = [1, 63]
+loop = [52937, 97471]
+volume = -4.72
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-A5-v2-1.wav"
+root = 81
+keys = [79, 82]
+velocity = [64, 127]
+loop = [36677, 80941]
+volume = -4.2
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-C6-v1-1.wav"
+root = 84
+keys = [83, 86]
+velocity = [1, 63]
+loop = [55735, 121715]
+volume = -1.1
+
+[[region]]
+file = "samples/trumpet-sustain/trumpet-sustain-C6-v2-1.wav"
+root = 84
+keys = [83, 86]
+velocity = [64, 127]
+loop = [102356, 148195]
+volume = -5.05

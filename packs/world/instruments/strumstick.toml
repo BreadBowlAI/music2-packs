@@ -1,0 +1,364 @@
+# Made by `m2 pack import-sfz` from strumstick.sfz.
+# Set by hand: the string rings on for 0.6 s after the key is let go, as a lifted finger damps
+# it; three layers, and velocity adds half again inside each.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Strumstick"
+category = "World"
+description = "A strumstick (a three-string dulcimer you hold like a guitar): bright, folky picked notes in three layers"
+tags = ["strings", "acoustic", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = -1.5
+release = 0.6
+velocity = 0.5
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_D2_vl1_rr1.wav"
+root = 50
+keys = [46, 50]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_E2_vl1_rr1.wav"
+root = 52
+keys = [51, 52]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_F#2_vl1_rr1.wav"
+root = 54
+keys = [53, 54]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_G2_vl1_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_A2_vl1_rr1.wav"
+root = 57
+keys = [56, 57]
+velocity = [1, 42]
+tune = 10
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_B2_vl1_rr1.wav"
+root = 59
+keys = [58, 59]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_C#3_vl1_rr1.wav"
+root = 61
+keys = [60, 61]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_D3_vl1_rr2.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E3_vl1_rr1.wav"
+root = 64
+keys = [63, 64]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#3_vl1_rr1.wav"
+root = 66
+keys = [65, 66]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G3_vl1_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A3_vl1_rr1.wav"
+root = 69
+keys = [68, 69]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_B3_vl1_rr1.wav"
+root = 71
+keys = [70, 71]
+velocity = [1, 42]
+tune = 7
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_C#4_vl1_rr1.wav"
+root = 73
+keys = [72, 73]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_D4_vl1_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E4_vl1_rr1.wav"
+root = 76
+keys = [75, 76]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#4_vl1_rr1.wav"
+root = 78
+keys = [77, 78]
+velocity = [1, 42]
+tune = 6
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G4_vl1_rr1.wav"
+root = 79
+keys = [79, 79]
+velocity = [1, 42]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A4_vl1_rr1.wav"
+root = 81
+keys = [80, 86]
+velocity = [1, 42]
+tune = 6
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_D2_vl2_rr1.wav"
+root = 50
+keys = [46, 50]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_E2_vl2_rr1.wav"
+root = 52
+keys = [51, 52]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_F#2_vl2_rr1.wav"
+root = 54
+keys = [53, 54]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_G2_vl2_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_A2_vl2_rr1.wav"
+root = 57
+keys = [56, 57]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_B2_vl2_rr1.wav"
+root = 59
+keys = [58, 59]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_C#3_vl2_rr1.wav"
+root = 61
+keys = [60, 61]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_D3_vl2_rr1.wav"
+root = 62
+keys = [62, 62]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E3_vl2_rr1.wav"
+root = 64
+keys = [63, 64]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#3_vl2_rr1.wav"
+root = 66
+keys = [65, 66]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G3_vl2_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A3_vl2_rr1.wav"
+root = 69
+keys = [68, 69]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_B3_vl2_rr1.wav"
+root = 71
+keys = [70, 71]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_C#4_vl2_rr1.wav"
+root = 73
+keys = [72, 73]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_D4_vl2_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E4_vl2_rr1.wav"
+root = 76
+keys = [75, 76]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#4_vl2_rr1.wav"
+root = 78
+keys = [77, 78]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G4_vl2_rr2.wav"
+root = 79
+keys = [79, 79]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A4_vl2_rr1.wav"
+root = 81
+keys = [80, 86]
+velocity = [43, 85]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_D2_vl3_rr1.wav"
+root = 50
+keys = [46, 50]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_E2_vl3_rr1.wav"
+root = 52
+keys = [51, 52]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_F#2_vl3_rr2.wav"
+root = 54
+keys = [53, 54]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str1_Main_G2_vl3_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_A2_vl3_rr1.wav"
+root = 57
+keys = [56, 57]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_B2_vl3_rr1.wav"
+root = 59
+keys = [58, 59]
+velocity = [86, 127]
+tune = 5
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_C#3_vl3_rr1.wav"
+root = 61
+keys = [60, 61]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str2_Main_D3_vl3_rr1.wav"
+root = 62
+keys = [62, 62]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E3_vl3_rr1.wav"
+root = 64
+keys = [63, 64]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#3_vl3_rr1.wav"
+root = 66
+keys = [65, 66]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G3_vl3_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A3_vl3_rr1.wav"
+root = 69
+keys = [68, 69]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_B3_vl3_rr1.wav"
+root = 71
+keys = [70, 71]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_C#4_vl3_rr1.wav"
+root = 73
+keys = [72, 73]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_D4_vl3_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_E4_vl3_rr1.wav"
+root = 76
+keys = [75, 76]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_F#4_vl3_rr1.wav"
+root = 78
+keys = [77, 78]
+velocity = [86, 127]
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_G4_vl3_rr1.wav"
+root = 79
+keys = [79, 79]
+velocity = [86, 127]
+tune = 6
+
+[[region]]
+file = "samples/strumstick/Strumstick_Finger_Str3_Main_A4_vl3_rr1.wav"
+root = 81
+keys = [80, 86]
+velocity = [86, 127]
+tune = 8

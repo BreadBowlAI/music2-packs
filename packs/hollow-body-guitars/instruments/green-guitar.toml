@@ -1,0 +1,1428 @@
+# Made by `m2 pack import-sfz` from m2-04-green_twang.sfz.
+# Set by hand: 1 of its 4 takes (memory); release sounds 12.2 dB down, as the SFZ's Release volume
+# (CC 27) starts; velocity 0.5, as its layers each reach full level at their top velocity.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Green Guitar"
+category = "Guitar"
+description = "A green Gretsch Anniversary hollow-body guitar, picked clean: bright and twangy, three layers, with the string's sound as you let go"
+tags = ["guitar", "clean", "bright", "pluck"]
+engine = "std:sampler"
+mode = "gate"
+level = 0
+attack = 0.01
+release = 0.25
+velocity = 0.5
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/green/ord/twang_e3_p_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e3_mf_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e3_f_rr1.wav"
+root = 40
+keys = [40, 40]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f3_p_rr1.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 42]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f3_mf_rr1.wav"
+root = 41
+keys = [41, 41]
+velocity = [43, 84]
+tune = -13
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f3_f_rr1.wav"
+root = 41
+keys = [41, 41]
+velocity = [85, 127]
+tune = -10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb3_p_rr1.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 42]
+tune = -14
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb3_mf_rr1.wav"
+root = 42
+keys = [42, 42]
+velocity = [43, 84]
+tune = -15
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb3_f_rr1.wav"
+root = 42
+keys = [42, 42]
+velocity = [85, 127]
+tune = -21
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g3_p_rr1.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 42]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g3_mf_rr1.wav"
+root = 43
+keys = [43, 43]
+velocity = [43, 84]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g3_f_rr1.wav"
+root = 43
+keys = [43, 43]
+velocity = [85, 127]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab3_p_rr1.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 42]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab3_mf_rr1.wav"
+root = 44
+keys = [44, 44]
+velocity = [43, 84]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab3_f_rr1.wav"
+root = 44
+keys = [44, 44]
+velocity = [85, 127]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a3_p_rr1.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a3_mf_rr1.wav"
+root = 45
+keys = [45, 45]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a3_f_rr1.wav"
+root = 45
+keys = [45, 45]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb3_p_rr1.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb3_mf_rr1.wav"
+root = 46
+keys = [46, 46]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb3_f_rr1.wav"
+root = 46
+keys = [46, 46]
+velocity = [85, 127]
+tune = -10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b3_p_rr1.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 42]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b3_mf_rr1.wav"
+root = 47
+keys = [47, 47]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b3_f_rr1.wav"
+root = 47
+keys = [47, 47]
+velocity = [85, 127]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c4_p_rr1.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c4_mf_rr1.wav"
+root = 48
+keys = [48, 48]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c4_f_rr1.wav"
+root = 48
+keys = [48, 48]
+velocity = [85, 127]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db4_p_rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db4_mf_rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db4_f_rr1.wav"
+root = 49
+keys = [49, 49]
+velocity = [85, 127]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d4_p_rr1.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d4_mf_rr1.wav"
+root = 50
+keys = [50, 50]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d4_f_rr1.wav"
+root = 50
+keys = [50, 50]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb4_p_rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 42]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb4_mf_rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [43, 84]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb4_f_rr1.wav"
+root = 51
+keys = [51, 51]
+velocity = [85, 127]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e4_p_rr1.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 42]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e4_mf_rr1.wav"
+root = 52
+keys = [52, 52]
+velocity = [43, 84]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e4_f_rr1.wav"
+root = 52
+keys = [52, 52]
+velocity = [85, 127]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f4_p_rr1.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 42]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f4_mf_rr1.wav"
+root = 53
+keys = [53, 53]
+velocity = [43, 84]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f4_f_rr1.wav"
+root = 53
+keys = [53, 53]
+velocity = [85, 127]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb4_p_rr1.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 42]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb4_mf_rr1.wav"
+root = 54
+keys = [54, 54]
+velocity = [43, 84]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb4_f_rr1.wav"
+root = 54
+keys = [54, 54]
+velocity = [85, 127]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g4_p_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 42]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g4_mf_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [43, 84]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g4_f_rr1.wav"
+root = 55
+keys = [55, 55]
+velocity = [85, 127]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab4_p_rr1.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 42]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab4_mf_rr1.wav"
+root = 56
+keys = [56, 56]
+velocity = [43, 84]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab4_f_rr1.wav"
+root = 56
+keys = [56, 56]
+velocity = [85, 127]
+tune = -12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a4_p_rr1.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 42]
+tune = -10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a4_mf_rr1.wav"
+root = 57
+keys = [57, 57]
+velocity = [43, 84]
+tune = -10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a4_f_rr1.wav"
+root = 57
+keys = [57, 57]
+velocity = [85, 127]
+tune = -11
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb4_p_rr1.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 42]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb4_mf_rr1.wav"
+root = 58
+keys = [58, 58]
+velocity = [43, 84]
+tune = -9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb4_f_rr1.wav"
+root = 58
+keys = [58, 58]
+velocity = [85, 127]
+tune = -10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b4_p_rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 42]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b4_mf_rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b4_f_rr1.wav"
+root = 59
+keys = [59, 59]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c5_p_rr1.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 42]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c5_mf_rr1.wav"
+root = 60
+keys = [60, 60]
+velocity = [43, 84]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c5_f_rr1.wav"
+root = 60
+keys = [60, 60]
+velocity = [85, 127]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db5_p_rr1.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 42]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db5_mf_rr1.wav"
+root = 61
+keys = [61, 61]
+velocity = [43, 84]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db5_f_rr1.wav"
+root = 61
+keys = [61, 61]
+velocity = [85, 127]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d5_p_rr1.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d5_mf_rr1.wav"
+root = 62
+keys = [62, 62]
+velocity = [43, 84]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d5_f_rr1.wav"
+root = 62
+keys = [62, 62]
+velocity = [85, 127]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb5_p_rr1.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb5_mf_rr1.wav"
+root = 63
+keys = [63, 63]
+velocity = [43, 84]
+tune = -5
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb5_f_rr1.wav"
+root = 63
+keys = [63, 63]
+velocity = [85, 127]
+tune = -8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e5_p_rr1.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e5_mf_rr1.wav"
+root = 64
+keys = [64, 64]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e5_f_rr1.wav"
+root = 64
+keys = [64, 64]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f5_p_rr1.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 42]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f5_mf_rr1.wav"
+root = 65
+keys = [65, 65]
+velocity = [43, 84]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f5_f_rr1.wav"
+root = 65
+keys = [65, 65]
+velocity = [85, 127]
+tune = -7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb5_p_rr1.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb5_mf_rr1.wav"
+root = 66
+keys = [66, 66]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb5_f_rr1.wav"
+root = 66
+keys = [66, 66]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g5_p_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g5_mf_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [43, 84]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g5_f_rr1.wav"
+root = 67
+keys = [67, 67]
+velocity = [85, 127]
+tune = -6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab5_p_rr1.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab5_mf_rr1.wav"
+root = 68
+keys = [68, 68]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab5_f_rr1.wav"
+root = 68
+keys = [68, 68]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a5_p_rr1.wav"
+root = 69
+keys = [69, 69]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a5_mf_rr1.wav"
+root = 69
+keys = [69, 69]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a5_f_rr1.wav"
+root = 69
+keys = [69, 69]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb5_p_rr1.wav"
+root = 70
+keys = [70, 70]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb5_mf_rr1.wav"
+root = 70
+keys = [70, 70]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb5_f_rr1.wav"
+root = 70
+keys = [70, 70]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b5_p_rr1.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b5_mf_rr1.wav"
+root = 71
+keys = [71, 71]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b5_f_rr1.wav"
+root = 71
+keys = [71, 71]
+velocity = [85, 127]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c6_p_rr1.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c6_mf_rr1.wav"
+root = 72
+keys = [72, 72]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c6_f_rr1.wav"
+root = 72
+keys = [72, 72]
+velocity = [85, 127]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db6_p_rr1.wav"
+root = 73
+keys = [73, 73]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db6_mf_rr1.wav"
+root = 73
+keys = [73, 73]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db6_f_rr1.wav"
+root = 73
+keys = [73, 73]
+velocity = [85, 127]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d6_p_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [1, 42]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d6_mf_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [43, 84]
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d6_f_rr1.wav"
+root = 74
+keys = [74, 74]
+velocity = [85, 127]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb6_p_rr1.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 42]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb6_mf_rr1.wav"
+root = 75
+keys = [75, 75]
+velocity = [43, 84]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_eb6_f_rr1.wav"
+root = 75
+keys = [75, 75]
+velocity = [85, 127]
+tune = 7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e6_p_rr1.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 42]
+tune = 7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e6_mf_rr1.wav"
+root = 76
+keys = [76, 76]
+velocity = [43, 84]
+tune = 7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_e6_f_rr1.wav"
+root = 76
+keys = [76, 76]
+velocity = [85, 127]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f6_p_rr1.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 42]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f6_mf_rr1.wav"
+root = 77
+keys = [77, 77]
+velocity = [43, 84]
+tune = 11
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_f6_f_rr1.wav"
+root = 77
+keys = [77, 77]
+velocity = [85, 127]
+tune = 7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb6_p_rr1.wav"
+root = 78
+keys = [78, 78]
+velocity = [1, 42]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb6_mf_rr1.wav"
+root = 78
+keys = [78, 78]
+velocity = [43, 84]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_gb6_f_rr1.wav"
+root = 78
+keys = [78, 78]
+velocity = [85, 127]
+tune = 12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g6_p_rr1.wav"
+root = 79
+keys = [79, 79]
+velocity = [1, 42]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g6_mf_rr1.wav"
+root = 79
+keys = [79, 79]
+velocity = [43, 84]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_g6_f_rr1.wav"
+root = 79
+keys = [79, 79]
+velocity = [85, 127]
+tune = 10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab6_p_rr1.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 42]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab6_mf_rr1.wav"
+root = 80
+keys = [80, 80]
+velocity = [43, 84]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_ab6_f_rr1.wav"
+root = 80
+keys = [80, 80]
+velocity = [85, 127]
+tune = 10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a6_p_rr1.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 42]
+tune = 6
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a6_mf_rr1.wav"
+root = 81
+keys = [81, 81]
+velocity = [43, 84]
+tune = 7
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_a6_f_rr1.wav"
+root = 81
+keys = [81, 81]
+velocity = [85, 127]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb6_p_rr1.wav"
+root = 82
+keys = [82, 82]
+velocity = [1, 42]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb6_mf_rr1.wav"
+root = 82
+keys = [82, 82]
+velocity = [43, 84]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_bb6_f_rr1.wav"
+root = 82
+keys = [82, 82]
+velocity = [85, 127]
+tune = 11
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b6_p_rr1.wav"
+root = 83
+keys = [83, 83]
+velocity = [1, 42]
+tune = 11
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b6_mf_rr1.wav"
+root = 83
+keys = [83, 83]
+velocity = [43, 84]
+tune = 12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_b6_f_rr1.wav"
+root = 83
+keys = [83, 83]
+velocity = [85, 127]
+tune = 16
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c7_p_rr1.wav"
+root = 84
+keys = [84, 84]
+velocity = [1, 42]
+tune = 10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c7_mf_rr1.wav"
+root = 84
+keys = [84, 84]
+velocity = [43, 84]
+tune = 10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_c7_f_rr1.wav"
+root = 84
+keys = [84, 84]
+velocity = [85, 127]
+tune = 12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db7_p_rr1.wav"
+root = 85
+keys = [85, 85]
+velocity = [1, 42]
+tune = 9
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db7_mf_rr1.wav"
+root = 85
+keys = [85, 85]
+velocity = [43, 84]
+tune = 8
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_db7_f_rr1.wav"
+root = 85
+keys = [85, 85]
+velocity = [85, 127]
+tune = 10
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d7_p_rr1.wav"
+root = 86
+keys = [86, 86]
+velocity = [1, 42]
+tune = 12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d7_mf_rr1.wav"
+root = 86
+keys = [86, 86]
+velocity = [43, 84]
+tune = 12
+volume = 2
+
+[[region]]
+file = "samples/green/ord/twang_d7_f_rr1.wav"
+root = 86
+keys = [86, 86]
+velocity = [85, 127]
+tune = 15
+volume = 2
+
+[[region]]
+file = "samples/green/rel/release_e3_rr1.wav"
+root = 40
+keys = [40, 40]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_f3_rr1.wav"
+root = 41
+keys = [41, 41]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_gb3_rr1.wav"
+root = 42
+keys = [42, 42]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_g3_rr1.wav"
+root = 43
+keys = [43, 43]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_ab3_rr1.wav"
+root = 44
+keys = [44, 44]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_a3_rr1.wav"
+root = 45
+keys = [45, 45]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_bb3_rr1.wav"
+root = 46
+keys = [46, 46]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_b3_rr1.wav"
+root = 47
+keys = [47, 47]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_c4_rr1.wav"
+root = 48
+keys = [48, 48]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_db4_rr1.wav"
+root = 49
+keys = [49, 49]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_d4_rr1.wav"
+root = 50
+keys = [50, 50]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_eb4_rr1.wav"
+root = 51
+keys = [51, 51]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_e4_rr1.wav"
+root = 52
+keys = [52, 52]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_f4_rr1.wav"
+root = 53
+keys = [53, 53]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_gb4_rr1.wav"
+root = 54
+keys = [54, 54]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_g4_rr1.wav"
+root = 55
+keys = [55, 55]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_ab4_rr1.wav"
+root = 56
+keys = [56, 56]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_a4_rr1.wav"
+root = 57
+keys = [57, 57]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_bb4_rr1.wav"
+root = 58
+keys = [58, 58]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_b4_rr1.wav"
+root = 59
+keys = [59, 59]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_c5_rr1.wav"
+root = 60
+keys = [60, 60]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_db5_rr1.wav"
+root = 61
+keys = [61, 61]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_d5_rr1.wav"
+root = 62
+keys = [62, 62]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_eb5_rr1.wav"
+root = 63
+keys = [63, 63]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_e5_rr1.wav"
+root = 64
+keys = [64, 64]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_f5_rr1.wav"
+root = 65
+keys = [65, 65]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_gb5_rr1.wav"
+root = 66
+keys = [66, 66]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_g5_rr1.wav"
+root = 67
+keys = [67, 67]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_ab5_rr1.wav"
+root = 68
+keys = [68, 68]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_a5_rr1.wav"
+root = 69
+keys = [69, 69]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_bb5_rr1.wav"
+root = 70
+keys = [70, 70]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_b5_rr1.wav"
+root = 71
+keys = [71, 71]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_c6_rr1.wav"
+root = 72
+keys = [72, 72]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_db6_rr1.wav"
+root = 73
+keys = [73, 73]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_d6_rr1.wav"
+root = 74
+keys = [74, 74]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_eb6_rr1.wav"
+root = 75
+keys = [75, 75]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_e6_rr1.wav"
+root = 76
+keys = [76, 76]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_f6_rr1.wav"
+root = 77
+keys = [77, 77]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_gb6_rr1.wav"
+root = 78
+keys = [78, 78]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_g6_rr1.wav"
+root = 79
+keys = [79, 79]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_ab6_rr1.wav"
+root = 80
+keys = [80, 80]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_a6_rr1.wav"
+root = 81
+keys = [81, 81]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_bb6_rr1.wav"
+root = 82
+keys = [82, 82]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_b6_rr1.wav"
+root = 83
+keys = [83, 83]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_c7_rr1.wav"
+root = 84
+keys = [84, 84]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_db7_rr1.wav"
+root = 85
+keys = [85, 85]
+trigger = "release"
+volume = -10.25
+
+[[region]]
+file = "samples/green/rel/release_d7_rr1.wav"
+root = 86
+keys = [86, 86]
+trigger = "release"
+volume = -10.25

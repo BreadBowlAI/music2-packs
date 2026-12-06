@@ -1,0 +1,914 @@
+# Made by `m2 pack import-sfz` from nylon-guitar.sfz.
+# Set by hand: one string for each note, the one a guitarist plays it on in first position; the string
+# is damped over 0.3 s after the key is let go; each note retuned to within a few cents and its level
+# evened out across the neck; the B and high E strings, recorded about 20 cents flat, retuned;
+# fingers below velocity 0.51, a light pick to 0.82, a firm pick above; the layers meet with a small step, and velocity adds the rest.
+# level: so a short phrase plays at about -22 LUFS, as the grand piano and @m2/synths' keys do, peaks under -3 dBFS.
+label = "Nylon Guitar"
+category = "Guitar"
+description = "A nylon-string classical guitar, every note on the string a guitarist would play it on: fingers when soft, a pick when harder, warm and woody"
+tags = ["guitar", "acoustic", "classical", "pluck", "warm", "soft"]
+engine = "std:sampler"
+mode = "gate"
+level = -2.5
+release = 0.3
+velocity = 0.6
+voices = 24
+turns = "key"
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_soft_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [1, 64]
+tune = 4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_soft_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [1, 64]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_soft_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [1, 64]
+tune = 13
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_soft_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_soft_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [1, 64]
+tune = -2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_soft_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_soft_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [1, 64]
+tune = -2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_soft_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_soft_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_soft_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [1, 64]
+tune = 2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_soft_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_soft_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [1, 64]
+tune = 2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_soft_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [1, 64]
+tune = 5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_soft_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [1, 64]
+tune = 10
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_soft_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [1, 64]
+tune = -12
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_soft_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_soft_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [1, 64]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_soft_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [1, 64]
+tune = -3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_soft_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [1, 64]
+tune = 5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_soft_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [1, 64]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_soft_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [1, 64]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_soft_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [1, 64]
+tune = 9
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_soft_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [1, 64]
+tune = 13
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_soft_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [1, 64]
+tune = 12
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [1, 64]
+tune = 8
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [1, 64]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [1, 64]
+tune = 9
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [1, 64]
+tune = 11
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [1, 64]
+tune = 14
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [1, 64]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [1, 64]
+tune = 24
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [1, 64]
+tune = 19
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [1, 64]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [1, 64]
+tune = 21
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [1, 64]
+tune = 30
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [1, 64]
+tune = 25
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [1, 64]
+tune = 22
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [1, 64]
+tune = 25
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [1, 64]
+tune = 26
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [1, 64]
+tune = 27
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [1, 64]
+tune = 27
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [1, 64]
+tune = 31
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [1, 64]
+tune = 23
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_soft_B5.wav"
+root = 83
+keys = [83, 86]
+velocity = [1, 64]
+tune = 39
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_mid_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [65, 104]
+tune = 3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_mid_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [65, 104]
+tune = 4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_mid_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [65, 104]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_mid_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [65, 104]
+tune = 2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_mid_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_mid_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_mid_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [65, 104]
+tune = -2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_mid_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_mid_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_mid_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_mid_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_mid_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_mid_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [65, 104]
+tune = 4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_mid_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [65, 104]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_mid_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [65, 104]
+tune = -7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_mid_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [65, 104]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_mid_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [65, 104]
+tune = 3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_mid_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [65, 104]
+tune = -2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_mid_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [65, 104]
+tune = 5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_mid_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [65, 104]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_mid_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [65, 104]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_mid_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [65, 104]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_mid_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [65, 104]
+tune = 12
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_mid_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [65, 104]
+tune = 11
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [65, 104]
+tune = 8
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [65, 104]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [65, 104]
+tune = 9
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [65, 104]
+tune = 12
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [65, 104]
+tune = 13
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [65, 104]
+tune = 16
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [65, 104]
+tune = 22
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [65, 104]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [65, 104]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [65, 104]
+tune = 20
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [65, 104]
+tune = 30
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [65, 104]
+tune = 24
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [65, 104]
+tune = 24
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [65, 104]
+tune = 25
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [65, 104]
+tune = 24
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [65, 104]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [65, 104]
+tune = 24
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [65, 104]
+tune = 22
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [65, 104]
+tune = 20
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_mid_B5.wav"
+root = 83
+keys = [83, 86]
+velocity = [65, 104]
+tune = 39
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_hard_E2.wav"
+root = 40
+keys = [38, 40]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_hard_F2.wav"
+root = 41
+keys = [41, 41]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_hard_Fs2.wav"
+root = 42
+keys = [42, 42]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_hard_G2.wav"
+root = 43
+keys = [43, 43]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_LowE_hard_Gs2.wav"
+root = 44
+keys = [44, 44]
+velocity = [105, 127]
+tune = -4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_hard_A2.wav"
+root = 45
+keys = [45, 45]
+velocity = [105, 127]
+tune = -3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_hard_As2.wav"
+root = 46
+keys = [46, 46]
+velocity = [105, 127]
+tune = -4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_hard_B2.wav"
+root = 47
+keys = [47, 47]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_hard_C3.wav"
+root = 48
+keys = [48, 48]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_A_hard_Cs3.wav"
+root = 49
+keys = [49, 49]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_hard_D3.wav"
+root = 50
+keys = [50, 50]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_hard_Ds3.wav"
+root = 51
+keys = [51, 51]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_hard_E3.wav"
+root = 52
+keys = [52, 52]
+velocity = [105, 127]
+tune = 2
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_hard_F3.wav"
+root = 53
+keys = [53, 53]
+velocity = [105, 127]
+tune = 5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_D_hard_Fs3.wav"
+root = 54
+keys = [54, 54]
+velocity = [105, 127]
+tune = -5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_hard_G3.wav"
+root = 55
+keys = [55, 55]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_hard_Gs3.wav"
+root = 56
+keys = [56, 56]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_hard_A3.wav"
+root = 57
+keys = [57, 57]
+velocity = [105, 127]
+tune = -7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_G_hard_As3.wav"
+root = 58
+keys = [58, 58]
+velocity = [105, 127]
+tune = 3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_hard_B3.wav"
+root = 59
+keys = [59, 59]
+velocity = [105, 127]
+tune = 3
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_hard_C4.wav"
+root = 60
+keys = [60, 60]
+velocity = [105, 127]
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_hard_Cs4.wav"
+root = 61
+keys = [61, 61]
+velocity = [105, 127]
+tune = 5
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_hard_D4.wav"
+root = 62
+keys = [62, 62]
+velocity = [105, 127]
+tune = 10
+
+[[region]]
+file = "samples/nylon-guitar/nylon_B_hard_Ds4.wav"
+root = 63
+keys = [63, 63]
+velocity = [105, 127]
+tune = 4
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_E4.wav"
+root = 64
+keys = [64, 64]
+velocity = [105, 127]
+tune = 7
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_F4.wav"
+root = 65
+keys = [65, 65]
+velocity = [105, 127]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Fs4.wav"
+root = 66
+keys = [66, 66]
+velocity = [105, 127]
+tune = 6
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_G4.wav"
+root = 67
+keys = [67, 67]
+velocity = [105, 127]
+tune = 11
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Gs4.wav"
+root = 68
+keys = [68, 68]
+velocity = [105, 127]
+tune = 12
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_A4.wav"
+root = 69
+keys = [69, 69]
+velocity = [105, 127]
+tune = 15
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_As4.wav"
+root = 70
+keys = [70, 70]
+velocity = [105, 127]
+tune = 21
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_B4.wav"
+root = 71
+keys = [71, 71]
+velocity = [105, 127]
+tune = 16
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_C5.wav"
+root = 72
+keys = [72, 72]
+velocity = [105, 127]
+tune = 15
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Cs5.wav"
+root = 73
+keys = [73, 73]
+velocity = [105, 127]
+tune = 16
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_D5.wav"
+root = 74
+keys = [74, 74]
+velocity = [105, 127]
+tune = 29
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Ds5.wav"
+root = 75
+keys = [75, 75]
+velocity = [105, 127]
+tune = 22
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_E5.wav"
+root = 76
+keys = [76, 76]
+velocity = [105, 127]
+tune = 19
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_F5.wav"
+root = 77
+keys = [77, 77]
+velocity = [105, 127]
+tune = 16
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Fs5.wav"
+root = 78
+keys = [78, 78]
+velocity = [105, 127]
+tune = 20
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_G5.wav"
+root = 79
+keys = [79, 79]
+velocity = [105, 127]
+tune = 14
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_Gs5.wav"
+root = 80
+keys = [80, 80]
+velocity = [105, 127]
+tune = 17
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_A5.wav"
+root = 81
+keys = [81, 81]
+velocity = [105, 127]
+tune = 20
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_As5.wav"
+root = 82
+keys = [82, 82]
+velocity = [105, 127]
+tune = 13
+
+[[region]]
+file = "samples/nylon-guitar/nylon_HighE_hard_B5.wav"
+root = 83
+keys = [83, 86]
+velocity = [105, 127]
+tune = 38
