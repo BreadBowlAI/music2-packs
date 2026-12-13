@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-C2-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-C2-v1-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [1, 63]
@@ -22,7 +22,7 @@ tune = -5
 volume = -16.94
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-C2-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-C2-v2-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [64, 127]
@@ -30,7 +30,7 @@ tune = 11
 volume = -11.37
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-E2-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-E2-v1-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [1, 63]
@@ -38,7 +38,7 @@ tune = 13
 volume = -18.56
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-E2-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-E2-v2-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [64, 127]
@@ -46,21 +46,21 @@ tune = 6
 volume = -12.31
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-G2-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-G2-v1-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [1, 63]
 volume = -16.41
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-G2-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-G2-v2-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [64, 127]
 volume = -11.71
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-B2-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-B2-v1-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [1, 63]
@@ -68,7 +68,7 @@ tune = 16
 volume = -16.98
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-B2-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-B2-v2-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [64, 127]
@@ -76,14 +76,14 @@ tune = 17
 volume = -10.92
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-D3-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-D3-v1-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 63]
 volume = -18.49
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-D3-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-D3-v2-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [64, 127]
@@ -91,7 +91,7 @@ tune = -8
 volume = -7.64
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-F3-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-F3-v1-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 63]
@@ -99,14 +99,14 @@ tune = -13
 volume = -17.16
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-F3-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-F3-v2-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [64, 127]
 volume = -10.83
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-A3-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-A3-v1-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [1, 63]
@@ -114,7 +114,7 @@ tune = -12
 volume = -16.21
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-A3-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-A3-v2-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [64, 127]
@@ -122,7 +122,7 @@ tune = -12
 volume = -10.2
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-C4-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-C4-v1-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [1, 63]
@@ -130,14 +130,14 @@ tune = -7
 volume = -15.67
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-C4-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-C4-v2-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [64, 127]
 volume = -7.89
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-E4-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-E4-v1-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [1, 63]
@@ -145,14 +145,14 @@ tune = 9
 volume = -14.88
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-E4-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-E4-v2-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [64, 127]
 volume = -8.88
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-G4-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-G4-v1-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 63]
@@ -160,42 +160,42 @@ tune = 5
 volume = -15.71
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-G4-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-G4-v2-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [64, 127]
 volume = -11.21
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-B4-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-B4-v1-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [1, 63]
 volume = -19.64
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-B4-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-B4-v2-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [64, 127]
 volume = -11.39
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-D5-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-D5-v1-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [1, 63]
 volume = -16.32
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-D5-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-D5-v2-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [64, 127]
 volume = -10.02
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-F5-v1-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-F5-v1-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [1, 63]
@@ -203,7 +203,7 @@ tune = -26
 volume = -16.33
 
 [[region]]
-file = "samples/cellos-pizzicato/cellos-pizzicato-F5-v2-1.wav"
+file = "samples/cellos-pizzicato/cellos-pizzicato-F5-v2-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [64, 127]

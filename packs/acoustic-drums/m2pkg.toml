@@ -1,0 +1,12 @@
+[package]
+name = "@m2/acoustic-drums"
+version = "0.1.0"
+license = "CC-BY-4.0"
+description = "A recorded acoustic drum kit for pop and rock: kick, snare, hi-hat, five toms, two crashes and a ride, every velocity layer and round robin kept (CC BY 4.0)"
+authors = ["Wilkinson Audio (recordings)", "kinwie (SFZ edition)", "music2"]
+repository = "https://github.com/BreadBowlAI/music2-packs"
+tags = ["drums", "kick", "snare", "hat", "tom", "cymbal", "acoustic", "pop", "rock"]
+
+[dependencies]
+"@m2/core" = "2"
+std = "0.10"

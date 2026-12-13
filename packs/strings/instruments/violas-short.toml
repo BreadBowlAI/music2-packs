@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/violas-short/violas-short-C3-v1-1.wav"
+file = "samples/violas-short/violas-short-C3-v1-1.flac"
 root = 48
 keys = [46, 49]
 velocity = [1, 63]
@@ -23,7 +23,7 @@ tune = -7
 volume = -12.82
 
 [[region]]
-file = "samples/violas-short/violas-short-C3-v1-2.wav"
+file = "samples/violas-short/violas-short-C3-v1-2.flac"
 root = 48
 keys = [46, 49]
 velocity = [1, 63]
@@ -31,7 +31,7 @@ round_robin = [2, 2]
 volume = -12.79
 
 [[region]]
-file = "samples/violas-short/violas-short-C3-v2-1.wav"
+file = "samples/violas-short/violas-short-C3-v2-1.flac"
 root = 48
 keys = [46, 49]
 velocity = [64, 127]
@@ -40,7 +40,7 @@ tune = -10
 volume = -10.19
 
 [[region]]
-file = "samples/violas-short/violas-short-C3-v2-2.wav"
+file = "samples/violas-short/violas-short-C3-v2-2.flac"
 root = 48
 keys = [46, 49]
 velocity = [64, 127]
@@ -48,7 +48,7 @@ round_robin = [2, 2]
 volume = -10.49
 
 [[region]]
-file = "samples/violas-short/violas-short-E3-v1-1.wav"
+file = "samples/violas-short/violas-short-E3-v1-1.flac"
 root = 52
 keys = [50, 53]
 velocity = [1, 63]
@@ -57,7 +57,7 @@ tune = -7
 volume = -19.5
 
 [[region]]
-file = "samples/violas-short/violas-short-E3-v1-2.wav"
+file = "samples/violas-short/violas-short-E3-v1-2.flac"
 root = 52
 keys = [50, 53]
 velocity = [1, 63]
@@ -66,7 +66,7 @@ tune = 20
 volume = -19.54
 
 [[region]]
-file = "samples/violas-short/violas-short-E3-v2-1.wav"
+file = "samples/violas-short/violas-short-E3-v2-1.flac"
 root = 52
 keys = [50, 53]
 velocity = [64, 127]
@@ -75,7 +75,7 @@ tune = 14
 volume = -14.04
 
 [[region]]
-file = "samples/violas-short/violas-short-E3-v2-2.wav"
+file = "samples/violas-short/violas-short-E3-v2-2.flac"
 root = 52
 keys = [50, 53]
 velocity = [64, 127]
@@ -84,7 +84,7 @@ tune = 21
 volume = -15.3
 
 [[region]]
-file = "samples/violas-short/violas-short-G3-v1-1.wav"
+file = "samples/violas-short/violas-short-G3-v1-1.flac"
 root = 55
 keys = [54, 56]
 velocity = [1, 63]
@@ -93,7 +93,7 @@ tune = 8
 volume = -17.23
 
 [[region]]
-file = "samples/violas-short/violas-short-G3-v1-2.wav"
+file = "samples/violas-short/violas-short-G3-v1-2.flac"
 root = 55
 keys = [54, 56]
 velocity = [1, 63]
@@ -102,7 +102,7 @@ tune = 6
 volume = -14.5
 
 [[region]]
-file = "samples/violas-short/violas-short-G3-v2-1.wav"
+file = "samples/violas-short/violas-short-G3-v2-1.flac"
 root = 55
 keys = [54, 56]
 velocity = [64, 127]
@@ -110,7 +110,7 @@ round_robin = [1, 2]
 volume = -11.12
 
 [[region]]
-file = "samples/violas-short/violas-short-G3-v2-2.wav"
+file = "samples/violas-short/violas-short-G3-v2-2.flac"
 root = 55
 keys = [54, 56]
 velocity = [64, 127]
@@ -119,7 +119,7 @@ tune = -11
 volume = -11.24
 
 [[region]]
-file = "samples/violas-short/violas-short-B3-v1-1.wav"
+file = "samples/violas-short/violas-short-B3-v1-1.flac"
 root = 59
 keys = [57, 60]
 velocity = [1, 63]
@@ -127,7 +127,7 @@ round_robin = [1, 2]
 volume = -19.11
 
 [[region]]
-file = "samples/violas-short/violas-short-B3-v1-2.wav"
+file = "samples/violas-short/violas-short-B3-v1-2.flac"
 root = 59
 keys = [57, 60]
 velocity = [1, 63]
@@ -136,7 +136,7 @@ tune = -7
 volume = -18.91
 
 [[region]]
-file = "samples/violas-short/violas-short-B3-v2-1.wav"
+file = "samples/violas-short/violas-short-B3-v2-1.flac"
 root = 59
 keys = [57, 60]
 velocity = [64, 127]
@@ -144,7 +144,7 @@ round_robin = [1, 2]
 volume = -11.58
 
 [[region]]
-file = "samples/violas-short/violas-short-B3-v2-2.wav"
+file = "samples/violas-short/violas-short-B3-v2-2.flac"
 root = 59
 keys = [57, 60]
 velocity = [64, 127]
@@ -152,7 +152,7 @@ round_robin = [2, 2]
 volume = -13.78
 
 [[region]]
-file = "samples/violas-short/violas-short-D4-v1-1.wav"
+file = "samples/violas-short/violas-short-D4-v1-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 63]
@@ -160,7 +160,7 @@ round_robin = [1, 2]
 volume = -16.52
 
 [[region]]
-file = "samples/violas-short/violas-short-D4-v1-2.wav"
+file = "samples/violas-short/violas-short-D4-v1-2.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 63]
@@ -168,7 +168,7 @@ round_robin = [2, 2]
 volume = -17.25
 
 [[region]]
-file = "samples/violas-short/violas-short-D4-v2-1.wav"
+file = "samples/violas-short/violas-short-D4-v2-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [64, 127]
@@ -176,7 +176,7 @@ round_robin = [1, 2]
 volume = -11.61
 
 [[region]]
-file = "samples/violas-short/violas-short-D4-v2-2.wav"
+file = "samples/violas-short/violas-short-D4-v2-2.flac"
 root = 62
 keys = [61, 63]
 velocity = [64, 127]
@@ -184,7 +184,7 @@ round_robin = [2, 2]
 volume = -14.44
 
 [[region]]
-file = "samples/violas-short/violas-short-F4-v1-1.wav"
+file = "samples/violas-short/violas-short-F4-v1-1.flac"
 root = 65
 keys = [64, 66]
 velocity = [1, 63]
@@ -192,7 +192,7 @@ round_robin = [1, 2]
 volume = -15.94
 
 [[region]]
-file = "samples/violas-short/violas-short-F4-v1-2.wav"
+file = "samples/violas-short/violas-short-F4-v1-2.flac"
 root = 65
 keys = [64, 66]
 velocity = [1, 63]
@@ -200,7 +200,7 @@ round_robin = [2, 2]
 volume = -17.83
 
 [[region]]
-file = "samples/violas-short/violas-short-F4-v2-1.wav"
+file = "samples/violas-short/violas-short-F4-v2-1.flac"
 root = 65
 keys = [64, 66]
 velocity = [64, 127]
@@ -209,7 +209,7 @@ tune = -5
 volume = -9.19
 
 [[region]]
-file = "samples/violas-short/violas-short-F4-v2-2.wav"
+file = "samples/violas-short/violas-short-F4-v2-2.flac"
 root = 65
 keys = [64, 66]
 velocity = [64, 127]
@@ -217,7 +217,7 @@ round_robin = [2, 2]
 volume = -14.49
 
 [[region]]
-file = "samples/violas-short/violas-short-A4-v1-1.wav"
+file = "samples/violas-short/violas-short-A4-v1-1.flac"
 root = 69
 keys = [67, 70]
 velocity = [1, 63]
@@ -225,7 +225,7 @@ round_robin = [1, 2]
 volume = -12.98
 
 [[region]]
-file = "samples/violas-short/violas-short-A4-v1-2.wav"
+file = "samples/violas-short/violas-short-A4-v1-2.flac"
 root = 69
 keys = [67, 70]
 velocity = [1, 63]
@@ -233,7 +233,7 @@ round_robin = [2, 2]
 volume = -15.82
 
 [[region]]
-file = "samples/violas-short/violas-short-A4-v2-1.wav"
+file = "samples/violas-short/violas-short-A4-v2-1.flac"
 root = 69
 keys = [67, 70]
 velocity = [64, 127]
@@ -242,7 +242,7 @@ tune = 7
 volume = -7.67
 
 [[region]]
-file = "samples/violas-short/violas-short-A4-v2-2.wav"
+file = "samples/violas-short/violas-short-A4-v2-2.flac"
 root = 69
 keys = [67, 70]
 velocity = [64, 127]
@@ -250,7 +250,7 @@ round_robin = [2, 2]
 volume = -12.62
 
 [[region]]
-file = "samples/violas-short/violas-short-C5-v1-1.wav"
+file = "samples/violas-short/violas-short-C5-v1-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -258,7 +258,7 @@ round_robin = [1, 2]
 volume = -15.86
 
 [[region]]
-file = "samples/violas-short/violas-short-C5-v1-2.wav"
+file = "samples/violas-short/violas-short-C5-v1-2.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -266,7 +266,7 @@ round_robin = [2, 2]
 volume = -16.95
 
 [[region]]
-file = "samples/violas-short/violas-short-C5-v2-1.wav"
+file = "samples/violas-short/violas-short-C5-v2-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -275,7 +275,7 @@ tune = -5
 volume = -12.6
 
 [[region]]
-file = "samples/violas-short/violas-short-C5-v2-2.wav"
+file = "samples/violas-short/violas-short-C5-v2-2.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -284,7 +284,7 @@ tune = -6
 volume = -5.28
 
 [[region]]
-file = "samples/violas-short/violas-short-E5-v1-1.wav"
+file = "samples/violas-short/violas-short-E5-v1-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -293,7 +293,7 @@ tune = 11
 volume = -17.04
 
 [[region]]
-file = "samples/violas-short/violas-short-E5-v1-2.wav"
+file = "samples/violas-short/violas-short-E5-v1-2.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -301,7 +301,7 @@ round_robin = [2, 2]
 volume = -14.58
 
 [[region]]
-file = "samples/violas-short/violas-short-E5-v2-1.wav"
+file = "samples/violas-short/violas-short-E5-v2-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -310,7 +310,7 @@ tune = -11
 volume = -8.39
 
 [[region]]
-file = "samples/violas-short/violas-short-E5-v2-2.wav"
+file = "samples/violas-short/violas-short-E5-v2-2.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -318,7 +318,7 @@ round_robin = [2, 2]
 volume = -9.74
 
 [[region]]
-file = "samples/violas-short/violas-short-G5-v1-1.wav"
+file = "samples/violas-short/violas-short-G5-v1-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [1, 63]
@@ -326,7 +326,7 @@ round_robin = [1, 2]
 volume = -12.97
 
 [[region]]
-file = "samples/violas-short/violas-short-G5-v1-2.wav"
+file = "samples/violas-short/violas-short-G5-v1-2.flac"
 root = 79
 keys = [78, 80]
 velocity = [1, 63]
@@ -334,7 +334,7 @@ round_robin = [2, 2]
 volume = -15.28
 
 [[region]]
-file = "samples/violas-short/violas-short-G5-v2-1.wav"
+file = "samples/violas-short/violas-short-G5-v2-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [64, 127]
@@ -343,7 +343,7 @@ tune = -14
 volume = -11.22
 
 [[region]]
-file = "samples/violas-short/violas-short-G5-v2-2.wav"
+file = "samples/violas-short/violas-short-G5-v2-2.flac"
 root = 79
 keys = [78, 80]
 velocity = [64, 127]
@@ -352,7 +352,7 @@ tune = 7
 volume = -11.11
 
 [[region]]
-file = "samples/violas-short/violas-short-B5-v1-1.wav"
+file = "samples/violas-short/violas-short-B5-v1-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [1, 63]
@@ -360,7 +360,7 @@ round_robin = [1, 2]
 volume = -18.48
 
 [[region]]
-file = "samples/violas-short/violas-short-B5-v1-2.wav"
+file = "samples/violas-short/violas-short-B5-v1-2.flac"
 root = 83
 keys = [81, 84]
 velocity = [1, 63]
@@ -369,7 +369,7 @@ tune = -11
 volume = -11.09
 
 [[region]]
-file = "samples/violas-short/violas-short-B5-v2-1.wav"
+file = "samples/violas-short/violas-short-B5-v2-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [64, 127]
@@ -378,7 +378,7 @@ tune = -5
 volume = -10.3
 
 [[region]]
-file = "samples/violas-short/violas-short-B5-v2-2.wav"
+file = "samples/violas-short/violas-short-B5-v2-2.flac"
 root = 83
 keys = [81, 84]
 velocity = [64, 127]
@@ -387,7 +387,7 @@ tune = -8
 volume = -12.04
 
 [[region]]
-file = "samples/violas-short/violas-short-D6-v1-1.wav"
+file = "samples/violas-short/violas-short-D6-v1-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [1, 63]
@@ -395,7 +395,7 @@ round_robin = [1, 2]
 volume = -16.78
 
 [[region]]
-file = "samples/violas-short/violas-short-D6-v1-2.wav"
+file = "samples/violas-short/violas-short-D6-v1-2.flac"
 root = 86
 keys = [85, 88]
 velocity = [1, 63]
@@ -404,7 +404,7 @@ tune = -9
 volume = -14.89
 
 [[region]]
-file = "samples/violas-short/violas-short-D6-v2-1.wav"
+file = "samples/violas-short/violas-short-D6-v2-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [64, 127]
@@ -413,7 +413,7 @@ tune = 14
 volume = -8.05
 
 [[region]]
-file = "samples/violas-short/violas-short-D6-v2-2.wav"
+file = "samples/violas-short/violas-short-D6-v2-2.flac"
 root = 86
 keys = [85, 88]
 velocity = [64, 127]

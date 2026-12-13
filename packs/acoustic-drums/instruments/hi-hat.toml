@@ -1,0 +1,1190 @@
+# Written by tools/pack.py from the mixed recordings of Wilkinson Audio's Naked Drums (CC BY 4.0).
+# Every velocity layer and every take (round robin) of the source is kept; turns = "key", so each drum
+# takes its own turns. Layer volumes: each layer starts 2 to 2.5 dB above where the one under it ends;
+# within a layer each take is moved 60 % of the way to the layer's mean loudness, so takes still differ a little.
+# level: a 16-bar pop groove plays with its peaks under -3 dBFS (at about -25 LUFS: drums peak high, so the
+# peak rule, not the other packs' -22 LUFS, sets it). Every instrument here has the same level and volumes.
+label = "Acoustic Hi-Hat"
+category = "Drums"
+description = "The kit's hi-hat: closed on F#2 (42), foot on G#2 (44), open on A#2 (46), tight on A#0 (22), half open on B0 (23); a closed hat stops an open one"
+tags = ["drums", "hat", "acoustic"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 0
+velocity = 1
+voices = 24
+turns = "key"
+
+# 42: hat-closed
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3.6
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -4.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.1
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -2.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [3, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.6
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.1
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [9, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+group = 1
+
+# 44: hat-pedal
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_01.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_02.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [2, 10]
+volume = 0.1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_03.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [3, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_04.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [4, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_05.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [5, 10]
+volume = -1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_06.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [6, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_07.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [7, 10]
+volume = 1.1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_08.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [8, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_09.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [9, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_10.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [10, 10]
+volume = 0.1
+group = 1
+
+# 46: hat-open
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -4.6
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -3.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -3.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -5.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -3.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -3.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -3.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [6, 10]
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -1
+off_by = 1
+
+# 22: hat-tight
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -2.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -3.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -3.1
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.6
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -3.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -2.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.9
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.6
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [3, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.1
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.5
+group = 1
+
+# 23: hat-half
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -5.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -5.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -5.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -4.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -5.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -2.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -2.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -2.6
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -2.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -2.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -3.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = 0.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [3, 10]
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.7
+off_by = 1

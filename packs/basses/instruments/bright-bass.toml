@@ -18,7 +18,7 @@ voices = 16
 turns = "key"
 
 [[region]]
-file = "samples/bright-bass/bass_26_pp_1.wav"
+file = "samples/bright-bass/bass_26_pp_1.flac"
 root = 26
 keys = [23, 27]
 velocity = [1, 40]
@@ -26,7 +26,7 @@ round_robin = [1, 2]
 tune = -28
 
 [[region]]
-file = "samples/bright-bass/bass_26_pp_2.wav"
+file = "samples/bright-bass/bass_26_pp_2.flac"
 root = 26
 keys = [23, 27]
 velocity = [1, 40]
@@ -34,7 +34,7 @@ round_robin = [2, 2]
 tune = -20
 
 [[region]]
-file = "samples/bright-bass/bass_29_pp_1.wav"
+file = "samples/bright-bass/bass_29_pp_1.flac"
 root = 29
 keys = [28, 30]
 velocity = [1, 40]
@@ -42,7 +42,7 @@ round_robin = [1, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_29_pp_2.wav"
+file = "samples/bright-bass/bass_29_pp_2.flac"
 root = 29
 keys = [28, 30]
 velocity = [1, 40]
@@ -50,14 +50,14 @@ round_robin = [2, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_32_pp_1.wav"
+file = "samples/bright-bass/bass_32_pp_1.flac"
 root = 32
 keys = [31, 33]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_32_pp_2.wav"
+file = "samples/bright-bass/bass_32_pp_2.flac"
 root = 32
 keys = [31, 33]
 velocity = [1, 40]
@@ -65,7 +65,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_35_pp_1.wav"
+file = "samples/bright-bass/bass_35_pp_1.flac"
 root = 35
 keys = [34, 36]
 velocity = [1, 40]
@@ -73,7 +73,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_35_pp_2.wav"
+file = "samples/bright-bass/bass_35_pp_2.flac"
 root = 35
 keys = [34, 36]
 velocity = [1, 40]
@@ -81,7 +81,7 @@ round_robin = [2, 2]
 tune = -4
 
 [[region]]
-file = "samples/bright-bass/bass_38_pp_1.wav"
+file = "samples/bright-bass/bass_38_pp_1.flac"
 root = 38
 keys = [37, 39]
 velocity = [1, 40]
@@ -89,7 +89,7 @@ round_robin = [1, 2]
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_38_pp_2.wav"
+file = "samples/bright-bass/bass_38_pp_2.flac"
 root = 38
 keys = [37, 39]
 velocity = [1, 40]
@@ -97,7 +97,7 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_41_pp_1.wav"
+file = "samples/bright-bass/bass_41_pp_1.flac"
 root = 41
 keys = [40, 42]
 velocity = [1, 40]
@@ -105,7 +105,7 @@ round_robin = [1, 2]
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_41_pp_2.wav"
+file = "samples/bright-bass/bass_41_pp_2.flac"
 root = 41
 keys = [40, 42]
 velocity = [1, 40]
@@ -113,14 +113,14 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_44_pp_1.wav"
+file = "samples/bright-bass/bass_44_pp_1.flac"
 root = 44
 keys = [43, 45]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_44_pp_2.wav"
+file = "samples/bright-bass/bass_44_pp_2.flac"
 root = 44
 keys = [43, 45]
 velocity = [1, 40]
@@ -128,35 +128,35 @@ round_robin = [2, 2]
 tune = -2
 
 [[region]]
-file = "samples/bright-bass/bass_47_pp_1.wav"
+file = "samples/bright-bass/bass_47_pp_1.flac"
 root = 47
 keys = [46, 48]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_47_pp_2.wav"
+file = "samples/bright-bass/bass_47_pp_2.flac"
 root = 47
 keys = [46, 48]
 velocity = [1, 40]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_50_pp_1.wav"
+file = "samples/bright-bass/bass_50_pp_1.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_50_pp_2.wav"
+file = "samples/bright-bass/bass_50_pp_2.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 40]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_53_pp_1.wav"
+file = "samples/bright-bass/bass_53_pp_1.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 40]
@@ -164,7 +164,7 @@ round_robin = [1, 2]
 tune = -2
 
 [[region]]
-file = "samples/bright-bass/bass_53_pp_2.wav"
+file = "samples/bright-bass/bass_53_pp_2.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 40]
@@ -172,7 +172,7 @@ round_robin = [2, 2]
 tune = -4
 
 [[region]]
-file = "samples/bright-bass/bass_56_pp_1.wav"
+file = "samples/bright-bass/bass_56_pp_1.flac"
 root = 56
 keys = [55, 57]
 velocity = [1, 40]
@@ -180,7 +180,7 @@ round_robin = [1, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_56_pp_2.wav"
+file = "samples/bright-bass/bass_56_pp_2.flac"
 root = 56
 keys = [55, 57]
 velocity = [1, 40]
@@ -188,35 +188,35 @@ round_robin = [2, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_59_pp_1.wav"
+file = "samples/bright-bass/bass_59_pp_1.flac"
 root = 59
 keys = [58, 60]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_59_pp_2.wav"
+file = "samples/bright-bass/bass_59_pp_2.flac"
 root = 59
 keys = [58, 60]
 velocity = [1, 40]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_pp_1.wav"
+file = "samples/bright-bass/bass_62_pp_1.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_pp_2.wav"
+file = "samples/bright-bass/bass_62_pp_2.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 40]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_pp_1.wav"
+file = "samples/bright-bass/bass_65_pp_1.flac"
 root = 65
 keys = [64, 66]
 velocity = [1, 40]
@@ -224,7 +224,7 @@ round_robin = [1, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_65_pp_2.wav"
+file = "samples/bright-bass/bass_65_pp_2.flac"
 root = 65
 keys = [64, 66]
 velocity = [1, 40]
@@ -232,21 +232,21 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_68_pp_1.wav"
+file = "samples/bright-bass/bass_68_pp_1.flac"
 root = 68
 keys = [67, 68]
 velocity = [1, 40]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_68_pp_2.wav"
+file = "samples/bright-bass/bass_68_pp_2.flac"
 root = 68
 keys = [67, 68]
 velocity = [1, 40]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_69_pp_1.wav"
+file = "samples/bright-bass/bass_69_pp_1.flac"
 root = 69
 keys = [69, 71]
 velocity = [1, 40]
@@ -254,7 +254,7 @@ round_robin = [1, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_69_pp_2.wav"
+file = "samples/bright-bass/bass_69_pp_2.flac"
 root = 69
 keys = [69, 71]
 velocity = [1, 40]
@@ -262,7 +262,7 @@ round_robin = [2, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_26_p_1.wav"
+file = "samples/bright-bass/bass_26_p_1.flac"
 root = 26
 keys = [23, 27]
 velocity = [41, 70]
@@ -270,7 +270,7 @@ round_robin = [1, 2]
 tune = -26
 
 [[region]]
-file = "samples/bright-bass/bass_26_p_2.wav"
+file = "samples/bright-bass/bass_26_p_2.flac"
 root = 26
 keys = [23, 27]
 velocity = [41, 70]
@@ -278,7 +278,7 @@ round_robin = [2, 2]
 tune = -27
 
 [[region]]
-file = "samples/bright-bass/bass_29_p_1.wav"
+file = "samples/bright-bass/bass_29_p_1.flac"
 root = 29
 keys = [28, 30]
 velocity = [41, 70]
@@ -286,7 +286,7 @@ round_robin = [1, 2]
 tune = -12
 
 [[region]]
-file = "samples/bright-bass/bass_29_p_2.wav"
+file = "samples/bright-bass/bass_29_p_2.flac"
 root = 29
 keys = [28, 30]
 velocity = [41, 70]
@@ -294,21 +294,21 @@ round_robin = [2, 2]
 tune = -11
 
 [[region]]
-file = "samples/bright-bass/bass_32_p_1.wav"
+file = "samples/bright-bass/bass_32_p_1.flac"
 root = 32
 keys = [31, 33]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_32_p_2.wav"
+file = "samples/bright-bass/bass_32_p_2.flac"
 root = 32
 keys = [31, 33]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_35_p_1.wav"
+file = "samples/bright-bass/bass_35_p_1.flac"
 root = 35
 keys = [34, 36]
 velocity = [41, 70]
@@ -316,7 +316,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_35_p_2.wav"
+file = "samples/bright-bass/bass_35_p_2.flac"
 root = 35
 keys = [34, 36]
 velocity = [41, 70]
@@ -324,7 +324,7 @@ round_robin = [2, 2]
 tune = -8
 
 [[region]]
-file = "samples/bright-bass/bass_38_p_1.wav"
+file = "samples/bright-bass/bass_38_p_1.flac"
 root = 38
 keys = [37, 39]
 velocity = [41, 70]
@@ -332,7 +332,7 @@ round_robin = [1, 2]
 tune = -8
 
 [[region]]
-file = "samples/bright-bass/bass_38_p_2.wav"
+file = "samples/bright-bass/bass_38_p_2.flac"
 root = 38
 keys = [37, 39]
 velocity = [41, 70]
@@ -340,7 +340,7 @@ round_robin = [2, 2]
 tune = -9
 
 [[region]]
-file = "samples/bright-bass/bass_41_p_1.wav"
+file = "samples/bright-bass/bass_41_p_1.flac"
 root = 41
 keys = [40, 42]
 velocity = [41, 70]
@@ -348,7 +348,7 @@ round_robin = [1, 2]
 tune = -10
 
 [[region]]
-file = "samples/bright-bass/bass_41_p_2.wav"
+file = "samples/bright-bass/bass_41_p_2.flac"
 root = 41
 keys = [40, 42]
 velocity = [41, 70]
@@ -356,7 +356,7 @@ round_robin = [2, 2]
 tune = -10
 
 [[region]]
-file = "samples/bright-bass/bass_44_p_1.wav"
+file = "samples/bright-bass/bass_44_p_1.flac"
 root = 44
 keys = [43, 45]
 velocity = [41, 70]
@@ -364,7 +364,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_44_p_2.wav"
+file = "samples/bright-bass/bass_44_p_2.flac"
 root = 44
 keys = [43, 45]
 velocity = [41, 70]
@@ -372,7 +372,7 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_47_p_1.wav"
+file = "samples/bright-bass/bass_47_p_1.flac"
 root = 47
 keys = [46, 48]
 velocity = [41, 70]
@@ -380,7 +380,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_47_p_2.wav"
+file = "samples/bright-bass/bass_47_p_2.flac"
 root = 47
 keys = [46, 48]
 velocity = [41, 70]
@@ -388,21 +388,21 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_50_p_1.wav"
+file = "samples/bright-bass/bass_50_p_1.flac"
 root = 50
 keys = [49, 51]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_50_p_2.wav"
+file = "samples/bright-bass/bass_50_p_2.flac"
 root = 50
 keys = [49, 51]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_53_p_1.wav"
+file = "samples/bright-bass/bass_53_p_1.flac"
 root = 53
 keys = [52, 54]
 velocity = [41, 70]
@@ -410,7 +410,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/bright-bass/bass_53_p_2.wav"
+file = "samples/bright-bass/bass_53_p_2.flac"
 root = 53
 keys = [52, 54]
 velocity = [41, 70]
@@ -418,7 +418,7 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_56_p_1.wav"
+file = "samples/bright-bass/bass_56_p_1.flac"
 root = 56
 keys = [55, 57]
 velocity = [41, 70]
@@ -426,7 +426,7 @@ round_robin = [1, 2]
 tune = 2
 
 [[region]]
-file = "samples/bright-bass/bass_56_p_2.wav"
+file = "samples/bright-bass/bass_56_p_2.flac"
 root = 56
 keys = [55, 57]
 velocity = [41, 70]
@@ -434,63 +434,63 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_59_p_1.wav"
+file = "samples/bright-bass/bass_59_p_1.flac"
 root = 59
 keys = [58, 60]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_59_p_2.wav"
+file = "samples/bright-bass/bass_59_p_2.flac"
 root = 59
 keys = [58, 60]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_p_1.wav"
+file = "samples/bright-bass/bass_62_p_1.flac"
 root = 62
 keys = [61, 63]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_p_2.wav"
+file = "samples/bright-bass/bass_62_p_2.flac"
 root = 62
 keys = [61, 63]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_p_1.wav"
+file = "samples/bright-bass/bass_65_p_1.flac"
 root = 65
 keys = [64, 66]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_p_2.wav"
+file = "samples/bright-bass/bass_65_p_2.flac"
 root = 65
 keys = [64, 66]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_68_p_1.wav"
+file = "samples/bright-bass/bass_68_p_1.flac"
 root = 68
 keys = [67, 68]
 velocity = [41, 70]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_68_p_2.wav"
+file = "samples/bright-bass/bass_68_p_2.flac"
 root = 68
 keys = [67, 68]
 velocity = [41, 70]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_69_p_1.wav"
+file = "samples/bright-bass/bass_69_p_1.flac"
 root = 69
 keys = [69, 71]
 velocity = [41, 70]
@@ -498,7 +498,7 @@ round_robin = [1, 2]
 tune = 8
 
 [[region]]
-file = "samples/bright-bass/bass_69_p_2.wav"
+file = "samples/bright-bass/bass_69_p_2.flac"
 root = 69
 keys = [69, 71]
 velocity = [41, 70]
@@ -506,7 +506,7 @@ round_robin = [2, 2]
 tune = 8
 
 [[region]]
-file = "samples/bright-bass/bass_26_f_1.wav"
+file = "samples/bright-bass/bass_26_f_1.flac"
 root = 26
 keys = [23, 27]
 velocity = [71, 110]
@@ -514,7 +514,7 @@ round_robin = [1, 2]
 tune = -27
 
 [[region]]
-file = "samples/bright-bass/bass_26_f_2.wav"
+file = "samples/bright-bass/bass_26_f_2.flac"
 root = 26
 keys = [23, 27]
 velocity = [71, 110]
@@ -522,7 +522,7 @@ round_robin = [2, 2]
 tune = -31
 
 [[region]]
-file = "samples/bright-bass/bass_29_f_1.wav"
+file = "samples/bright-bass/bass_29_f_1.flac"
 root = 29
 keys = [28, 30]
 velocity = [71, 110]
@@ -530,7 +530,7 @@ round_robin = [1, 2]
 tune = -30
 
 [[region]]
-file = "samples/bright-bass/bass_29_f_2.wav"
+file = "samples/bright-bass/bass_29_f_2.flac"
 root = 29
 keys = [28, 30]
 velocity = [71, 110]
@@ -538,7 +538,7 @@ round_robin = [2, 2]
 tune = -38
 
 [[region]]
-file = "samples/bright-bass/bass_32_f_1.wav"
+file = "samples/bright-bass/bass_32_f_1.flac"
 root = 32
 keys = [31, 33]
 velocity = [71, 110]
@@ -546,7 +546,7 @@ round_robin = [1, 2]
 tune = -18
 
 [[region]]
-file = "samples/bright-bass/bass_32_f_2.wav"
+file = "samples/bright-bass/bass_32_f_2.flac"
 root = 32
 keys = [31, 33]
 velocity = [71, 110]
@@ -554,7 +554,7 @@ round_robin = [2, 2]
 tune = -28
 
 [[region]]
-file = "samples/bright-bass/bass_35_f_1.wav"
+file = "samples/bright-bass/bass_35_f_1.flac"
 root = 35
 keys = [34, 36]
 velocity = [71, 110]
@@ -562,7 +562,7 @@ round_robin = [1, 2]
 tune = -16
 
 [[region]]
-file = "samples/bright-bass/bass_35_f_2.wav"
+file = "samples/bright-bass/bass_35_f_2.flac"
 root = 35
 keys = [34, 36]
 velocity = [71, 110]
@@ -570,7 +570,7 @@ round_robin = [2, 2]
 tune = -18
 
 [[region]]
-file = "samples/bright-bass/bass_38_f_1.wav"
+file = "samples/bright-bass/bass_38_f_1.flac"
 root = 38
 keys = [37, 39]
 velocity = [71, 110]
@@ -578,7 +578,7 @@ round_robin = [1, 2]
 tune = -13
 
 [[region]]
-file = "samples/bright-bass/bass_38_f_2.wav"
+file = "samples/bright-bass/bass_38_f_2.flac"
 root = 38
 keys = [37, 39]
 velocity = [71, 110]
@@ -586,7 +586,7 @@ round_robin = [2, 2]
 tune = -14
 
 [[region]]
-file = "samples/bright-bass/bass_41_f_1.wav"
+file = "samples/bright-bass/bass_41_f_1.flac"
 root = 41
 keys = [40, 42]
 velocity = [71, 110]
@@ -594,7 +594,7 @@ round_robin = [1, 2]
 tune = -15
 
 [[region]]
-file = "samples/bright-bass/bass_41_f_2.wav"
+file = "samples/bright-bass/bass_41_f_2.flac"
 root = 41
 keys = [40, 42]
 velocity = [71, 110]
@@ -602,7 +602,7 @@ round_robin = [2, 2]
 tune = -15
 
 [[region]]
-file = "samples/bright-bass/bass_44_f_1.wav"
+file = "samples/bright-bass/bass_44_f_1.flac"
 root = 44
 keys = [43, 45]
 velocity = [71, 110]
@@ -610,7 +610,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_44_f_2.wav"
+file = "samples/bright-bass/bass_44_f_2.flac"
 root = 44
 keys = [43, 45]
 velocity = [71, 110]
@@ -618,7 +618,7 @@ round_robin = [2, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_47_f_1.wav"
+file = "samples/bright-bass/bass_47_f_1.flac"
 root = 47
 keys = [46, 48]
 velocity = [71, 110]
@@ -626,7 +626,7 @@ round_robin = [1, 2]
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_47_f_2.wav"
+file = "samples/bright-bass/bass_47_f_2.flac"
 root = 47
 keys = [46, 48]
 velocity = [71, 110]
@@ -634,21 +634,21 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_50_f_1.wav"
+file = "samples/bright-bass/bass_50_f_1.flac"
 root = 50
 keys = [49, 51]
 velocity = [71, 110]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_50_f_2.wav"
+file = "samples/bright-bass/bass_50_f_2.flac"
 root = 50
 keys = [49, 51]
 velocity = [71, 110]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_53_f_1.wav"
+file = "samples/bright-bass/bass_53_f_1.flac"
 root = 53
 keys = [52, 54]
 velocity = [71, 110]
@@ -656,7 +656,7 @@ round_robin = [1, 2]
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_53_f_2.wav"
+file = "samples/bright-bass/bass_53_f_2.flac"
 root = 53
 keys = [52, 54]
 velocity = [71, 110]
@@ -664,21 +664,21 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_56_f_1.wav"
+file = "samples/bright-bass/bass_56_f_1.flac"
 root = 56
 keys = [55, 57]
 velocity = [71, 110]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_56_f_2.wav"
+file = "samples/bright-bass/bass_56_f_2.flac"
 root = 56
 keys = [55, 57]
 velocity = [71, 110]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_59_f_1.wav"
+file = "samples/bright-bass/bass_59_f_1.flac"
 root = 59
 keys = [58, 60]
 velocity = [71, 110]
@@ -686,7 +686,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_59_f_2.wav"
+file = "samples/bright-bass/bass_59_f_2.flac"
 root = 59
 keys = [58, 60]
 velocity = [71, 110]
@@ -694,42 +694,42 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_62_f_1.wav"
+file = "samples/bright-bass/bass_62_f_1.flac"
 root = 62
 keys = [61, 63]
 velocity = [71, 110]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_f_2.wav"
+file = "samples/bright-bass/bass_62_f_2.flac"
 root = 62
 keys = [61, 63]
 velocity = [71, 110]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_f_1.wav"
+file = "samples/bright-bass/bass_65_f_1.flac"
 root = 65
 keys = [64, 66]
 velocity = [71, 110]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_f_2.wav"
+file = "samples/bright-bass/bass_65_f_2.flac"
 root = 65
 keys = [64, 66]
 velocity = [71, 110]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_68_f_1.wav"
+file = "samples/bright-bass/bass_68_f_1.flac"
 root = 68
 keys = [67, 68]
 velocity = [71, 110]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_68_f_2.wav"
+file = "samples/bright-bass/bass_68_f_2.flac"
 root = 68
 keys = [67, 68]
 velocity = [71, 110]
@@ -737,7 +737,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_69_f_1.wav"
+file = "samples/bright-bass/bass_69_f_1.flac"
 root = 69
 keys = [69, 71]
 velocity = [71, 110]
@@ -745,7 +745,7 @@ round_robin = [1, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_69_f_2.wav"
+file = "samples/bright-bass/bass_69_f_2.flac"
 root = 69
 keys = [69, 71]
 velocity = [71, 110]
@@ -753,7 +753,7 @@ round_robin = [2, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_26_ff_1.wav"
+file = "samples/bright-bass/bass_26_ff_1.flac"
 root = 26
 keys = [23, 27]
 velocity = [111, 127]
@@ -761,7 +761,7 @@ round_robin = [1, 2]
 tune = -30
 
 [[region]]
-file = "samples/bright-bass/bass_26_ff_2.wav"
+file = "samples/bright-bass/bass_26_ff_2.flac"
 root = 26
 keys = [23, 27]
 velocity = [111, 127]
@@ -769,7 +769,7 @@ round_robin = [2, 2]
 tune = -31
 
 [[region]]
-file = "samples/bright-bass/bass_29_ff_1.wav"
+file = "samples/bright-bass/bass_29_ff_1.flac"
 root = 29
 keys = [28, 30]
 velocity = [111, 127]
@@ -777,7 +777,7 @@ round_robin = [1, 2]
 tune = -45
 
 [[region]]
-file = "samples/bright-bass/bass_29_ff_2.wav"
+file = "samples/bright-bass/bass_29_ff_2.flac"
 root = 29
 keys = [28, 30]
 velocity = [111, 127]
@@ -785,7 +785,7 @@ round_robin = [2, 2]
 tune = -40
 
 [[region]]
-file = "samples/bright-bass/bass_32_ff_1.wav"
+file = "samples/bright-bass/bass_32_ff_1.flac"
 root = 32
 keys = [31, 33]
 velocity = [111, 127]
@@ -793,7 +793,7 @@ round_robin = [1, 2]
 tune = -29
 
 [[region]]
-file = "samples/bright-bass/bass_32_ff_2.wav"
+file = "samples/bright-bass/bass_32_ff_2.flac"
 root = 32
 keys = [31, 33]
 velocity = [111, 127]
@@ -801,7 +801,7 @@ round_robin = [2, 2]
 tune = -29
 
 [[region]]
-file = "samples/bright-bass/bass_35_ff_1.wav"
+file = "samples/bright-bass/bass_35_ff_1.flac"
 root = 35
 keys = [34, 36]
 velocity = [111, 127]
@@ -809,7 +809,7 @@ round_robin = [1, 2]
 tune = -13
 
 [[region]]
-file = "samples/bright-bass/bass_35_ff_2.wav"
+file = "samples/bright-bass/bass_35_ff_2.flac"
 root = 35
 keys = [34, 36]
 velocity = [111, 127]
@@ -817,7 +817,7 @@ round_robin = [2, 2]
 tune = -20
 
 [[region]]
-file = "samples/bright-bass/bass_38_ff_1.wav"
+file = "samples/bright-bass/bass_38_ff_1.flac"
 root = 38
 keys = [37, 39]
 velocity = [111, 127]
@@ -825,7 +825,7 @@ round_robin = [1, 2]
 tune = -16
 
 [[region]]
-file = "samples/bright-bass/bass_38_ff_2.wav"
+file = "samples/bright-bass/bass_38_ff_2.flac"
 root = 38
 keys = [37, 39]
 velocity = [111, 127]
@@ -833,7 +833,7 @@ round_robin = [2, 2]
 tune = -15
 
 [[region]]
-file = "samples/bright-bass/bass_41_ff_1.wav"
+file = "samples/bright-bass/bass_41_ff_1.flac"
 root = 41
 keys = [40, 42]
 velocity = [111, 127]
@@ -841,7 +841,7 @@ round_robin = [1, 2]
 tune = -10
 
 [[region]]
-file = "samples/bright-bass/bass_41_ff_2.wav"
+file = "samples/bright-bass/bass_41_ff_2.flac"
 root = 41
 keys = [40, 42]
 velocity = [111, 127]
@@ -849,7 +849,7 @@ round_robin = [2, 2]
 tune = -14
 
 [[region]]
-file = "samples/bright-bass/bass_44_ff_1.wav"
+file = "samples/bright-bass/bass_44_ff_1.flac"
 root = 44
 keys = [43, 45]
 velocity = [111, 127]
@@ -857,7 +857,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/bright-bass/bass_44_ff_2.wav"
+file = "samples/bright-bass/bass_44_ff_2.flac"
 root = 44
 keys = [43, 45]
 velocity = [111, 127]
@@ -865,7 +865,7 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_47_ff_1.wav"
+file = "samples/bright-bass/bass_47_ff_1.flac"
 root = 47
 keys = [46, 48]
 velocity = [111, 127]
@@ -873,7 +873,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_47_ff_2.wav"
+file = "samples/bright-bass/bass_47_ff_2.flac"
 root = 47
 keys = [46, 48]
 velocity = [111, 127]
@@ -881,7 +881,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_50_ff_1.wav"
+file = "samples/bright-bass/bass_50_ff_1.flac"
 root = 50
 keys = [49, 51]
 velocity = [111, 127]
@@ -889,7 +889,7 @@ round_robin = [1, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_50_ff_2.wav"
+file = "samples/bright-bass/bass_50_ff_2.flac"
 root = 50
 keys = [49, 51]
 velocity = [111, 127]
@@ -897,7 +897,7 @@ round_robin = [2, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_53_ff_1.wav"
+file = "samples/bright-bass/bass_53_ff_1.flac"
 root = 53
 keys = [52, 54]
 velocity = [111, 127]
@@ -905,7 +905,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_53_ff_2.wav"
+file = "samples/bright-bass/bass_53_ff_2.flac"
 root = 53
 keys = [52, 54]
 velocity = [111, 127]
@@ -913,7 +913,7 @@ round_robin = [2, 2]
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_56_ff_1.wav"
+file = "samples/bright-bass/bass_56_ff_1.flac"
 root = 56
 keys = [55, 57]
 velocity = [111, 127]
@@ -921,7 +921,7 @@ round_robin = [1, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_56_ff_2.wav"
+file = "samples/bright-bass/bass_56_ff_2.flac"
 root = 56
 keys = [55, 57]
 velocity = [111, 127]
@@ -929,7 +929,7 @@ round_robin = [2, 2]
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_59_ff_1.wav"
+file = "samples/bright-bass/bass_59_ff_1.flac"
 root = 59
 keys = [58, 60]
 velocity = [111, 127]
@@ -937,7 +937,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/bright-bass/bass_59_ff_2.wav"
+file = "samples/bright-bass/bass_59_ff_2.flac"
 root = 59
 keys = [58, 60]
 velocity = [111, 127]
@@ -945,21 +945,21 @@ round_robin = [2, 2]
 tune = -2
 
 [[region]]
-file = "samples/bright-bass/bass_62_ff_1.wav"
+file = "samples/bright-bass/bass_62_ff_1.flac"
 root = 62
 keys = [61, 63]
 velocity = [111, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_62_ff_2.wav"
+file = "samples/bright-bass/bass_62_ff_2.flac"
 root = 62
 keys = [61, 63]
 velocity = [111, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_65_ff_1.wav"
+file = "samples/bright-bass/bass_65_ff_1.flac"
 root = 65
 keys = [64, 66]
 velocity = [111, 127]
@@ -967,7 +967,7 @@ round_robin = [1, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_65_ff_2.wav"
+file = "samples/bright-bass/bass_65_ff_2.flac"
 root = 65
 keys = [64, 66]
 velocity = [111, 127]
@@ -975,7 +975,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/bright-bass/bass_68_ff_1.wav"
+file = "samples/bright-bass/bass_68_ff_1.flac"
 root = 68
 keys = [67, 68]
 velocity = [111, 127]
@@ -983,14 +983,14 @@ round_robin = [1, 2]
 tune = 2
 
 [[region]]
-file = "samples/bright-bass/bass_68_ff_2.wav"
+file = "samples/bright-bass/bass_68_ff_2.flac"
 root = 68
 keys = [67, 68]
 velocity = [111, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/bright-bass/bass_69_ff_1.wav"
+file = "samples/bright-bass/bass_69_ff_1.flac"
 root = 69
 keys = [69, 71]
 velocity = [111, 127]
@@ -998,7 +998,7 @@ round_robin = [1, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_69_ff_2.wav"
+file = "samples/bright-bass/bass_69_ff_2.flac"
 root = 69
 keys = [69, 71]
 velocity = [111, 127]
@@ -1006,7 +1006,7 @@ round_robin = [2, 2]
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_26_release_1.wav"
+file = "samples/bright-bass/bass_26_release_1.flac"
 root = 26
 keys = [0, 27]
 round_robin = [1, 2]
@@ -1014,7 +1014,7 @@ trigger = "release"
 tune = -28
 
 [[region]]
-file = "samples/bright-bass/bass_26_release_2.wav"
+file = "samples/bright-bass/bass_26_release_2.flac"
 root = 26
 keys = [0, 27]
 round_robin = [2, 2]
@@ -1022,7 +1022,7 @@ trigger = "release"
 tune = -28
 
 [[region]]
-file = "samples/bright-bass/bass_29_release_1.wav"
+file = "samples/bright-bass/bass_29_release_1.flac"
 root = 29
 keys = [28, 30]
 round_robin = [1, 2]
@@ -1030,7 +1030,7 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_29_release_2.wav"
+file = "samples/bright-bass/bass_29_release_2.flac"
 root = 29
 keys = [28, 30]
 round_robin = [2, 2]
@@ -1038,21 +1038,21 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_32_release_1.wav"
+file = "samples/bright-bass/bass_32_release_1.flac"
 root = 32
 keys = [31, 33]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_32_release_2.wav"
+file = "samples/bright-bass/bass_32_release_2.flac"
 root = 32
 keys = [31, 33]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_35_release_1.wav"
+file = "samples/bright-bass/bass_35_release_1.flac"
 root = 35
 keys = [34, 36]
 round_robin = [1, 2]
@@ -1060,7 +1060,7 @@ trigger = "release"
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_35_release_2.wav"
+file = "samples/bright-bass/bass_35_release_2.flac"
 root = 35
 keys = [34, 36]
 round_robin = [2, 2]
@@ -1068,7 +1068,7 @@ trigger = "release"
 tune = -7
 
 [[region]]
-file = "samples/bright-bass/bass_38_release_1.wav"
+file = "samples/bright-bass/bass_38_release_1.flac"
 root = 38
 keys = [37, 39]
 round_robin = [1, 2]
@@ -1076,7 +1076,7 @@ trigger = "release"
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_38_release_2.wav"
+file = "samples/bright-bass/bass_38_release_2.flac"
 root = 38
 keys = [37, 39]
 round_robin = [2, 2]
@@ -1084,7 +1084,7 @@ trigger = "release"
 tune = -5
 
 [[region]]
-file = "samples/bright-bass/bass_41_release_1.wav"
+file = "samples/bright-bass/bass_41_release_1.flac"
 root = 41
 keys = [40, 42]
 round_robin = [1, 2]
@@ -1092,7 +1092,7 @@ trigger = "release"
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_41_release_2.wav"
+file = "samples/bright-bass/bass_41_release_2.flac"
 root = 41
 keys = [40, 42]
 round_robin = [2, 2]
@@ -1100,49 +1100,49 @@ trigger = "release"
 tune = -6
 
 [[region]]
-file = "samples/bright-bass/bass_44_release_1.wav"
+file = "samples/bright-bass/bass_44_release_1.flac"
 root = 44
 keys = [43, 45]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_44_release_2.wav"
+file = "samples/bright-bass/bass_44_release_2.flac"
 root = 44
 keys = [43, 45]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_47_release_1.wav"
+file = "samples/bright-bass/bass_47_release_1.flac"
 root = 47
 keys = [46, 48]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_47_release_2.wav"
+file = "samples/bright-bass/bass_47_release_2.flac"
 root = 47
 keys = [46, 48]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_50_release_1.wav"
+file = "samples/bright-bass/bass_50_release_1.flac"
 root = 50
 keys = [49, 51]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_50_release_2.wav"
+file = "samples/bright-bass/bass_50_release_2.flac"
 root = 50
 keys = [49, 51]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_53_release_1.wav"
+file = "samples/bright-bass/bass_53_release_1.flac"
 root = 53
 keys = [52, 54]
 round_robin = [1, 2]
@@ -1150,7 +1150,7 @@ trigger = "release"
 tune = -2
 
 [[region]]
-file = "samples/bright-bass/bass_53_release_2.wav"
+file = "samples/bright-bass/bass_53_release_2.flac"
 root = 53
 keys = [52, 54]
 round_robin = [2, 2]
@@ -1158,7 +1158,7 @@ trigger = "release"
 tune = -2
 
 [[region]]
-file = "samples/bright-bass/bass_56_release_1.wav"
+file = "samples/bright-bass/bass_56_release_1.flac"
 root = 56
 keys = [55, 57]
 round_robin = [1, 2]
@@ -1166,7 +1166,7 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_56_release_2.wav"
+file = "samples/bright-bass/bass_56_release_2.flac"
 root = 56
 keys = [55, 57]
 round_robin = [2, 2]
@@ -1174,35 +1174,35 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_59_release_1.wav"
+file = "samples/bright-bass/bass_59_release_1.flac"
 root = 59
 keys = [58, 60]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_59_release_2.wav"
+file = "samples/bright-bass/bass_59_release_2.flac"
 root = 59
 keys = [58, 60]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_62_release_1.wav"
+file = "samples/bright-bass/bass_62_release_1.flac"
 root = 62
 keys = [61, 63]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_62_release_2.wav"
+file = "samples/bright-bass/bass_62_release_2.flac"
 root = 62
 keys = [61, 63]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_65_release_1.wav"
+file = "samples/bright-bass/bass_65_release_1.flac"
 root = 65
 keys = [64, 66]
 round_robin = [1, 2]
@@ -1210,7 +1210,7 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_65_release_2.wav"
+file = "samples/bright-bass/bass_65_release_2.flac"
 root = 65
 keys = [64, 66]
 round_robin = [2, 2]
@@ -1218,21 +1218,21 @@ trigger = "release"
 tune = 4
 
 [[region]]
-file = "samples/bright-bass/bass_68_release_1.wav"
+file = "samples/bright-bass/bass_68_release_1.flac"
 root = 68
 keys = [67, 68]
 round_robin = [1, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_68_release_2.wav"
+file = "samples/bright-bass/bass_68_release_2.flac"
 root = 68
 keys = [67, 68]
 round_robin = [2, 2]
 trigger = "release"
 
 [[region]]
-file = "samples/bright-bass/bass_69_release_1.wav"
+file = "samples/bright-bass/bass_69_release_1.flac"
 root = 69
 keys = [69, 127]
 round_robin = [1, 2]
@@ -1240,7 +1240,7 @@ trigger = "release"
 tune = 7
 
 [[region]]
-file = "samples/bright-bass/bass_69_release_2.wav"
+file = "samples/bright-bass/bass_69_release_2.flac"
 root = 69
 keys = [69, 127]
 round_robin = [2, 2]

@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E1-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E1-v1-1.flac"
 root = 28
 keys = [26, 28]
 velocity = [1, 63]
@@ -22,7 +22,7 @@ loop = [29640, 75652]
 volume = -27.87
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E1-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E1-v2-1.flac"
 root = 28
 keys = [26, 28]
 velocity = [64, 127]
@@ -30,7 +30,7 @@ loop = [143944, 179272]
 volume = -18.34
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-F#1-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-F#1-v1-1.flac"
 root = 30
 keys = [29, 30]
 velocity = [1, 63]
@@ -38,7 +38,7 @@ loop = [40097, 87774]
 volume = -27.96
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-F#1-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-F#1-v2-1.flac"
 root = 30
 keys = [29, 30]
 velocity = [64, 127]
@@ -46,7 +46,7 @@ loop = [24979, 74550]
 volume = -21.98
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G1-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G1-v1-1.flac"
 root = 31
 keys = [31, 32]
 velocity = [1, 63]
@@ -54,7 +54,7 @@ loop = [56430, 123038]
 volume = -25.03
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G1-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G1-v2-1.flac"
 root = 31
 keys = [31, 32]
 velocity = [64, 127]
@@ -62,7 +62,7 @@ loop = [20533, 64632]
 volume = -21
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-A#1-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-A#1-v1-1.flac"
 root = 34
 keys = [33, 34]
 velocity = [1, 63]
@@ -70,7 +70,7 @@ loop = [56695, 102100]
 volume = -26.23
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-A#1-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-A#1-v2-1.flac"
 root = 34
 keys = [33, 34]
 velocity = [64, 127]
@@ -78,7 +78,7 @@ loop = [23302, 67938]
 volume = -17.57
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-C2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-C2-v1-1.flac"
 root = 36
 keys = [35, 36]
 velocity = [1, 63]
@@ -86,7 +86,7 @@ loop = [47708, 134090]
 volume = -25.5
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-C2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-C2-v2-1.flac"
 root = 36
 keys = [35, 36]
 velocity = [64, 127]
@@ -94,7 +94,7 @@ loop = [22285, 117528]
 volume = -19.82
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-D2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-D2-v1-1.flac"
 root = 38
 keys = [37, 38]
 velocity = [1, 63]
@@ -102,7 +102,7 @@ loop = [135216, 174864]
 volume = -23.83
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-D2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-D2-v2-1.flac"
 root = 38
 keys = [37, 38]
 velocity = [64, 127]
@@ -110,7 +110,7 @@ loop = [159922, 195362]
 volume = -18.89
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E2-v1-1.flac"
 root = 40
 keys = [39, 40]
 velocity = [1, 63]
@@ -118,7 +118,7 @@ loop = [65247, 123038]
 volume = -30.01
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E2-v2-1.flac"
 root = 40
 keys = [39, 40]
 velocity = [64, 127]
@@ -126,7 +126,7 @@ loop = [23514, 67938]
 volume = -22.14
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-F#2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-F#2-v1-1.flac"
 root = 42
 keys = [41, 42]
 velocity = [1, 63]
@@ -134,7 +134,7 @@ loop = [71436, 118630]
 volume = -25.25
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-F#2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-F#2-v2-1.flac"
 root = 42
 keys = [41, 42]
 velocity = [64, 127]
@@ -142,7 +142,7 @@ loop = [142832, 179052]
 volume = -18.98
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G#2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G#2-v1-1.flac"
 root = 44
 keys = [43, 44]
 velocity = [1, 63]
@@ -150,7 +150,7 @@ loop = [30697, 95710]
 volume = -24.47
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G#2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G#2-v2-1.flac"
 root = 44
 keys = [43, 44]
 velocity = [64, 127]
@@ -158,7 +158,7 @@ loop = [34916, 110916]
 volume = -17.9
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-A2-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-A2-v1-1.flac"
 root = 45
 keys = [45, 46]
 velocity = [1, 63]
@@ -166,7 +166,7 @@ loop = [47250, 123038]
 volume = -17.96
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-A2-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-A2-v2-1.flac"
 root = 45
 keys = [45, 46]
 velocity = [64, 127]
@@ -174,7 +174,7 @@ loop = [44855, 96590]
 volume = -18.7
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-C#3-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-C#3-v1-1.flac"
 root = 49
 keys = [47, 50]
 velocity = [1, 63]
@@ -182,7 +182,7 @@ loop = [72122, 123038]
 volume = -24.93
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-C#3-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-C#3-v2-1.flac"
 root = 49
 keys = [47, 50]
 velocity = [64, 127]
@@ -190,7 +190,7 @@ loop = [53217, 105406]
 volume = -18.79
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E3-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E3-v1-1.flac"
 root = 52
 keys = [51, 53]
 velocity = [1, 63]
@@ -198,7 +198,7 @@ loop = [59135, 106508]
 volume = -25.98
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-E3-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-E3-v2-1.flac"
 root = 52
 keys = [51, 53]
 velocity = [64, 127]
@@ -206,7 +206,7 @@ loop = [45837, 89978]
 volume = -21.82
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G#3-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G#3-v1-1.flac"
 root = 56
 keys = [54, 57]
 velocity = [1, 63]
@@ -214,7 +214,7 @@ loop = [24888, 87774]
 volume = -24.3
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-G#3-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-G#3-v2-1.flac"
 root = 56
 keys = [54, 57]
 velocity = [64, 127]
@@ -222,7 +222,7 @@ loop = [41392, 85570]
 volume = -19.2
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-B3-v1-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-B3-v1-1.flac"
 root = 59
 keys = [58, 61]
 velocity = [1, 63]
@@ -230,7 +230,7 @@ loop = [78752, 123038]
 volume = -23.53
 
 [[region]]
-file = "samples/double-bass-sustain/double-bass-sustain-B3-v2-1.wav"
+file = "samples/double-bass-sustain/double-bass-sustain-B3-v2-1.flac"
 root = 59
 keys = [58, 61]
 velocity = [64, 127]

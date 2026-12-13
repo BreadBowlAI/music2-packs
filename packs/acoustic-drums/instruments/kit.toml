@@ -1,0 +1,4717 @@
+# Written by tools/pack.py from the mixed recordings of Wilkinson Audio's Naked Drums (CC BY 4.0).
+# Every velocity layer and every take (round robin) of the source is kept; turns = "key", so each drum
+# takes its own turns. Layer volumes: each layer starts 2 to 2.5 dB above where the one under it ends;
+# within a layer each take is moved 60 % of the way to the layer's mean loudness, so takes still differ a little.
+# level: a 16-bar pop groove plays with its peaks under -3 dBFS (at about -25 LUFS: drums peak high, so the
+# peak rule, not the other packs' -22 LUFS, sets it). Every instrument here has the same level and volumes.
+label = "Acoustic Kit"
+category = "Drums"
+description = "A real drum kit, recorded in a studio with many microphones and mixed to stereo: kick, snare, hi-hat, five toms, two crashes and a ride, on the General MIDI drum notes"
+tags = ["drums", "acoustic", "pop", "rock"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 0
+velocity = 1
+voices = 64
+turns = "key"
+
+# 36: kick
+
+[[region]]
+file = "samples/kick/kick_v1_01.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [1, 10]
+volume = -9.4
+
+[[region]]
+file = "samples/kick/kick_v1_02.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [2, 10]
+volume = -7.5
+
+[[region]]
+file = "samples/kick/kick_v1_03.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [3, 10]
+volume = -8.6
+
+[[region]]
+file = "samples/kick/kick_v1_04.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [4, 10]
+volume = -5.3
+
+[[region]]
+file = "samples/kick/kick_v1_05.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [5, 10]
+volume = -8.2
+
+[[region]]
+file = "samples/kick/kick_v1_06.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [6, 10]
+volume = -8.9
+
+[[region]]
+file = "samples/kick/kick_v1_07.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [7, 10]
+volume = -9.9
+
+[[region]]
+file = "samples/kick/kick_v1_08.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [8, 10]
+volume = -8.8
+
+[[region]]
+file = "samples/kick/kick_v1_09.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [9, 10]
+volume = -6.9
+
+[[region]]
+file = "samples/kick/kick_v1_10.flac"
+root = 36
+keys = [36, 36]
+velocity = [1, 27]
+round_robin = [10, 10]
+volume = -7.6
+
+[[region]]
+file = "samples/kick/kick_v2_01.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [1, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/kick/kick_v2_02.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [2, 10]
+volume = -4
+
+[[region]]
+file = "samples/kick/kick_v2_03.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [3, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/kick/kick_v2_04.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [4, 10]
+volume = -3.8
+
+[[region]]
+file = "samples/kick/kick_v2_05.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [5, 10]
+volume = -3
+
+[[region]]
+file = "samples/kick/kick_v2_06.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [6, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/kick/kick_v2_07.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [7, 10]
+volume = -2.5
+
+[[region]]
+file = "samples/kick/kick_v2_08.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [8, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/kick/kick_v2_09.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [9, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/kick/kick_v2_10.flac"
+root = 36
+keys = [36, 36]
+velocity = [28, 52]
+round_robin = [10, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/kick/kick_v3_01.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [1, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/kick/kick_v3_02.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [2, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/kick/kick_v3_03.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [3, 10]
+volume = -1.6
+
+[[region]]
+file = "samples/kick/kick_v3_04.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [4, 10]
+volume = -1.3
+
+[[region]]
+file = "samples/kick/kick_v3_05.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [5, 10]
+volume = -2
+
+[[region]]
+file = "samples/kick/kick_v3_06.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [6, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/kick/kick_v3_07.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [7, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/kick/kick_v3_08.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [8, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/kick/kick_v3_09.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [9, 10]
+volume = -2.3
+
+[[region]]
+file = "samples/kick/kick_v3_10.flac"
+root = 36
+keys = [36, 36]
+velocity = [53, 77]
+round_robin = [10, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/kick/kick_v4_01.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [1, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/kick/kick_v4_02.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [2, 10]
+volume = 2.2
+
+[[region]]
+file = "samples/kick/kick_v4_03.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [3, 10]
+volume = 2
+
+[[region]]
+file = "samples/kick/kick_v4_04.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [4, 10]
+volume = 2.4
+
+[[region]]
+file = "samples/kick/kick_v4_05.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [5, 10]
+volume = 1.7
+
+[[region]]
+file = "samples/kick/kick_v4_06.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [6, 10]
+volume = 2.1
+
+[[region]]
+file = "samples/kick/kick_v4_07.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [7, 10]
+volume = 1.5
+
+[[region]]
+file = "samples/kick/kick_v4_08.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [8, 10]
+volume = 1.3
+
+[[region]]
+file = "samples/kick/kick_v4_09.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [9, 10]
+volume = 1.1
+
+[[region]]
+file = "samples/kick/kick_v4_10.flac"
+root = 36
+keys = [36, 36]
+velocity = [78, 102]
+round_robin = [10, 10]
+volume = 1.1
+
+[[region]]
+file = "samples/kick/kick_v5_01.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [1, 10]
+volume = 3
+
+[[region]]
+file = "samples/kick/kick_v5_02.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [2, 10]
+volume = 2.7
+
+[[region]]
+file = "samples/kick/kick_v5_03.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [3, 10]
+volume = 2.8
+
+[[region]]
+file = "samples/kick/kick_v5_04.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [4, 10]
+volume = 3.3
+
+[[region]]
+file = "samples/kick/kick_v5_05.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [5, 10]
+volume = 3
+
+[[region]]
+file = "samples/kick/kick_v5_06.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [6, 10]
+volume = 3.3
+
+[[region]]
+file = "samples/kick/kick_v5_07.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [7, 10]
+volume = 2.8
+
+[[region]]
+file = "samples/kick/kick_v5_08.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [8, 10]
+volume = 3.2
+
+[[region]]
+file = "samples/kick/kick_v5_09.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [9, 10]
+volume = 3.2
+
+[[region]]
+file = "samples/kick/kick_v5_10.flac"
+root = 36
+keys = [36, 36]
+velocity = [103, 127]
+round_robin = [10, 10]
+volume = 2.8
+
+# 37: side-stick
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_01.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [1, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_02.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [2, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_03.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [3, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_04.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [4, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_05.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [5, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_06.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [6, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_07.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [7, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_08.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [8, 10]
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_09.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [9, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_10.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [10, 10]
+volume = 0.3
+
+# 38: snare
+
+[[region]]
+file = "samples/snare/snare_v1_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [1, 10]
+volume = -8.8
+
+[[region]]
+file = "samples/snare/snare_v1_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [2, 10]
+volume = -6.9
+
+[[region]]
+file = "samples/snare/snare_v1_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [3, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v1_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [4, 10]
+volume = -6.2
+
+[[region]]
+file = "samples/snare/snare_v1_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [5, 10]
+volume = -6.7
+
+[[region]]
+file = "samples/snare/snare_v1_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [6, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v1_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [7, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v1_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [8, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v1_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [9, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v1_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [10, 10]
+volume = -5.5
+
+[[region]]
+file = "samples/snare/snare_v2_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [1, 10]
+volume = -5.8
+
+[[region]]
+file = "samples/snare/snare_v2_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [2, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v2_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [3, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v2_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [4, 10]
+volume = -6.4
+
+[[region]]
+file = "samples/snare/snare_v2_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [5, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v2_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [6, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v2_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [7, 10]
+volume = -7.4
+
+[[region]]
+file = "samples/snare/snare_v2_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [8, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v2_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [9, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v2_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [10, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v3_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [1, 10]
+volume = -5.3
+
+[[region]]
+file = "samples/snare/snare_v3_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [2, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [3, 10]
+volume = -4.8
+
+[[region]]
+file = "samples/snare/snare_v3_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [4, 10]
+volume = -4.9
+
+[[region]]
+file = "samples/snare/snare_v3_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [5, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [6, 10]
+volume = -5.3
+
+[[region]]
+file = "samples/snare/snare_v3_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [7, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [8, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v3_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [9, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v3_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [10, 10]
+volume = -5.1
+
+[[region]]
+file = "samples/snare/snare_v4_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [1, 10]
+volume = -2.9
+
+[[region]]
+file = "samples/snare/snare_v4_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [2, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [3, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [4, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/snare/snare_v4_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [5, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [6, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [7, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [8, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [9, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [10, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/snare/snare_v5_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/snare/snare_v5_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [2, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [3, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/snare/snare_v5_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [4, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare/snare_v5_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [5, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare/snare_v5_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [6, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [7, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [8, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/snare/snare_v5_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/snare/snare_v5_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [10, 10]
+volume = 0.2
+
+# 40: snare-2
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [1, 10]
+volume = -8
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [2, 10]
+volume = -6.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [3, 10]
+volume = -7.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [4, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [5, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [6, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [7, 10]
+volume = -7.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [8, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [9, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [10, 10]
+volume = -7.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [1, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [2, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [3, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [4, 10]
+volume = -3.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [5, 10]
+volume = -5.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [6, 10]
+volume = -4.4
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [7, 10]
+volume = -4.5
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [8, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [9, 10]
+volume = -3.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [10, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [1, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [2, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [3, 10]
+volume = -4.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [4, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [5, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [6, 10]
+volume = -3.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [7, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [8, 10]
+volume = -4.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [9, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [10, 10]
+volume = -3.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [1, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [2, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [3, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [4, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [5, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [6, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [7, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [8, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [9, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [10, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [1, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [2, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [3, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [4, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [5, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [6, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [7, 10]
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [8, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [10, 10]
+
+# 42: hat-closed
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3.6
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -4.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.1
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v1_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.8
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -2.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v2_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_01.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_02.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_03.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [3, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_04.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_05.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.6
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_06.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_07.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.1
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_08.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.4
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_09.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [9, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-closed/hat-closed_v3_10.flac"
+root = 42
+keys = [42, 42]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+group = 1
+
+# 44: hat-pedal
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_01.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_02.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [2, 10]
+volume = 0.1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_03.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [3, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_04.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [4, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_05.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [5, 10]
+volume = -1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_06.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [6, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_07.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [7, 10]
+volume = 1.1
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_08.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [8, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_09.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [9, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-pedal/hat-pedal_v1_10.flac"
+root = 44
+keys = [44, 44]
+velocity = [1, 127]
+round_robin = [10, 10]
+volume = 0.1
+group = 1
+
+# 46: hat-open
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -4.6
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -3.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -3.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -5.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -3.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v1_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -3.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -3.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -3.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v2_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_01.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_02.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_03.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_04.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_05.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.5
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_06.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [6, 10]
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_07.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_08.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_09.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-open/hat-open_v3_10.flac"
+root = 46
+keys = [46, 46]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -1
+off_by = 1
+
+# 22: hat-tight
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -2.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -3.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -3.1
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.6
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -3.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v1_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.4
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.8
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -1.7
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -2.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.9
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.6
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v2_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_01.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_02.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_03.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [3, 10]
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_04.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.5
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_05.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.1
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_06.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_07.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_08.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.3
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_09.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.2
+group = 1
+
+[[region]]
+file = "samples/hat-tight/hat-tight_v3_10.flac"
+root = 22
+keys = [22, 22]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.5
+group = 1
+
+# 23: hat-half
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -5.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -5.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -5.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -4.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.9
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -5.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v1_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -2.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.7
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -2.3
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -2.6
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -2.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -2.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v2_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -3.1
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_01.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = 0.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_02.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_03.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [3, 10]
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_04.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_05.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_06.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_07.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.2
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_08.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.4
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_09.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.8
+off_by = 1
+
+[[region]]
+file = "samples/hat-half/hat-half_v3_10.flac"
+root = 23
+keys = [23, 23]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.7
+off_by = 1
+
+# 41: tom-5
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_01.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_02.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_03.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_04.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.8
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_05.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_06.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -2.9
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_07.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_08.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -3.5
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_09.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -2.9
+
+[[region]]
+file = "samples/tom-5/tom-5_v1_10.flac"
+root = 41
+keys = [41, 41]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_01.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_02.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_03.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -3.1
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_04.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_05.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_06.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_07.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_08.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_09.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/tom-5/tom-5_v2_10.flac"
+root = 41
+keys = [41, 41]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_01.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_02.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_03.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [3, 10]
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_04.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.4
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_05.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_06.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_07.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [7, 10]
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_08.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_09.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/tom-5/tom-5_v3_10.flac"
+root = 41
+keys = [41, 41]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+
+# 43: tom-4
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_01.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -4.2
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_02.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_03.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -4.9
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_04.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_05.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_06.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_07.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.4
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_08.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.2
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_09.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4
+
+[[region]]
+file = "samples/tom-4/tom-4_v1_10.flac"
+root = 43
+keys = [43, 43]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -4.4
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_01.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_02.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_03.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2.1
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_04.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -2.5
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_05.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_06.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_07.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_08.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -2
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_09.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/tom-4/tom-4_v2_10.flac"
+root = 43
+keys = [43, 43]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.1
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_01.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_02.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_03.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_04.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_05.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [5, 10]
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_06.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_07.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [7, 10]
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_08.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_09.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.4
+
+[[region]]
+file = "samples/tom-4/tom-4_v3_10.flac"
+root = 43
+keys = [43, 43]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.2
+
+# 45: tom-3
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_01.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_02.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = 2
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_03.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = 1.8
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_04.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = 1.6
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_05.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_06.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = 1.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_07.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = 0.8
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_08.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_09.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/tom-3/tom-3_v1_10.flac"
+root = 45
+keys = [45, 45]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = 1.4
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_01.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = 1.5
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_02.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = 1.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_03.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = 0.6
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_04.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = 1.5
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_05.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = 1
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_06.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = 1.3
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_07.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = 1.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_08.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = 1.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_09.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/tom-3/tom-3_v2_10.flac"
+root = 45
+keys = [45, 45]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_01.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_02.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_03.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_04.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_05.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_06.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_07.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = 0.4
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_08.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_09.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-3/tom-3_v3_10.flac"
+root = 45
+keys = [45, 45]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+
+# 47: tom-2
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_01.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_02.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -2.5
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_03.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -1.4
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_04.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_05.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_06.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_07.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_08.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -1.4
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_09.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -1.3
+
+[[region]]
+file = "samples/tom-2/tom-2_v1_10.flac"
+root = 47
+keys = [47, 47]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_01.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_02.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_03.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_04.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_05.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_06.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -0.8
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_07.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.2
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_08.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_09.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-2/tom-2_v2_10.flac"
+root = 47
+keys = [47, 47]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_01.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_02.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_03.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_04.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [4, 10]
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_05.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_06.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_07.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_08.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_09.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-2/tom-2_v3_10.flac"
+root = 47
+keys = [47, 47]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.1
+
+# 48: tom-1
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_01.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_02.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_03.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_04.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.3
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_05.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_06.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -1.6
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_07.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_08.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -1.4
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_09.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_10.flac"
+root = 48
+keys = [48, 48]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -2
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_01.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_02.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_03.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_04.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_05.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_06.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_07.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_08.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_09.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_10.flac"
+root = 48
+keys = [48, 48]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_01.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_02.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_03.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_04.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_05.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [5, 10]
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_06.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_07.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_08.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_09.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_10.flac"
+root = 48
+keys = [48, 48]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+
+# 50: tom-1
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_01.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -3
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_02.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_03.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_04.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.3
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_05.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_06.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -1.6
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_07.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_08.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -1.4
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_09.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v1_10.flac"
+root = 50
+keys = [50, 50]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -2
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_01.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_02.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_03.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_04.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_05.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_06.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_07.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_08.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_09.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v2_10.flac"
+root = 50
+keys = [50, 50]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.7
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_01.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_02.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_03.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_04.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_05.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [5, 10]
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_06.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_07.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_08.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_09.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/tom-1/tom-1_v3_10.flac"
+root = 50
+keys = [50, 50]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+
+# 49: crash-1
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_01.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_02.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_03.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -3.1
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_04.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -2.9
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_05.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -3.5
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_06.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -4.1
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_07.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.7
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_08.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_09.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -3.5
+
+[[region]]
+file = "samples/crash-1/crash-1_v1_10.flac"
+root = 49
+keys = [49, 49]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_01.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -2
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_02.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.3
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_03.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -1.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_04.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_05.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -0.8
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_06.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_07.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_08.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -0.9
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_09.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/crash-1/crash-1_v2_10.flac"
+root = 49
+keys = [49, 49]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -1.1
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_01.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_02.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = 0.1
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_03.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_04.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_05.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_06.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_07.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_08.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_09.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/crash-1/crash-1_v3_10.flac"
+root = 49
+keys = [49, 49]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = -0.1
+
+# 57: crash-2
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_01.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [1, 10]
+volume = -5.1
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_02.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -3.9
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_03.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_04.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -4.9
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_05.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -5.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_06.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -5.1
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_07.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -4.5
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_08.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = -3.1
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_09.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v1_10.flac"
+root = 57
+keys = [57, 57]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -5.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_01.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_02.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_03.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_04.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = 0.4
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_05.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_06.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_07.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_08.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_09.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/crash-2/crash-2_v2_10.flac"
+root = 57
+keys = [57, 57]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_01.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = -0.6
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_02.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [2, 10]
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_03.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_04.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_05.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_06.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_07.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_08.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_09.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/crash-2/crash-2_v3_10.flac"
+root = 57
+keys = [57, 57]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.1
+
+# 51: ride
+
+[[region]]
+file = "samples/ride/ride_v1_01.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/ride/ride_v1_02.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [2, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/ride/ride_v1_03.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [3, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/ride/ride_v1_04.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [4, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/ride/ride_v1_05.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [5, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/ride/ride_v1_06.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [6, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/ride/ride_v1_07.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [7, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/ride/ride_v1_08.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [8, 10]
+volume = 1.3
+
+[[region]]
+file = "samples/ride/ride_v1_09.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [9, 10]
+volume = -4.5
+
+[[region]]
+file = "samples/ride/ride_v1_10.flac"
+root = 51
+keys = [51, 51]
+velocity = [1, 43]
+round_robin = [10, 10]
+volume = -1
+
+[[region]]
+file = "samples/ride/ride_v2_01.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [1, 10]
+volume = -1.5
+
+[[region]]
+file = "samples/ride/ride_v2_02.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [2, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/ride/ride_v2_03.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [3, 10]
+volume = -2
+
+[[region]]
+file = "samples/ride/ride_v2_04.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [4, 10]
+volume = -1.8
+
+[[region]]
+file = "samples/ride/ride_v2_05.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [5, 10]
+volume = -1.6
+
+[[region]]
+file = "samples/ride/ride_v2_06.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [6, 10]
+volume = -1.9
+
+[[region]]
+file = "samples/ride/ride_v2_07.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [7, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/ride/ride_v2_08.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [8, 10]
+volume = -2
+
+[[region]]
+file = "samples/ride/ride_v2_09.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [9, 10]
+volume = -2.4
+
+[[region]]
+file = "samples/ride/ride_v2_10.flac"
+root = 51
+keys = [51, 51]
+velocity = [44, 85]
+round_robin = [10, 10]
+volume = -2.1
+
+[[region]]
+file = "samples/ride/ride_v3_01.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [1, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/ride/ride_v3_02.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [2, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/ride/ride_v3_03.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [3, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/ride/ride_v3_04.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [4, 10]
+volume = 0.6
+
+[[region]]
+file = "samples/ride/ride_v3_05.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [5, 10]
+volume = 0.4
+
+[[region]]
+file = "samples/ride/ride_v3_06.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [6, 10]
+volume = -1
+
+[[region]]
+file = "samples/ride/ride_v3_07.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [7, 10]
+volume = -0.8
+
+[[region]]
+file = "samples/ride/ride_v3_08.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [8, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/ride/ride_v3_09.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [9, 10]
+volume = 0.6
+
+[[region]]
+file = "samples/ride/ride_v3_10.flac"
+root = 51
+keys = [51, 51]
+velocity = [86, 127]
+round_robin = [10, 10]
+volume = 0.2
+
+# 53: ride-bell
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_01.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [1, 10]
+volume = 1.5
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_02.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [2, 10]
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_03.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [3, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_04.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [4, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_05.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [5, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_06.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [6, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_07.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [7, 10]
+volume = 1.2
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_08.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [8, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_09.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [9, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/ride-bell/ride-bell_v1_10.flac"
+root = 53
+keys = [53, 53]
+velocity = [1, 127]
+round_robin = [10, 10]
+volume = -0.5

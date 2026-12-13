@@ -17,28 +17,28 @@ voices = 24
 turns = "key"
 
 [[region]]
-file = "samples/banjo/banjo_Ds2_1_soft.wav"
+file = "samples/banjo/banjo_Ds2_1_soft.flac"
 root = 39
 keys = [38, 39]
 velocity = [1, 64]
 tune = -33
 
 [[region]]
-file = "samples/banjo/banjo_E2_1_soft.wav"
+file = "samples/banjo/banjo_E2_1_soft.flac"
 root = 40
 keys = [40, 40]
 velocity = [1, 64]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_F2_1_soft.wav"
+file = "samples/banjo/banjo_F2_1_soft.flac"
 root = 41
 keys = [41, 41]
 velocity = [1, 64]
 tune = -47
 
 [[region]]
-file = "samples/banjo/banjo_Fs2_1_soft.wav"
+file = "samples/banjo/banjo_Fs2_1_soft.flac"
 root = 42
 keys = [42, 42]
 velocity = [1, 64]
@@ -46,7 +46,7 @@ round_robin = [1, 2]
 tune = -48
 
 [[region]]
-file = "samples/banjo/banjo_Fs2_2_soft.wav"
+file = "samples/banjo/banjo_Fs2_2_soft.flac"
 root = 42
 keys = [42, 42]
 velocity = [1, 64]
@@ -54,14 +54,14 @@ round_robin = [2, 2]
 tune = -48
 
 [[region]]
-file = "samples/banjo/banjo_G2_1_soft.wav"
+file = "samples/banjo/banjo_G2_1_soft.flac"
 root = 43
 keys = [43, 43]
 velocity = [1, 64]
 tune = -46
 
 [[region]]
-file = "samples/banjo/banjo_Gs2_1_soft.wav"
+file = "samples/banjo/banjo_Gs2_1_soft.flac"
 root = 44
 keys = [44, 44]
 velocity = [1, 64]
@@ -69,7 +69,7 @@ round_robin = [1, 2]
 tune = -38
 
 [[region]]
-file = "samples/banjo/banjo_Gs2_2_soft.wav"
+file = "samples/banjo/banjo_Gs2_2_soft.flac"
 root = 44
 keys = [44, 44]
 velocity = [1, 64]
@@ -77,7 +77,7 @@ round_robin = [2, 2]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_A2_1_soft.wav"
+file = "samples/banjo/banjo_A2_1_soft.flac"
 root = 45
 keys = [45, 45]
 velocity = [1, 64]
@@ -85,7 +85,7 @@ round_robin = [1, 2]
 tune = -52
 
 [[region]]
-file = "samples/banjo/banjo_A2_2_soft.wav"
+file = "samples/banjo/banjo_A2_2_soft.flac"
 root = 45
 keys = [45, 45]
 velocity = [1, 64]
@@ -93,21 +93,21 @@ round_robin = [2, 2]
 tune = -33
 
 [[region]]
-file = "samples/banjo/banjo_As2_1_soft.wav"
+file = "samples/banjo/banjo_As2_1_soft.flac"
 root = 46
 keys = [46, 46]
 velocity = [1, 64]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_B2_1_soft.wav"
+file = "samples/banjo/banjo_B2_1_soft.flac"
 root = 47
 keys = [47, 47]
 velocity = [1, 64]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_Cs3_1_soft.wav"
+file = "samples/banjo/banjo_Cs3_1_soft.flac"
 root = 49
 keys = [48, 49]
 velocity = [1, 64]
@@ -115,7 +115,7 @@ round_robin = [1, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_Cs3_2_soft.wav"
+file = "samples/banjo/banjo_Cs3_2_soft.flac"
 root = 49
 keys = [48, 49]
 velocity = [1, 64]
@@ -123,35 +123,35 @@ round_robin = [2, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_D3_1_soft.wav"
+file = "samples/banjo/banjo_D3_1_soft.flac"
 root = 50
 keys = [50, 50]
 velocity = [1, 64]
 tune = -51
 
 [[region]]
-file = "samples/banjo/banjo_Ds3_1_soft.wav"
+file = "samples/banjo/banjo_Ds3_1_soft.flac"
 root = 51
 keys = [51, 51]
 velocity = [1, 64]
 tune = -46
 
 [[region]]
-file = "samples/banjo/banjo_E3_1_soft.wav"
+file = "samples/banjo/banjo_E3_1_soft.flac"
 root = 52
 keys = [52, 52]
 velocity = [1, 64]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_F3_1_soft.wav"
+file = "samples/banjo/banjo_F3_1_soft.flac"
 root = 53
 keys = [53, 53]
 velocity = [1, 64]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_Fs3_1_soft.wav"
+file = "samples/banjo/banjo_Fs3_1_soft.flac"
 root = 54
 keys = [54, 54]
 velocity = [1, 64]
@@ -159,7 +159,7 @@ round_robin = [1, 2]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_Fs3_2_soft.wav"
+file = "samples/banjo/banjo_Fs3_2_soft.flac"
 root = 54
 keys = [54, 54]
 velocity = [1, 64]
@@ -167,7 +167,7 @@ round_robin = [2, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_G3_1_soft.wav"
+file = "samples/banjo/banjo_G3_1_soft.flac"
 root = 55
 keys = [55, 55]
 velocity = [1, 64]
@@ -175,7 +175,7 @@ round_robin = [1, 2]
 tune = -57
 
 [[region]]
-file = "samples/banjo/banjo_G3_2_soft.wav"
+file = "samples/banjo/banjo_G3_2_soft.flac"
 root = 55
 keys = [55, 55]
 velocity = [1, 64]
@@ -183,7 +183,7 @@ round_robin = [2, 2]
 tune = -17
 
 [[region]]
-file = "samples/banjo/banjo_Gs3_1_soft.wav"
+file = "samples/banjo/banjo_Gs3_1_soft.flac"
 root = 56
 keys = [56, 56]
 velocity = [1, 64]
@@ -191,7 +191,7 @@ round_robin = [1, 2]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_Gs3_2_soft.wav"
+file = "samples/banjo/banjo_Gs3_2_soft.flac"
 root = 56
 keys = [56, 56]
 velocity = [1, 64]
@@ -199,7 +199,7 @@ round_robin = [2, 2]
 tune = -49
 
 [[region]]
-file = "samples/banjo/banjo_A3_1_soft.wav"
+file = "samples/banjo/banjo_A3_1_soft.flac"
 root = 57
 keys = [57, 57]
 velocity = [1, 64]
@@ -207,7 +207,7 @@ round_robin = [1, 2]
 tune = -44
 
 [[region]]
-file = "samples/banjo/banjo_A3_2_soft.wav"
+file = "samples/banjo/banjo_A3_2_soft.flac"
 root = 57
 keys = [57, 57]
 velocity = [1, 64]
@@ -215,7 +215,7 @@ round_robin = [2, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_As3_1_soft.wav"
+file = "samples/banjo/banjo_As3_1_soft.flac"
 root = 58
 keys = [58, 58]
 velocity = [1, 64]
@@ -223,7 +223,7 @@ round_robin = [1, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_As3_2_soft.wav"
+file = "samples/banjo/banjo_As3_2_soft.flac"
 root = 58
 keys = [58, 58]
 velocity = [1, 64]
@@ -231,7 +231,7 @@ round_robin = [2, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_B3_1_soft.wav"
+file = "samples/banjo/banjo_B3_1_soft.flac"
 root = 59
 keys = [59, 59]
 velocity = [1, 64]
@@ -239,7 +239,7 @@ round_robin = [1, 2]
 tune = -35
 
 [[region]]
-file = "samples/banjo/banjo_B3_2_soft.wav"
+file = "samples/banjo/banjo_B3_2_soft.flac"
 root = 59
 keys = [59, 59]
 velocity = [1, 64]
@@ -247,21 +247,21 @@ round_robin = [2, 2]
 tune = -35
 
 [[region]]
-file = "samples/banjo/banjo_C4_1_soft.wav"
+file = "samples/banjo/banjo_C4_1_soft.flac"
 root = 60
 keys = [60, 60]
 velocity = [1, 64]
 tune = -32
 
 [[region]]
-file = "samples/banjo/banjo_Cs4_1_soft.wav"
+file = "samples/banjo/banjo_Cs4_1_soft.flac"
 root = 61
 keys = [61, 61]
 velocity = [1, 64]
 tune = -38
 
 [[region]]
-file = "samples/banjo/banjo_Ds4_1_soft.wav"
+file = "samples/banjo/banjo_Ds4_1_soft.flac"
 root = 63
 keys = [62, 64]
 velocity = [1, 64]
@@ -269,7 +269,7 @@ round_robin = [1, 2]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_Ds4_2_soft.wav"
+file = "samples/banjo/banjo_Ds4_2_soft.flac"
 root = 63
 keys = [62, 64]
 velocity = [1, 64]
@@ -277,14 +277,14 @@ round_robin = [2, 2]
 tune = -15
 
 [[region]]
-file = "samples/banjo/banjo_G4_1_soft.wav"
+file = "samples/banjo/banjo_G4_1_soft.flac"
 root = 67
 keys = [65, 67]
 velocity = [1, 64]
 tune = -9
 
 [[region]]
-file = "samples/banjo/banjo_Gs4_1_soft.wav"
+file = "samples/banjo/banjo_Gs4_1_soft.flac"
 root = 68
 keys = [68, 68]
 velocity = [1, 64]
@@ -292,7 +292,7 @@ round_robin = [1, 2]
 tune = -26
 
 [[region]]
-file = "samples/banjo/banjo_Gs4_2_soft.wav"
+file = "samples/banjo/banjo_Gs4_2_soft.flac"
 root = 68
 keys = [68, 68]
 velocity = [1, 64]
@@ -300,42 +300,42 @@ round_robin = [2, 2]
 tune = -35
 
 [[region]]
-file = "samples/banjo/banjo_As4_1_soft.wav"
+file = "samples/banjo/banjo_As4_1_soft.flac"
 root = 70
 keys = [69, 70]
 velocity = [1, 64]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_B4_1_soft.wav"
+file = "samples/banjo/banjo_B4_1_soft.flac"
 root = 71
 keys = [71, 74]
 velocity = [1, 64]
 tune = -8
 
 [[region]]
-file = "samples/banjo/banjo_Ds2_1.wav"
+file = "samples/banjo/banjo_Ds2_1.flac"
 root = 39
 keys = [38, 39]
 velocity = [65, 127]
 tune = -33
 
 [[region]]
-file = "samples/banjo/banjo_E2_1.wav"
+file = "samples/banjo/banjo_E2_1.flac"
 root = 40
 keys = [40, 40]
 velocity = [65, 127]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_F2_1.wav"
+file = "samples/banjo/banjo_F2_1.flac"
 root = 41
 keys = [41, 41]
 velocity = [65, 127]
 tune = -47
 
 [[region]]
-file = "samples/banjo/banjo_Fs2_1.wav"
+file = "samples/banjo/banjo_Fs2_1.flac"
 root = 42
 keys = [42, 42]
 velocity = [65, 127]
@@ -343,7 +343,7 @@ round_robin = [1, 2]
 tune = -48
 
 [[region]]
-file = "samples/banjo/banjo_Fs2_2.wav"
+file = "samples/banjo/banjo_Fs2_2.flac"
 root = 42
 keys = [42, 42]
 velocity = [65, 127]
@@ -351,14 +351,14 @@ round_robin = [2, 2]
 tune = -49
 
 [[region]]
-file = "samples/banjo/banjo_G2_1.wav"
+file = "samples/banjo/banjo_G2_1.flac"
 root = 43
 keys = [43, 43]
 velocity = [65, 127]
 tune = -47
 
 [[region]]
-file = "samples/banjo/banjo_Gs2_1.wav"
+file = "samples/banjo/banjo_Gs2_1.flac"
 root = 44
 keys = [44, 44]
 velocity = [65, 127]
@@ -366,7 +366,7 @@ round_robin = [1, 2]
 tune = -39
 
 [[region]]
-file = "samples/banjo/banjo_Gs2_2.wav"
+file = "samples/banjo/banjo_Gs2_2.flac"
 root = 44
 keys = [44, 44]
 velocity = [65, 127]
@@ -374,7 +374,7 @@ round_robin = [2, 2]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_A2_1.wav"
+file = "samples/banjo/banjo_A2_1.flac"
 root = 45
 keys = [45, 45]
 velocity = [65, 127]
@@ -382,7 +382,7 @@ round_robin = [1, 2]
 tune = -53
 
 [[region]]
-file = "samples/banjo/banjo_A2_2.wav"
+file = "samples/banjo/banjo_A2_2.flac"
 root = 45
 keys = [45, 45]
 velocity = [65, 127]
@@ -390,21 +390,21 @@ round_robin = [2, 2]
 tune = -33
 
 [[region]]
-file = "samples/banjo/banjo_As2_1.wav"
+file = "samples/banjo/banjo_As2_1.flac"
 root = 46
 keys = [46, 46]
 velocity = [65, 127]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_B2_1.wav"
+file = "samples/banjo/banjo_B2_1.flac"
 root = 47
 keys = [47, 47]
 velocity = [65, 127]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_Cs3_1.wav"
+file = "samples/banjo/banjo_Cs3_1.flac"
 root = 49
 keys = [48, 49]
 velocity = [65, 127]
@@ -412,7 +412,7 @@ round_robin = [1, 2]
 tune = -42
 
 [[region]]
-file = "samples/banjo/banjo_Cs3_2.wav"
+file = "samples/banjo/banjo_Cs3_2.flac"
 root = 49
 keys = [48, 49]
 velocity = [65, 127]
@@ -420,35 +420,35 @@ round_robin = [2, 2]
 tune = -42
 
 [[region]]
-file = "samples/banjo/banjo_D3_1.wav"
+file = "samples/banjo/banjo_D3_1.flac"
 root = 50
 keys = [50, 50]
 velocity = [65, 127]
 tune = -51
 
 [[region]]
-file = "samples/banjo/banjo_Ds3_1.wav"
+file = "samples/banjo/banjo_Ds3_1.flac"
 root = 51
 keys = [51, 51]
 velocity = [65, 127]
 tune = -46
 
 [[region]]
-file = "samples/banjo/banjo_E3_1.wav"
+file = "samples/banjo/banjo_E3_1.flac"
 root = 52
 keys = [52, 52]
 velocity = [65, 127]
 tune = -43
 
 [[region]]
-file = "samples/banjo/banjo_F3_1.wav"
+file = "samples/banjo/banjo_F3_1.flac"
 root = 53
 keys = [53, 53]
 velocity = [65, 127]
 tune = -42
 
 [[region]]
-file = "samples/banjo/banjo_Fs3_1.wav"
+file = "samples/banjo/banjo_Fs3_1.flac"
 root = 54
 keys = [54, 54]
 velocity = [65, 127]
@@ -456,7 +456,7 @@ round_robin = [1, 2]
 tune = -44
 
 [[region]]
-file = "samples/banjo/banjo_Fs3_2.wav"
+file = "samples/banjo/banjo_Fs3_2.flac"
 root = 54
 keys = [54, 54]
 velocity = [65, 127]
@@ -464,7 +464,7 @@ round_robin = [2, 2]
 tune = -42
 
 [[region]]
-file = "samples/banjo/banjo_G3_1.wav"
+file = "samples/banjo/banjo_G3_1.flac"
 root = 55
 keys = [55, 55]
 velocity = [65, 127]
@@ -472,7 +472,7 @@ round_robin = [1, 2]
 tune = -57
 
 [[region]]
-file = "samples/banjo/banjo_G3_2.wav"
+file = "samples/banjo/banjo_G3_2.flac"
 root = 55
 keys = [55, 55]
 velocity = [65, 127]
@@ -480,7 +480,7 @@ round_robin = [2, 2]
 tune = -17
 
 [[region]]
-file = "samples/banjo/banjo_Gs3_1.wav"
+file = "samples/banjo/banjo_Gs3_1.flac"
 root = 56
 keys = [56, 56]
 velocity = [65, 127]
@@ -488,7 +488,7 @@ round_robin = [1, 2]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_Gs3_2.wav"
+file = "samples/banjo/banjo_Gs3_2.flac"
 root = 56
 keys = [56, 56]
 velocity = [65, 127]
@@ -496,7 +496,7 @@ round_robin = [2, 2]
 tune = -49
 
 [[region]]
-file = "samples/banjo/banjo_A3_1.wav"
+file = "samples/banjo/banjo_A3_1.flac"
 root = 57
 keys = [57, 57]
 velocity = [65, 127]
@@ -504,7 +504,7 @@ round_robin = [1, 2]
 tune = -45
 
 [[region]]
-file = "samples/banjo/banjo_A3_2.wav"
+file = "samples/banjo/banjo_A3_2.flac"
 root = 57
 keys = [57, 57]
 velocity = [65, 127]
@@ -512,7 +512,7 @@ round_robin = [2, 2]
 tune = -42
 
 [[region]]
-file = "samples/banjo/banjo_As3_1.wav"
+file = "samples/banjo/banjo_As3_1.flac"
 root = 58
 keys = [58, 58]
 velocity = [65, 127]
@@ -520,7 +520,7 @@ round_robin = [1, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_As3_2.wav"
+file = "samples/banjo/banjo_As3_2.flac"
 root = 58
 keys = [58, 58]
 velocity = [65, 127]
@@ -528,7 +528,7 @@ round_robin = [2, 2]
 tune = -41
 
 [[region]]
-file = "samples/banjo/banjo_B3_1.wav"
+file = "samples/banjo/banjo_B3_1.flac"
 root = 59
 keys = [59, 59]
 velocity = [65, 127]
@@ -536,7 +536,7 @@ round_robin = [1, 2]
 tune = -36
 
 [[region]]
-file = "samples/banjo/banjo_B3_2.wav"
+file = "samples/banjo/banjo_B3_2.flac"
 root = 59
 keys = [59, 59]
 velocity = [65, 127]
@@ -544,21 +544,21 @@ round_robin = [2, 2]
 tune = -36
 
 [[region]]
-file = "samples/banjo/banjo_C4_1.wav"
+file = "samples/banjo/banjo_C4_1.flac"
 root = 60
 keys = [60, 60]
 velocity = [65, 127]
 tune = -33
 
 [[region]]
-file = "samples/banjo/banjo_Cs4_1.wav"
+file = "samples/banjo/banjo_Cs4_1.flac"
 root = 61
 keys = [61, 61]
 velocity = [65, 127]
 tune = -38
 
 [[region]]
-file = "samples/banjo/banjo_Ds4_1.wav"
+file = "samples/banjo/banjo_Ds4_1.flac"
 root = 63
 keys = [62, 64]
 velocity = [65, 127]
@@ -566,7 +566,7 @@ round_robin = [1, 2]
 tune = -44
 
 [[region]]
-file = "samples/banjo/banjo_Ds4_2.wav"
+file = "samples/banjo/banjo_Ds4_2.flac"
 root = 63
 keys = [62, 64]
 velocity = [65, 127]
@@ -574,14 +574,14 @@ round_robin = [2, 2]
 tune = -15
 
 [[region]]
-file = "samples/banjo/banjo_G4_1.wav"
+file = "samples/banjo/banjo_G4_1.flac"
 root = 67
 keys = [65, 67]
 velocity = [65, 127]
 tune = -9
 
 [[region]]
-file = "samples/banjo/banjo_Gs4_1.wav"
+file = "samples/banjo/banjo_Gs4_1.flac"
 root = 68
 keys = [68, 68]
 velocity = [65, 127]
@@ -589,7 +589,7 @@ round_robin = [1, 2]
 tune = -26
 
 [[region]]
-file = "samples/banjo/banjo_Gs4_2.wav"
+file = "samples/banjo/banjo_Gs4_2.flac"
 root = 68
 keys = [68, 68]
 velocity = [65, 127]
@@ -597,14 +597,14 @@ round_robin = [2, 2]
 tune = -36
 
 [[region]]
-file = "samples/banjo/banjo_As4_1.wav"
+file = "samples/banjo/banjo_As4_1.flac"
 root = 70
 keys = [69, 70]
 velocity = [65, 127]
 tune = -50
 
 [[region]]
-file = "samples/banjo/banjo_B4_1.wav"
+file = "samples/banjo/banjo_B4_1.flac"
 root = 71
 keys = [71, 74]
 velocity = [65, 127]

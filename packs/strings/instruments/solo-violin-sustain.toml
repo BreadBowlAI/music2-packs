@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G3-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G3-v1-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [1, 63]
@@ -22,7 +22,7 @@ loop = [60121, 104305]
 volume = -19.08
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G3-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G3-v2-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [64, 127]
@@ -30,7 +30,7 @@ loop = [50970, 104083]
 volume = -12.9
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A3-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A3-v1-1.flac"
 root = 57
 keys = [56, 58]
 velocity = [1, 63]
@@ -38,7 +38,7 @@ loop = [62783, 120613]
 volume = -23.06
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A3-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A3-v2-1.flac"
 root = 57
 keys = [56, 58]
 velocity = [64, 127]
@@ -46,7 +46,7 @@ loop = [63831, 116205]
 volume = -14.34
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C4-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C4-v1-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [1, 63]
@@ -55,7 +55,7 @@ tune = -22
 volume = -16.4
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C4-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C4-v2-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [64, 127]
@@ -64,7 +64,7 @@ tune = -9
 volume = -9.81
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E4-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E4-v1-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [1, 63]
@@ -73,7 +73,7 @@ tune = -5
 volume = -17.03
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E4-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E4-v2-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [64, 127]
@@ -81,7 +81,7 @@ loop = [38802, 112899]
 volume = -10.55
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G4-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G4-v1-1.flac"
 root = 67
 keys = [66, 67]
 velocity = [1, 63]
@@ -89,7 +89,7 @@ loop = [101051, 148839]
 volume = -19.46
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G4-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G4-v2-1.flac"
 root = 67
 keys = [66, 67]
 velocity = [64, 127]
@@ -97,7 +97,7 @@ loop = [60228, 109593]
 volume = -13.75
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A4-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A4-v1-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [1, 63]
@@ -106,7 +106,7 @@ tune = 6
 volume = -18.5
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A4-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A4-v2-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [64, 127]
@@ -115,7 +115,7 @@ tune = -14
 volume = -9.51
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C5-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C5-v1-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -123,7 +123,7 @@ loop = [70246, 127449]
 volume = -18.24
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C5-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C5-v2-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -131,7 +131,7 @@ loop = [15989, 67717]
 volume = -13.42
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E5-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E5-v1-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -140,7 +140,7 @@ tune = -5
 volume = -20.54
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E5-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E5-v2-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -149,7 +149,7 @@ tune = -16
 volume = -12.72
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G5-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G5-v1-1.flac"
 root = 79
 keys = [78, 79]
 velocity = [1, 63]
@@ -157,7 +157,7 @@ loop = [200533, 255569]
 volume = -19.22
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G5-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G5-v2-1.flac"
 root = 79
 keys = [78, 79]
 velocity = [64, 127]
@@ -165,7 +165,7 @@ loop = [53950, 107389]
 volume = -11.87
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A5-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A5-v1-1.flac"
 root = 81
 keys = [80, 82]
 velocity = [1, 63]
@@ -173,7 +173,7 @@ loop = [98281, 145547]
 volume = -18.87
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A5-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A5-v2-1.flac"
 root = 81
 keys = [80, 82]
 velocity = [64, 127]
@@ -182,7 +182,7 @@ tune = 6
 volume = -9.96
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C6-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C6-v1-1.flac"
 root = 84
 keys = [83, 85]
 velocity = [1, 63]
@@ -191,7 +191,7 @@ tune = 10
 volume = -17.35
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C6-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C6-v2-1.flac"
 root = 84
 keys = [83, 85]
 velocity = [64, 127]
@@ -200,7 +200,7 @@ tune = 20
 volume = -9.97
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E6-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E6-v1-1.flac"
 root = 88
 keys = [86, 89]
 velocity = [1, 63]
@@ -209,7 +209,7 @@ tune = -10
 volume = -20.78
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-E6-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-E6-v2-1.flac"
 root = 88
 keys = [86, 89]
 velocity = [64, 127]
@@ -218,7 +218,7 @@ tune = -7
 volume = -12.64
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G6-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G6-v1-1.flac"
 root = 91
 keys = [90, 91]
 velocity = [1, 63]
@@ -227,7 +227,7 @@ tune = -9
 volume = -22.74
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-G6-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-G6-v2-1.flac"
 root = 91
 keys = [90, 91]
 velocity = [64, 127]
@@ -236,7 +236,7 @@ tune = -9
 volume = -12.87
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A6-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A6-v1-1.flac"
 root = 93
 keys = [92, 94]
 velocity = [1, 63]
@@ -244,7 +244,7 @@ loop = [123334, 159889]
 volume = -18.31
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-A6-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-A6-v2-1.flac"
 root = 93
 keys = [92, 94]
 velocity = [64, 127]
@@ -253,7 +253,7 @@ tune = -9
 volume = -13.22
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C7-v1-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C7-v1-1.flac"
 root = 96
 keys = [95, 98]
 velocity = [1, 63]
@@ -262,7 +262,7 @@ tune = -7
 volume = -22.27
 
 [[region]]
-file = "samples/solo-violin-sustain/solo-violin-sustain-C7-v2-1.wav"
+file = "samples/solo-violin-sustain/solo-violin-sustain-C7-v2-1.flac"
 root = 96
 keys = [95, 98]
 velocity = [64, 127]

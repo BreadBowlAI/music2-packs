@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-C2-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-C2-v1-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [1, 63]
@@ -22,7 +22,7 @@ loop = [143197, 214777]
 volume = -8.69
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-C2-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-C2-v2-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [64, 127]
@@ -30,7 +30,7 @@ loop = [108401, 161641]
 volume = -3.83
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-E2-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-E2-v1-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [1, 63]
@@ -40,7 +40,7 @@ tune = 10
 volume = -12.63
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-E2-v1-2.wav"
+file = "samples/cellos-sustain/cellos-sustain-E2-v1-2.flac"
 root = 40
 keys = [38, 41]
 velocity = [1, 63]
@@ -50,7 +50,7 @@ tune = 10
 volume = -11.13
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-E2-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-E2-v2-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [64, 127]
@@ -59,7 +59,7 @@ tune = 5
 volume = -3.93
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-G2-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-G2-v1-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [1, 63]
@@ -67,7 +67,7 @@ loop = [38958, 84913]
 volume = -11.4
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-G2-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-G2-v2-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [64, 127]
@@ -75,7 +75,7 @@ loop = [31283, 76755]
 volume = -5.2
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-B2-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-B2-v1-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [1, 63]
@@ -83,7 +83,7 @@ loop = [48361, 129023]
 volume = -11.76
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-B2-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-B2-v2-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [64, 127]
@@ -92,7 +92,7 @@ tune = -6
 volume = -5.04
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-D3-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-D3-v1-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 63]
@@ -100,7 +100,7 @@ loop = [34099, 97919]
 volume = -10.48
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-D3-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-D3-v2-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [64, 127]
@@ -108,7 +108,7 @@ loop = [49322, 94387]
 volume = -3.85
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-F3-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-F3-v1-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 63]
@@ -116,7 +116,7 @@ loop = [123689, 192497]
 volume = -10.99
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-F3-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-F3-v2-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [64, 127]
@@ -125,7 +125,7 @@ tune = 6
 volume = -3.65
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-A3-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-A3-v1-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [1, 63]
@@ -133,7 +133,7 @@ loop = [44069, 116427]
 volume = -13.87
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-A3-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-A3-v2-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [64, 127]
@@ -141,7 +141,7 @@ loop = [32820, 115325]
 volume = -4.59
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-C4-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-C4-v1-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [1, 63]
@@ -149,7 +149,7 @@ loop = [33954, 102763]
 volume = -10.92
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-C4-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-C4-v2-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [64, 127]
@@ -157,7 +157,7 @@ loop = [36558, 110917]
 volume = -4.23
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-E4-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-E4-v1-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [1, 63]
@@ -165,7 +165,7 @@ loop = [24388, 92183]
 volume = -10
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-E4-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-E4-v2-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [64, 127]
@@ -174,7 +174,7 @@ tune = 13
 volume = -3.43
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-G4-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-G4-v1-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 63]
@@ -182,7 +182,7 @@ loop = [72754, 130757]
 volume = -12.03
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-G4-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-G4-v2-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [64, 127]
@@ -191,7 +191,7 @@ tune = -7
 volume = -4.1
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-B4-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-B4-v1-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [1, 63]
@@ -199,7 +199,7 @@ loop = [43662, 116427]
 volume = -12.62
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-B4-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-B4-v2-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [64, 127]
@@ -207,7 +207,7 @@ loop = [74004, 119733]
 volume = -6
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-D5-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-D5-v1-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [1, 63]
@@ -215,7 +215,7 @@ loop = [44074, 129433]
 volume = -13.77
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-D5-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-D5-v2-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [64, 127]
@@ -224,7 +224,7 @@ tune = 6
 volume = -7.07
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-F5-v1-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-F5-v1-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [1, 63]
@@ -232,7 +232,7 @@ loop = [79985, 129435]
 volume = -14.06
 
 [[region]]
-file = "samples/cellos-sustain/cellos-sustain-F5-v2-1.wav"
+file = "samples/cellos-sustain/cellos-sustain-F5-v2-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [64, 127]

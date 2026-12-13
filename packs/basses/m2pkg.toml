@@ -1,6 +1,6 @@
 [package]
 name = "@m2/basses"
-version = "0.1.0"
+version = "0.1.1"
 license = "CC0-1.0"
 description = "Recorded basses: a solid-body and a hollow-body bass played with the fingers, a pick bass and an upright bass (CC0)"
 authors = ["Karoryfer Samples (recordings)", "D. Smolken (playing and mapping)", "music2"]

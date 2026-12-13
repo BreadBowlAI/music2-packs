@@ -1,6 +1,6 @@
 [package]
 name = "@m2/guitars"
-version = "0.1.0"
+version = "0.1.1"
 license = "CC0-1.0"
 description = "Recorded guitars: steel-string, nylon, clean electric and 12-string, a 6-string banjo and a ukulele (CC0)"
 authors = ["Meta Open Sound (recordings)", "FreePats (recordings)", "itsclipping (recordings)", "music2"]

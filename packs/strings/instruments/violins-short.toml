@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/violins-short/violins-short-G3-v1-1.wav"
+file = "samples/violins-short/violins-short-G3-v1-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [1, 63]
@@ -23,7 +23,7 @@ tune = -6
 volume = -17.11
 
 [[region]]
-file = "samples/violins-short/violins-short-G3-v1-2.wav"
+file = "samples/violins-short/violins-short-G3-v1-2.flac"
 root = 55
 keys = [53, 55]
 velocity = [1, 63]
@@ -31,7 +31,7 @@ round_robin = [2, 2]
 volume = -17.52
 
 [[region]]
-file = "samples/violins-short/violins-short-G3-v2-1.wav"
+file = "samples/violins-short/violins-short-G3-v2-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [64, 127]
@@ -39,7 +39,7 @@ round_robin = [1, 2]
 volume = -17.68
 
 [[region]]
-file = "samples/violins-short/violins-short-G3-v2-2.wav"
+file = "samples/violins-short/violins-short-G3-v2-2.flac"
 root = 55
 keys = [53, 55]
 velocity = [64, 127]
@@ -48,7 +48,7 @@ tune = 7
 volume = -14.91
 
 [[region]]
-file = "samples/violins-short/violins-short-A3-v1-1.wav"
+file = "samples/violins-short/violins-short-A3-v1-1.flac"
 root = 57
 keys = [56, 57]
 velocity = [1, 63]
@@ -56,7 +56,7 @@ round_robin = [1, 2]
 volume = -16.55
 
 [[region]]
-file = "samples/violins-short/violins-short-A3-v1-2.wav"
+file = "samples/violins-short/violins-short-A3-v1-2.flac"
 root = 57
 keys = [56, 57]
 velocity = [1, 63]
@@ -64,7 +64,7 @@ round_robin = [2, 2]
 volume = -19.96
 
 [[region]]
-file = "samples/violins-short/violins-short-A3-v2-1.wav"
+file = "samples/violins-short/violins-short-A3-v2-1.flac"
 root = 57
 keys = [56, 57]
 velocity = [64, 127]
@@ -72,7 +72,7 @@ round_robin = [1, 2]
 volume = -13.53
 
 [[region]]
-file = "samples/violins-short/violins-short-A3-v2-2.wav"
+file = "samples/violins-short/violins-short-A3-v2-2.flac"
 root = 57
 keys = [56, 57]
 velocity = [64, 127]
@@ -81,7 +81,7 @@ tune = 8
 volume = -10.03
 
 [[region]]
-file = "samples/violins-short/violins-short-B3-v1-1.wav"
+file = "samples/violins-short/violins-short-B3-v1-1.flac"
 root = 59
 keys = [58, 60]
 velocity = [1, 63]
@@ -90,7 +90,7 @@ tune = 24
 volume = -14.38
 
 [[region]]
-file = "samples/violins-short/violins-short-B3-v1-2.wav"
+file = "samples/violins-short/violins-short-B3-v1-2.flac"
 root = 59
 keys = [58, 60]
 velocity = [1, 63]
@@ -99,7 +99,7 @@ tune = 20
 volume = -14.77
 
 [[region]]
-file = "samples/violins-short/violins-short-B3-v2-1.wav"
+file = "samples/violins-short/violins-short-B3-v2-1.flac"
 root = 59
 keys = [58, 60]
 velocity = [64, 127]
@@ -108,7 +108,7 @@ tune = 16
 volume = -10.12
 
 [[region]]
-file = "samples/violins-short/violins-short-B3-v2-2.wav"
+file = "samples/violins-short/violins-short-B3-v2-2.flac"
 root = 59
 keys = [58, 60]
 velocity = [64, 127]
@@ -117,7 +117,7 @@ tune = 17
 volume = -7.78
 
 [[region]]
-file = "samples/violins-short/violins-short-D4-v1-1.wav"
+file = "samples/violins-short/violins-short-D4-v1-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 63]
@@ -126,7 +126,7 @@ tune = 10
 volume = -22.44
 
 [[region]]
-file = "samples/violins-short/violins-short-D4-v1-2.wav"
+file = "samples/violins-short/violins-short-D4-v1-2.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 63]
@@ -135,7 +135,7 @@ tune = 16
 volume = -17.38
 
 [[region]]
-file = "samples/violins-short/violins-short-D4-v2-1.wav"
+file = "samples/violins-short/violins-short-D4-v2-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [64, 127]
@@ -143,7 +143,7 @@ round_robin = [1, 2]
 volume = -10.51
 
 [[region]]
-file = "samples/violins-short/violins-short-D4-v2-2.wav"
+file = "samples/violins-short/violins-short-D4-v2-2.flac"
 root = 62
 keys = [61, 63]
 velocity = [64, 127]
@@ -151,7 +151,7 @@ round_robin = [2, 2]
 volume = -12.41
 
 [[region]]
-file = "samples/violins-short/violins-short-F#4-v1-1.wav"
+file = "samples/violins-short/violins-short-F#4-v1-1.flac"
 root = 66
 keys = [64, 67]
 velocity = [1, 63]
@@ -159,7 +159,7 @@ round_robin = [1, 2]
 volume = -21.5
 
 [[region]]
-file = "samples/violins-short/violins-short-F#4-v1-2.wav"
+file = "samples/violins-short/violins-short-F#4-v1-2.flac"
 root = 66
 keys = [64, 67]
 velocity = [1, 63]
@@ -168,7 +168,7 @@ tune = -16
 volume = -17.42
 
 [[region]]
-file = "samples/violins-short/violins-short-F#4-v2-1.wav"
+file = "samples/violins-short/violins-short-F#4-v2-1.flac"
 root = 66
 keys = [64, 67]
 velocity = [64, 127]
@@ -176,7 +176,7 @@ round_robin = [1, 2]
 volume = -12.63
 
 [[region]]
-file = "samples/violins-short/violins-short-F#4-v2-2.wav"
+file = "samples/violins-short/violins-short-F#4-v2-2.flac"
 root = 66
 keys = [64, 67]
 velocity = [64, 127]
@@ -185,7 +185,7 @@ tune = 13
 volume = -12.86
 
 [[region]]
-file = "samples/violins-short/violins-short-A4-v1-1.wav"
+file = "samples/violins-short/violins-short-A4-v1-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [1, 63]
@@ -193,7 +193,7 @@ round_robin = [1, 2]
 volume = -20.31
 
 [[region]]
-file = "samples/violins-short/violins-short-A4-v1-2.wav"
+file = "samples/violins-short/violins-short-A4-v1-2.flac"
 root = 69
 keys = [68, 70]
 velocity = [1, 63]
@@ -201,7 +201,7 @@ round_robin = [2, 2]
 volume = -20.97
 
 [[region]]
-file = "samples/violins-short/violins-short-A4-v2-1.wav"
+file = "samples/violins-short/violins-short-A4-v2-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [64, 127]
@@ -209,7 +209,7 @@ round_robin = [1, 2]
 volume = -11.66
 
 [[region]]
-file = "samples/violins-short/violins-short-A4-v2-2.wav"
+file = "samples/violins-short/violins-short-A4-v2-2.flac"
 root = 69
 keys = [68, 70]
 velocity = [64, 127]
@@ -218,7 +218,7 @@ tune = -7
 volume = -12.91
 
 [[region]]
-file = "samples/violins-short/violins-short-C5-v1-1.wav"
+file = "samples/violins-short/violins-short-C5-v1-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -226,7 +226,7 @@ round_robin = [1, 2]
 volume = -17.25
 
 [[region]]
-file = "samples/violins-short/violins-short-C5-v1-2.wav"
+file = "samples/violins-short/violins-short-C5-v1-2.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -235,7 +235,7 @@ tune = -10
 volume = -18.45
 
 [[region]]
-file = "samples/violins-short/violins-short-C5-v2-1.wav"
+file = "samples/violins-short/violins-short-C5-v2-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -244,7 +244,7 @@ tune = 8
 volume = -10.2
 
 [[region]]
-file = "samples/violins-short/violins-short-C5-v2-2.wav"
+file = "samples/violins-short/violins-short-C5-v2-2.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -253,7 +253,7 @@ tune = -6
 volume = -11.86
 
 [[region]]
-file = "samples/violins-short/violins-short-E5-v1-1.wav"
+file = "samples/violins-short/violins-short-E5-v1-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -261,7 +261,7 @@ round_robin = [1, 2]
 volume = -19.25
 
 [[region]]
-file = "samples/violins-short/violins-short-E5-v1-2.wav"
+file = "samples/violins-short/violins-short-E5-v1-2.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -270,7 +270,7 @@ tune = 6
 volume = -14.06
 
 [[region]]
-file = "samples/violins-short/violins-short-E5-v2-1.wav"
+file = "samples/violins-short/violins-short-E5-v2-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -279,7 +279,7 @@ tune = 9
 volume = -11.49
 
 [[region]]
-file = "samples/violins-short/violins-short-E5-v2-2.wav"
+file = "samples/violins-short/violins-short-E5-v2-2.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -288,7 +288,7 @@ tune = 7
 volume = -13.34
 
 [[region]]
-file = "samples/violins-short/violins-short-G5-v1-1.wav"
+file = "samples/violins-short/violins-short-G5-v1-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [1, 63]
@@ -296,7 +296,7 @@ round_robin = [1, 2]
 volume = -15.26
 
 [[region]]
-file = "samples/violins-short/violins-short-G5-v1-2.wav"
+file = "samples/violins-short/violins-short-G5-v1-2.flac"
 root = 79
 keys = [78, 80]
 velocity = [1, 63]
@@ -304,7 +304,7 @@ round_robin = [2, 2]
 volume = -18.73
 
 [[region]]
-file = "samples/violins-short/violins-short-G5-v2-1.wav"
+file = "samples/violins-short/violins-short-G5-v2-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [64, 127]
@@ -312,7 +312,7 @@ round_robin = [1, 2]
 volume = -10.81
 
 [[region]]
-file = "samples/violins-short/violins-short-G5-v2-2.wav"
+file = "samples/violins-short/violins-short-G5-v2-2.flac"
 root = 79
 keys = [78, 80]
 velocity = [64, 127]
@@ -321,7 +321,7 @@ tune = 6
 volume = -8.53
 
 [[region]]
-file = "samples/violins-short/violins-short-B5-v1-1.wav"
+file = "samples/violins-short/violins-short-B5-v1-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [1, 63]
@@ -330,7 +330,7 @@ tune = -6
 volume = -16.33
 
 [[region]]
-file = "samples/violins-short/violins-short-B5-v1-2.wav"
+file = "samples/violins-short/violins-short-B5-v1-2.flac"
 root = 83
 keys = [81, 84]
 velocity = [1, 63]
@@ -338,7 +338,7 @@ round_robin = [2, 2]
 volume = -15.24
 
 [[region]]
-file = "samples/violins-short/violins-short-B5-v2-1.wav"
+file = "samples/violins-short/violins-short-B5-v2-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [64, 127]
@@ -346,7 +346,7 @@ round_robin = [1, 2]
 volume = -7.65
 
 [[region]]
-file = "samples/violins-short/violins-short-B5-v2-2.wav"
+file = "samples/violins-short/violins-short-B5-v2-2.flac"
 root = 83
 keys = [81, 84]
 velocity = [64, 127]
@@ -355,7 +355,7 @@ tune = -20
 volume = -11.31
 
 [[region]]
-file = "samples/violins-short/violins-short-D6-v1-1.wav"
+file = "samples/violins-short/violins-short-D6-v1-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [1, 63]
@@ -364,7 +364,7 @@ tune = -12
 volume = -17.86
 
 [[region]]
-file = "samples/violins-short/violins-short-D6-v1-2.wav"
+file = "samples/violins-short/violins-short-D6-v1-2.flac"
 root = 86
 keys = [85, 88]
 velocity = [1, 63]
@@ -372,7 +372,7 @@ round_robin = [2, 2]
 volume = -14.55
 
 [[region]]
-file = "samples/violins-short/violins-short-D6-v2-1.wav"
+file = "samples/violins-short/violins-short-D6-v2-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [64, 127]
@@ -381,7 +381,7 @@ tune = -5
 volume = -10.76
 
 [[region]]
-file = "samples/violins-short/violins-short-D6-v2-2.wav"
+file = "samples/violins-short/violins-short-D6-v2-2.flac"
 root = 86
 keys = [85, 88]
 velocity = [64, 127]

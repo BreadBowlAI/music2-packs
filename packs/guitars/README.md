@@ -2,6 +2,9 @@
 
 **In short:** guitars recorded note by note, so they sound like the real instruments: a steel-string acoustic, a nylon-string classical guitar, a clean electric guitar, a 12-string made from the steel-string, a 6-string banjo and a tenor ukulele. Every recording is CC0.
 
+Since 0.1.1 the recordings are FLAC, which is lossless: the very same samples as 0.1.0's WAV files, so a
+song plays the same sound, to the bit, from a download a quarter the size (39 MB, from 167 MB).
+
 In a song: `import { steelGuitar } from "@m2/guitars/instruments";` (each instrument is named by its id
 in camelCase).
 
@@ -9,16 +12,16 @@ in camelCase).
 
 | Instrument | Id | Recorded from | Notes | Velocity layers | Takes (round robin) | Release sounds | Recordings | On disk | In memory |
 |---|---|---|---|---|---|---|---|---|---|
-| Steel-String Guitar | `steel-guitar` | Meta Steel Guitar | D2–D#6 (45 recorded) | 3 | 1 | no | 135 | 60.1 MB | 120 MB |
-| Nylon Guitar | `nylon-guitar` | Meta Nylon Guitar | D2–D6 (44 recorded) | 3 | 1 | no | 132 | 44.8 MB | 90 MB |
-| Electric Guitar | `electric-guitar` | FreePats Electric Guitar FSBS (clean) | B1–D#6 (19 recorded) | 2 | 2 | no | 51 | 51.3 MB | 103 MB |
-| 12-String Guitar | `twelve-string-guitar` | Meta Steel Guitar (doubled) | D2–D#6 (45 recorded) | 3 | 1 | no | 135 (the steel-string guitar's recordings) | 60.1 MB | 120 MB |
-| Banjo | `banjo` | ganjo (itsclipping) | D2–D5 (27 recorded) | 2 | 2 | no | 78 | 5.5 MB | 11 MB |
-| Ukulele | `ukulele` | FreePats Ukulele | A#3–D6 (13 recorded) | 2 | 1 | no | 26 | 4.9 MB | 10 MB |
-| **All** | | | | | | | | **167 MB** | **333 MB** |
+| Steel-String Guitar | `steel-guitar` | Meta Steel Guitar | D2–D#6 (45 recorded) | 3 | 1 | no | 135 | 15.8 MB | 120 MB |
+| Nylon Guitar | `nylon-guitar` | Meta Nylon Guitar | D2–D6 (44 recorded) | 3 | 1 | no | 132 | 10.8 MB | 90 MB |
+| Electric Guitar | `electric-guitar` | FreePats Electric Guitar FSBS (clean) | B1–D#6 (19 recorded) | 2 | 2 | no | 51 | 9.3 MB | 103 MB |
+| 12-String Guitar | `twelve-string-guitar` | Meta Steel Guitar (doubled) | D2–D#6 (45 recorded) | 3 | 1 | no | 135 (the steel-string guitar's recordings) | 15.8 MB | 120 MB |
+| Banjo | `banjo` | ganjo (itsclipping) | D2–D5 (27 recorded) | 2 | 2 | no | 78 | 1.2 MB | 11 MB |
+| Ukulele | `ukulele` | FreePats Ukulele | A#3–D6 (13 recorded) | 2 | 1 | no | 26 | 1.7 MB | 10 MB |
+| **All** | | | | | | | | **39 MB** | **333 MB** |
 
 "Notes" is the keys an instrument plays, and how many notes were recorded: the rest play the nearest recording,
-higher or lower. "In memory" is what music2 holds while a song plays the instrument: every recording decoded whole,
+higher or lower. "On disk" is the FLAC files' size. "In memory" is what music2 holds while a song plays the instrument: every recording decoded whole,
 as 32-bit numbers (gaps #22). The total counts a recording two instruments share once.
 
 ## How they were made
@@ -30,7 +33,7 @@ recordings have 20 to 50 ms of a pick touching the string before it, which made 
 first 1.5 ms faded in, so it starts without a click; the few clicks inside recordings filled from the sound around them; its tail cut where it has fallen about 42 dB (6 s at most), the
 end faded out; its level evened out across the keyboard (a smooth curve, so no note jumps out), and each velocity
 layer placed so it meets the next with a step of under 2.5 dB, velocity adding the rest; 16-bit, mono where the
-two channels were nearly the same (all but the electric guitar).
+two channels were nearly the same (all but the electric guitar); kept as FLAC since 0.1.1 (WAV before).
 
 Velocity changes the tone as well as the level: each layer is a recording played that hard. The banjo and the
 ukulele were recorded at one dynamic only, so their soft layer is the same recording through a gentle low-pass,

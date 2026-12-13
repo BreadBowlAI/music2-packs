@@ -16,174 +16,174 @@ voices = 16
 turns = "key"
 
 [[region]]
-file = "samples/ukulele/ukulele_C4_soft.wav"
+file = "samples/ukulele/ukulele_C4_soft.flac"
 root = 60
 keys = [58, 60]
 velocity = [1, 64]
 tune = -2
 
 [[region]]
-file = "samples/ukulele/ukulele_D4_soft.wav"
+file = "samples/ukulele/ukulele_D4_soft.flac"
 root = 62
 keys = [61, 62]
 velocity = [1, 64]
 tune = -5
 
 [[region]]
-file = "samples/ukulele/ukulele_E4_soft.wav"
+file = "samples/ukulele/ukulele_E4_soft.flac"
 root = 64
 keys = [63, 64]
 velocity = [1, 64]
 
 [[region]]
-file = "samples/ukulele/ukulele_Fs4_soft.wav"
+file = "samples/ukulele/ukulele_Fs4_soft.flac"
 root = 66
 keys = [65, 66]
 velocity = [1, 64]
 tune = -8
 
 [[region]]
-file = "samples/ukulele/ukulele_G4_soft.wav"
+file = "samples/ukulele/ukulele_G4_soft.flac"
 root = 67
 keys = [67, 67]
 velocity = [1, 64]
 
 [[region]]
-file = "samples/ukulele/ukulele_A4_soft.wav"
+file = "samples/ukulele/ukulele_A4_soft.flac"
 root = 69
 keys = [68, 69]
 velocity = [1, 64]
 
 [[region]]
-file = "samples/ukulele/ukulele_B4_soft.wav"
+file = "samples/ukulele/ukulele_B4_soft.flac"
 root = 71
 keys = [70, 71]
 velocity = [1, 64]
 
 [[region]]
-file = "samples/ukulele/ukulele_Cs5_soft.wav"
+file = "samples/ukulele/ukulele_Cs5_soft.flac"
 root = 73
 keys = [72, 73]
 velocity = [1, 64]
 tune = 3
 
 [[region]]
-file = "samples/ukulele/ukulele_Ds5_soft.wav"
+file = "samples/ukulele/ukulele_Ds5_soft.flac"
 root = 75
 keys = [74, 75]
 velocity = [1, 64]
 tune = 4
 
 [[region]]
-file = "samples/ukulele/ukulele_F5_soft.wav"
+file = "samples/ukulele/ukulele_F5_soft.flac"
 root = 77
 keys = [76, 77]
 velocity = [1, 64]
 tune = 5
 
 [[region]]
-file = "samples/ukulele/ukulele_G5_soft.wav"
+file = "samples/ukulele/ukulele_G5_soft.flac"
 root = 79
 keys = [78, 79]
 velocity = [1, 64]
 tune = 7
 
 [[region]]
-file = "samples/ukulele/ukulele_A5_soft.wav"
+file = "samples/ukulele/ukulele_A5_soft.flac"
 root = 81
 keys = [80, 82]
 velocity = [1, 64]
 tune = 9
 
 [[region]]
-file = "samples/ukulele/ukulele_C6_soft.wav"
+file = "samples/ukulele/ukulele_C6_soft.flac"
 root = 84
 keys = [83, 86]
 velocity = [1, 64]
 tune = 3
 
 [[region]]
-file = "samples/ukulele/ukulele_C4.wav"
+file = "samples/ukulele/ukulele_C4.flac"
 root = 60
 keys = [58, 60]
 velocity = [65, 127]
 tune = -2
 
 [[region]]
-file = "samples/ukulele/ukulele_D4.wav"
+file = "samples/ukulele/ukulele_D4.flac"
 root = 62
 keys = [61, 62]
 velocity = [65, 127]
 tune = -5
 
 [[region]]
-file = "samples/ukulele/ukulele_E4.wav"
+file = "samples/ukulele/ukulele_E4.flac"
 root = 64
 keys = [63, 64]
 velocity = [65, 127]
 
 [[region]]
-file = "samples/ukulele/ukulele_Fs4.wav"
+file = "samples/ukulele/ukulele_Fs4.flac"
 root = 66
 keys = [65, 66]
 velocity = [65, 127]
 tune = -8
 
 [[region]]
-file = "samples/ukulele/ukulele_G4.wav"
+file = "samples/ukulele/ukulele_G4.flac"
 root = 67
 keys = [67, 67]
 velocity = [65, 127]
 
 [[region]]
-file = "samples/ukulele/ukulele_A4.wav"
+file = "samples/ukulele/ukulele_A4.flac"
 root = 69
 keys = [68, 69]
 velocity = [65, 127]
 
 [[region]]
-file = "samples/ukulele/ukulele_B4.wav"
+file = "samples/ukulele/ukulele_B4.flac"
 root = 71
 keys = [70, 71]
 velocity = [65, 127]
 
 [[region]]
-file = "samples/ukulele/ukulele_Cs5.wav"
+file = "samples/ukulele/ukulele_Cs5.flac"
 root = 73
 keys = [72, 73]
 velocity = [65, 127]
 tune = 3
 
 [[region]]
-file = "samples/ukulele/ukulele_Ds5.wav"
+file = "samples/ukulele/ukulele_Ds5.flac"
 root = 75
 keys = [74, 75]
 velocity = [65, 127]
 tune = 4
 
 [[region]]
-file = "samples/ukulele/ukulele_F5.wav"
+file = "samples/ukulele/ukulele_F5.flac"
 root = 77
 keys = [76, 77]
 velocity = [65, 127]
 tune = 5
 
 [[region]]
-file = "samples/ukulele/ukulele_G5.wav"
+file = "samples/ukulele/ukulele_G5.flac"
 root = 79
 keys = [78, 79]
 velocity = [65, 127]
 tune = 7
 
 [[region]]
-file = "samples/ukulele/ukulele_A5.wav"
+file = "samples/ukulele/ukulele_A5.flac"
 root = 81
 keys = [80, 82]
 velocity = [65, 127]
 tune = 9
 
 [[region]]
-file = "samples/ukulele/ukulele_C6.wav"
+file = "samples/ukulele/ukulele_C6.flac"
 root = 84
 keys = [83, 86]
 velocity = [65, 127]

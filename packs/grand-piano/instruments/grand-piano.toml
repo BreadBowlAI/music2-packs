@@ -1,1350 +1,2641 @@
-# Made by `m2 pack import-sfz` from Salamander Grand Piano Lite.sfz.
+# Made for music2 from the Salamander Grand Piano V3 (Alexander Holm, CC-BY 3.0), by
+# tools/piano/build.py in https://github.com/BreadBowlAI/music2-packs: 8 of its 16 velocity layers, every
+# recording evened in loudness across the keys and tuned to equal temperament (within 5 cents).
+# velocity = 1: inside a layer the level follows the velocity; the layers' own volumes make the
+# whole curve about 32 x log10(velocity) dB, so velocity 0.5 is about 10 dB under 1.0.
+# release: the dampers stop a note in about 0.35 s once the key is up; the key's own
+# sound as it comes up (Salamander's hammer noise) plays then, 34 dB under.
+# level: as loud as @m2/classic-keys' upright: a note at velocity 0.85 peaks near -12.5 dBFS (the
+# top keys up to -8), a 7-note chord at 0.8 near -4.5 dBFS, a 10-note one near -2; a short phrase
+# plays near -23 LUFS.
 label = "Grand Piano"
 category = "Keys"
-description = "Grand Piano, from an SFZ instrument"
+description = "A Yamaha C5 grand piano, recorded: eight loudness layers from a soft, round touch to a bright, ringing one, with the key's own sound as you let go"
+tags = ["piano", "grand", "acoustic", "keys"]
 engine = "std:sampler"
 mode = "gate"
-# Set by hand after the import: the lite SFZ gives neither. The full Salamander SFZ lets a note go over
-# 1 s (its Release knob where it starts), and its recordings are loud: 8 dB down keeps a loud chord
-# from going over 0 dB.
-level = -8
-release = 1
-velocity = 0.73
-voices = 32
+level = -2
+release = 0.35
+velocity = 1
+voices = 48
 turns = "key"
 
 [[region]]
-file = "samples/A0v4.wav"
+file = "samples/grand-piano/A0-v01.flac"
 root = 21
 keys = [21, 22]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 25.2
+volume = -9.8
 
 [[region]]
-file = "samples/C1v4.wav"
+file = "samples/grand-piano/C1-v01.flac"
 root = 24
 keys = [23, 25]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 24.7
+volume = -9.8
 
 [[region]]
-file = "samples/D#1v4.wav"
+file = "samples/grand-piano/Ds1-v01.flac"
 root = 27
 keys = [26, 28]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 16.7
+volume = -9.8
 
 [[region]]
-file = "samples/F#1v4.wav"
+file = "samples/grand-piano/Fs1-v01.flac"
 root = 30
 keys = [29, 31]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 10.1
+volume = -9.8
 
 [[region]]
-file = "samples/A1v4.wav"
+file = "samples/grand-piano/A1-v01.flac"
 root = 33
 keys = [32, 34]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 6.4
+volume = -9.8
 
 [[region]]
-file = "samples/C2v4.wav"
+file = "samples/grand-piano/C2-v01.flac"
 root = 36
 keys = [35, 37]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 10.3
+volume = -9.8
 
 [[region]]
-file = "samples/D#2v4.wav"
+file = "samples/grand-piano/Ds2-v01.flac"
 root = 39
 keys = [38, 40]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 6.9
+volume = -9.8
 
 [[region]]
-file = "samples/F#2v4.wav"
+file = "samples/grand-piano/Fs2-v01.flac"
 root = 42
 keys = [41, 43]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 4.9
+volume = -9.8
 
 [[region]]
-file = "samples/A2v4.wav"
+file = "samples/grand-piano/A2-v01.flac"
 root = 45
 keys = [44, 46]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 3.4
+volume = -9.8
 
 [[region]]
-file = "samples/C3v4.wav"
+file = "samples/grand-piano/C3-v01.flac"
 root = 48
 keys = [47, 49]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 7.3
+volume = -9.8
 
 [[region]]
-file = "samples/D#3v4.wav"
+file = "samples/grand-piano/Ds3-v01.flac"
 root = 51
 keys = [50, 52]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 2.5
+volume = -9.8
 
 [[region]]
-file = "samples/F#3v4.wav"
+file = "samples/grand-piano/Fs3-v01.flac"
 root = 54
 keys = [53, 55]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 4.9
+volume = -9.8
 
 [[region]]
-file = "samples/A3v4.wav"
+file = "samples/grand-piano/A3-v01.flac"
 root = 57
 keys = [56, 58]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -0.4
+volume = -9.8
 
 [[region]]
-file = "samples/C4v4.wav"
+file = "samples/grand-piano/C4-v01.flac"
 root = 60
 keys = [59, 61]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 1
+volume = -9.8
 
 [[region]]
-file = "samples/D#4v4.wav"
+file = "samples/grand-piano/Ds4-v01.flac"
 root = 63
 keys = [62, 64]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -0.6
+volume = -9.8
 
 [[region]]
-file = "samples/F#4v4.wav"
+file = "samples/grand-piano/Fs4-v01.flac"
 root = 66
 keys = [65, 67]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = 2.8
+volume = -9.8
 
 [[region]]
-file = "samples/A4v4.wav"
+file = "samples/grand-piano/A4-v01.flac"
 root = 69
 keys = [68, 70]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -0.7
+volume = -9.8
 
 [[region]]
-file = "samples/C5v4.wav"
+file = "samples/grand-piano/C5-v01.flac"
 root = 72
 keys = [71, 73]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -2.3
+volume = -9.8
 
 [[region]]
-file = "samples/D#5v4.wav"
+file = "samples/grand-piano/Ds5-v01.flac"
 root = 75
 keys = [74, 76]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -3.4
+volume = -9.8
 
 [[region]]
-file = "samples/F#5v4.wav"
+file = "samples/grand-piano/Fs5-v01.flac"
 root = 78
 keys = [77, 79]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -4
+volume = -9.8
 
 [[region]]
-file = "samples/A5v4.wav"
+file = "samples/grand-piano/A5-v01.flac"
 root = 81
 keys = [80, 82]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -7.4
+volume = -9.8
 
 [[region]]
-file = "samples/C6v4.wav"
+file = "samples/grand-piano/C6-v01.flac"
 root = 84
 keys = [83, 85]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -8.6
+volume = -9.8
 
 [[region]]
-file = "samples/D#6v4.wav"
+file = "samples/grand-piano/Ds6-v01.flac"
 root = 87
 keys = [86, 88]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -11.2
+volume = -9.8
 
 [[region]]
-file = "samples/F#6v4.wav"
+file = "samples/grand-piano/Fs6-v01.flac"
 root = 90
 keys = [89, 91]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -11.8
+volume = -9.8
 
 [[region]]
-file = "samples/A6v4.wav"
+file = "samples/grand-piano/A6-v01.flac"
 root = 93
 keys = [92, 94]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -14.5
+volume = -9.8
 
 [[region]]
-file = "samples/C7v4.wav"
+file = "samples/grand-piano/C7-v01.flac"
 root = 96
 keys = [95, 97]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -23.8
+volume = -9.8
 
 [[region]]
-file = "samples/D#7v4.wav"
+file = "samples/grand-piano/Ds7-v01.flac"
 root = 99
 keys = [98, 100]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -18.8
+volume = -9.8
 
 [[region]]
-file = "samples/F#7v4.wav"
+file = "samples/grand-piano/Fs7-v01.flac"
 root = 102
 keys = [101, 103]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -27.7
+volume = -9.8
 
 [[region]]
-file = "samples/A7v4.wav"
+file = "samples/grand-piano/A7-v01.flac"
 root = 105
 keys = [104, 106]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -39
+volume = -9.8
 
 [[region]]
-file = "samples/C8v4.wav"
+file = "samples/grand-piano/C8-v01.flac"
 root = 108
 keys = [107, 108]
-velocity = [1, 43]
+velocity = [1, 28]
+tune = -99.6
+volume = -9.8
 
 [[region]]
-file = "samples/A0v8.wav"
+file = "samples/grand-piano/A0-v02.flac"
 root = 21
 keys = [21, 22]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 25.2
+volume = -6.82
 
 [[region]]
-file = "samples/C1v8.wav"
+file = "samples/grand-piano/C1-v02.flac"
 root = 24
 keys = [23, 25]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 24.7
+volume = -6.82
 
 [[region]]
-file = "samples/D#1v8.wav"
+file = "samples/grand-piano/Ds1-v02.flac"
 root = 27
 keys = [26, 28]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 16.6
+volume = -6.82
 
 [[region]]
-file = "samples/F#1v8.wav"
+file = "samples/grand-piano/Fs1-v02.flac"
 root = 30
 keys = [29, 31]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 10.2
+volume = -6.82
 
 [[region]]
-file = "samples/A1v8.wav"
+file = "samples/grand-piano/A1-v02.flac"
 root = 33
 keys = [32, 34]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 6.4
+volume = -6.82
 
 [[region]]
-file = "samples/C2v8.wav"
+file = "samples/grand-piano/C2-v02.flac"
 root = 36
 keys = [35, 37]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 10.2
+volume = -6.82
 
 [[region]]
-file = "samples/D#2v8.wav"
+file = "samples/grand-piano/Ds2-v02.flac"
 root = 39
 keys = [38, 40]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 7
+volume = -6.82
 
 [[region]]
-file = "samples/F#2v8.wav"
+file = "samples/grand-piano/Fs2-v02.flac"
 root = 42
 keys = [41, 43]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 4.9
+volume = -6.82
 
 [[region]]
-file = "samples/A2v8.wav"
+file = "samples/grand-piano/A2-v02.flac"
 root = 45
 keys = [44, 46]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 3.1
+volume = -6.82
 
 [[region]]
-file = "samples/C3v8.wav"
+file = "samples/grand-piano/C3-v02.flac"
 root = 48
 keys = [47, 49]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 6
+volume = -6.82
 
 [[region]]
-file = "samples/D#3v8.wav"
+file = "samples/grand-piano/Ds3-v02.flac"
 root = 51
 keys = [50, 52]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 2.5
+volume = -6.82
 
 [[region]]
-file = "samples/F#3v8.wav"
+file = "samples/grand-piano/Fs3-v02.flac"
 root = 54
 keys = [53, 55]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 4.7
+volume = -6.82
 
 [[region]]
-file = "samples/A3v8.wav"
+file = "samples/grand-piano/A3-v02.flac"
 root = 57
 keys = [56, 58]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -0.1
+volume = -6.82
 
 [[region]]
-file = "samples/C4v8.wav"
+file = "samples/grand-piano/C4-v02.flac"
 root = 60
 keys = [59, 61]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 1
+volume = -6.82
 
 [[region]]
-file = "samples/D#4v8.wav"
+file = "samples/grand-piano/Ds4-v02.flac"
 root = 63
 keys = [62, 64]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -0.2
+volume = -6.82
 
 [[region]]
-file = "samples/F#4v8.wav"
+file = "samples/grand-piano/Fs4-v02.flac"
 root = 66
 keys = [65, 67]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = 2.8
+volume = -6.82
 
 [[region]]
-file = "samples/A4v8.wav"
+file = "samples/grand-piano/A4-v02.flac"
 root = 69
 keys = [68, 70]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -0.7
+volume = -6.82
 
 [[region]]
-file = "samples/C5v8.wav"
+file = "samples/grand-piano/C5-v02.flac"
 root = 72
 keys = [71, 73]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -4.1
+volume = -6.82
 
 [[region]]
-file = "samples/D#5v8.wav"
+file = "samples/grand-piano/Ds5-v02.flac"
 root = 75
 keys = [74, 76]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -3.4
+volume = -6.82
 
 [[region]]
-file = "samples/F#5v8.wav"
+file = "samples/grand-piano/Fs5-v02.flac"
 root = 78
 keys = [77, 79]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -4.2
+volume = -6.82
 
 [[region]]
-file = "samples/A5v8.wav"
+file = "samples/grand-piano/A5-v02.flac"
 root = 81
 keys = [80, 82]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -7.4
+volume = -6.82
 
 [[region]]
-file = "samples/C6v8.wav"
+file = "samples/grand-piano/C6-v02.flac"
 root = 84
 keys = [83, 85]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -8.6
+volume = -6.82
 
 [[region]]
-file = "samples/D#6v8.wav"
+file = "samples/grand-piano/Ds6-v02.flac"
 root = 87
 keys = [86, 88]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -11.3
+volume = -6.82
 
 [[region]]
-file = "samples/F#6v8.wav"
+file = "samples/grand-piano/Fs6-v02.flac"
 root = 90
 keys = [89, 91]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -12
+volume = -6.82
 
 [[region]]
-file = "samples/A6v8.wav"
+file = "samples/grand-piano/A6-v02.flac"
 root = 93
 keys = [92, 94]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -15.3
+volume = -6.82
 
 [[region]]
-file = "samples/C7v8.wav"
+file = "samples/grand-piano/C7-v02.flac"
 root = 96
 keys = [95, 97]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -23.7
+volume = -6.82
 
 [[region]]
-file = "samples/D#7v8.wav"
+file = "samples/grand-piano/Ds7-v02.flac"
 root = 99
 keys = [98, 100]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -18.9
+volume = -6.82
 
 [[region]]
-file = "samples/F#7v8.wav"
+file = "samples/grand-piano/Fs7-v02.flac"
 root = 102
 keys = [101, 103]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -27.9
+volume = -6.82
 
 [[region]]
-file = "samples/A7v8.wav"
+file = "samples/grand-piano/A7-v02.flac"
 root = 105
 keys = [104, 106]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -38.9
+volume = -6.82
 
 [[region]]
-file = "samples/C8v8.wav"
+file = "samples/grand-piano/C8-v02.flac"
 root = 108
 keys = [107, 108]
-velocity = [44, 64]
+velocity = [29, 40]
+tune = -99.6
+volume = -6.82
 
 [[region]]
-file = "samples/A0v12.wav"
+file = "samples/grand-piano/A0-v04.flac"
 root = 21
 keys = [21, 22]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 25
+volume = -5.25
 
 [[region]]
-file = "samples/C1v12.wav"
+file = "samples/grand-piano/C1-v04.flac"
 root = 24
 keys = [23, 25]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 24.5
+volume = -5.25
 
 [[region]]
-file = "samples/D#1v12.wav"
+file = "samples/grand-piano/Ds1-v04.flac"
 root = 27
 keys = [26, 28]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 16.6
+volume = -5.25
 
 [[region]]
-file = "samples/F#1v12.wav"
+file = "samples/grand-piano/Fs1-v04.flac"
 root = 30
 keys = [29, 31]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 10.4
+volume = -5.25
 
 [[region]]
-file = "samples/A1v12.wav"
+file = "samples/grand-piano/A1-v04.flac"
 root = 33
 keys = [32, 34]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 6.5
+volume = -5.25
 
 [[region]]
-file = "samples/C2v12.wav"
+file = "samples/grand-piano/C2-v04.flac"
 root = 36
 keys = [35, 37]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 9.4
+volume = -5.25
 
 [[region]]
-file = "samples/D#2v12.wav"
+file = "samples/grand-piano/Ds2-v04.flac"
 root = 39
 keys = [38, 40]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 6.9
+volume = -5.25
 
 [[region]]
-file = "samples/F#2v12.wav"
+file = "samples/grand-piano/Fs2-v04.flac"
 root = 42
 keys = [41, 43]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 4.8
+volume = -5.25
 
 [[region]]
-file = "samples/A2v12.wav"
+file = "samples/grand-piano/A2-v04.flac"
 root = 45
 keys = [44, 46]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 3.1
+volume = -5.25
 
 [[region]]
-file = "samples/C3v12.wav"
+file = "samples/grand-piano/C3-v04.flac"
 root = 48
 keys = [47, 49]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 4.7
+volume = -5.25
 
 [[region]]
-file = "samples/D#3v12.wav"
+file = "samples/grand-piano/Ds3-v04.flac"
 root = 51
 keys = [50, 52]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 2.7
+volume = -5.25
 
 [[region]]
-file = "samples/F#3v12.wav"
+file = "samples/grand-piano/Fs3-v04.flac"
 root = 54
 keys = [53, 55]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 4.7
+volume = -5.25
 
 [[region]]
-file = "samples/A3v12.wav"
+file = "samples/grand-piano/A3-v04.flac"
 root = 57
 keys = [56, 58]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 0.1
+volume = -5.25
 
 [[region]]
-file = "samples/C4v12.wav"
+file = "samples/grand-piano/C4-v04.flac"
 root = 60
 keys = [59, 61]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 1
+volume = -5.25
 
 [[region]]
-file = "samples/D#4v12.wav"
+file = "samples/grand-piano/Ds4-v04.flac"
 root = 63
 keys = [62, 64]
-velocity = [65, 96]
+velocity = [41, 52]
+volume = -5.25
 
 [[region]]
-file = "samples/F#4v12.wav"
+file = "samples/grand-piano/Fs4-v04.flac"
 root = 66
 keys = [65, 67]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = 2.8
+volume = -5.25
 
 [[region]]
-file = "samples/A4v12.wav"
+file = "samples/grand-piano/A4-v04.flac"
 root = 69
 keys = [68, 70]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -0.8
+volume = -5.25
 
 [[region]]
-file = "samples/C5v12.wav"
+file = "samples/grand-piano/C5-v04.flac"
 root = 72
 keys = [71, 73]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -4.1
+volume = -5.25
 
 [[region]]
-file = "samples/D#5v12.wav"
+file = "samples/grand-piano/Ds5-v04.flac"
 root = 75
 keys = [74, 76]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -3.3
+volume = -5.25
 
 [[region]]
-file = "samples/F#5v12.wav"
+file = "samples/grand-piano/Fs5-v04.flac"
 root = 78
 keys = [77, 79]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -4.3
+volume = -5.25
 
 [[region]]
-file = "samples/A5v12.wav"
+file = "samples/grand-piano/A5-v04.flac"
 root = 81
 keys = [80, 82]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -7.2
+volume = -5.25
 
 [[region]]
-file = "samples/C6v12.wav"
+file = "samples/grand-piano/C6-v04.flac"
 root = 84
 keys = [83, 85]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -8.7
+volume = -5.25
 
 [[region]]
-file = "samples/D#6v12.wav"
+file = "samples/grand-piano/Ds6-v04.flac"
 root = 87
 keys = [86, 88]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -6.8
+volume = -5.25
 
 [[region]]
-file = "samples/F#6v12.wav"
+file = "samples/grand-piano/Fs6-v04.flac"
 root = 90
 keys = [89, 91]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -12
+volume = -5.25
 
 [[region]]
-file = "samples/A6v12.wav"
+file = "samples/grand-piano/A6-v04.flac"
 root = 93
 keys = [92, 94]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -15.2
+volume = -5.25
 
 [[region]]
-file = "samples/C7v12.wav"
+file = "samples/grand-piano/C7-v04.flac"
 root = 96
 keys = [95, 97]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -23.6
+volume = -5.25
 
 [[region]]
-file = "samples/D#7v12.wav"
+file = "samples/grand-piano/Ds7-v04.flac"
 root = 99
 keys = [98, 100]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -18.8
+volume = -5.25
 
 [[region]]
-file = "samples/F#7v12.wav"
+file = "samples/grand-piano/Fs7-v04.flac"
 root = 102
 keys = [101, 103]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -27.4
+volume = -5.25
 
 [[region]]
-file = "samples/A7v12.wav"
+file = "samples/grand-piano/A7-v04.flac"
 root = 105
 keys = [104, 106]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -38.7
+volume = -5.25
 
 [[region]]
-file = "samples/C8v12.wav"
+file = "samples/grand-piano/C8-v04.flac"
 root = 108
 keys = [107, 108]
-velocity = [65, 96]
+velocity = [41, 52]
+tune = -99.6
+volume = -5.25
 
 [[region]]
-file = "samples/A0v16.wav"
+file = "samples/grand-piano/A0-v06.flac"
 root = 21
 keys = [21, 22]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 24.9
+volume = -4.01
 
 [[region]]
-file = "samples/C1v16.wav"
+file = "samples/grand-piano/C1-v06.flac"
 root = 24
 keys = [23, 25]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 24.5
+volume = -4.01
 
 [[region]]
-file = "samples/D#1v16.wav"
+file = "samples/grand-piano/Ds1-v06.flac"
 root = 27
 keys = [26, 28]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 16.5
+volume = -4.01
 
 [[region]]
-file = "samples/F#1v16.wav"
+file = "samples/grand-piano/Fs1-v06.flac"
 root = 30
 keys = [29, 31]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 10.3
+volume = -4.01
 
 [[region]]
-file = "samples/A1v16.wav"
+file = "samples/grand-piano/A1-v06.flac"
 root = 33
 keys = [32, 34]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 6.6
+volume = -4.01
 
 [[region]]
-file = "samples/C2v16.wav"
+file = "samples/grand-piano/C2-v06.flac"
 root = 36
 keys = [35, 37]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 9.2
+volume = -4.01
 
 [[region]]
-file = "samples/D#2v16.wav"
+file = "samples/grand-piano/Ds2-v06.flac"
 root = 39
 keys = [38, 40]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 6.8
+volume = -4.01
 
 [[region]]
-file = "samples/F#2v16.wav"
+file = "samples/grand-piano/Fs2-v06.flac"
 root = 42
 keys = [41, 43]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 4.8
+volume = -4.01
 
 [[region]]
-file = "samples/A2v16.wav"
+file = "samples/grand-piano/A2-v06.flac"
 root = 45
 keys = [44, 46]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 3.1
+volume = -4.01
 
 [[region]]
-file = "samples/C3v16.wav"
+file = "samples/grand-piano/C3-v06.flac"
 root = 48
 keys = [47, 49]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 4.6
+volume = -4.01
 
 [[region]]
-file = "samples/D#3v16.wav"
+file = "samples/grand-piano/Ds3-v06.flac"
 root = 51
 keys = [50, 52]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 2.7
+volume = -4.01
 
 [[region]]
-file = "samples/F#3v16.wav"
+file = "samples/grand-piano/Fs3-v06.flac"
 root = 54
 keys = [53, 55]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 4.8
+volume = -4.01
 
 [[region]]
-file = "samples/A3v16.wav"
+file = "samples/grand-piano/A3-v06.flac"
 root = 57
 keys = [56, 58]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 0.2
+volume = -4.01
 
 [[region]]
-file = "samples/C4v16.wav"
+file = "samples/grand-piano/C4-v06.flac"
 root = 60
 keys = [59, 61]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 1
+volume = -4.01
 
 [[region]]
-file = "samples/D#4v16.wav"
+file = "samples/grand-piano/Ds4-v06.flac"
 root = 63
 keys = [62, 64]
-velocity = [97, 127]
+velocity = [53, 65]
+volume = -4.01
 
 [[region]]
-file = "samples/F#4v16.wav"
+file = "samples/grand-piano/Fs4-v06.flac"
 root = 66
 keys = [65, 67]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = 2.8
+volume = -4.01
 
 [[region]]
-file = "samples/A4v16.wav"
+file = "samples/grand-piano/A4-v06.flac"
 root = 69
 keys = [68, 70]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -0.9
+volume = -4.01
 
 [[region]]
-file = "samples/C5v16.wav"
+file = "samples/grand-piano/C5-v06.flac"
 root = 72
 keys = [71, 73]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -3.8
+volume = -4.01
 
 [[region]]
-file = "samples/D#5v16.wav"
+file = "samples/grand-piano/Ds5-v06.flac"
 root = 75
 keys = [74, 76]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -3.3
+volume = -4.01
 
 [[region]]
-file = "samples/F#5v16.wav"
+file = "samples/grand-piano/Fs5-v06.flac"
 root = 78
 keys = [77, 79]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -4.3
+volume = -4.01
 
 [[region]]
-file = "samples/A5v16.wav"
+file = "samples/grand-piano/A5-v06.flac"
 root = 81
 keys = [80, 82]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -7.2
+volume = -4.01
 
 [[region]]
-file = "samples/C6v16.wav"
+file = "samples/grand-piano/C6-v06.flac"
 root = 84
 keys = [83, 85]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -8.9
+volume = -4.01
 
 [[region]]
-file = "samples/D#6v16.wav"
+file = "samples/grand-piano/Ds6-v06.flac"
 root = 87
 keys = [86, 88]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -9.3
+volume = -4.01
 
 [[region]]
-file = "samples/F#6v16.wav"
+file = "samples/grand-piano/Fs6-v06.flac"
 root = 90
 keys = [89, 91]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -11.9
+volume = -4.01
 
 [[region]]
-file = "samples/A6v16.wav"
+file = "samples/grand-piano/A6-v06.flac"
 root = 93
 keys = [92, 94]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -15.1
+volume = -4.01
 
 [[region]]
-file = "samples/C7v16.wav"
+file = "samples/grand-piano/C7-v06.flac"
 root = 96
 keys = [95, 97]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -23.5
+volume = -4.01
 
 [[region]]
-file = "samples/D#7v16.wav"
+file = "samples/grand-piano/Ds7-v06.flac"
 root = 99
 keys = [98, 100]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -18.8
+volume = -4.01
 
 [[region]]
-file = "samples/F#7v16.wav"
+file = "samples/grand-piano/Fs7-v06.flac"
 root = 102
 keys = [101, 103]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -23.8
+volume = -4.01
 
 [[region]]
-file = "samples/A7v16.wav"
+file = "samples/grand-piano/A7-v06.flac"
 root = 105
 keys = [104, 106]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -40.8
+volume = -4.01
 
 [[region]]
-file = "samples/C8v16.wav"
+file = "samples/grand-piano/C8-v06.flac"
 root = 108
 keys = [107, 108]
-velocity = [97, 127]
+velocity = [53, 65]
+tune = -99.5
+volume = -4.01
 
 [[region]]
-file = "samples/rel1.wav"
+file = "samples/grand-piano/A0-v09.flac"
+root = 21
+keys = [21, 22]
+velocity = [66, 79]
+tune = 25
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C1-v09.flac"
+root = 24
+keys = [23, 25]
+velocity = [66, 79]
+tune = 24.4
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds1-v09.flac"
+root = 27
+keys = [26, 28]
+velocity = [66, 79]
+tune = 16.5
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs1-v09.flac"
+root = 30
+keys = [29, 31]
+velocity = [66, 79]
+tune = 10.3
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A1-v09.flac"
+root = 33
+keys = [32, 34]
+velocity = [66, 79]
+tune = 6.7
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C2-v09.flac"
+root = 36
+keys = [35, 37]
+velocity = [66, 79]
+tune = 9
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds2-v09.flac"
+root = 39
+keys = [38, 40]
+velocity = [66, 79]
+tune = 6.9
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs2-v09.flac"
+root = 42
+keys = [41, 43]
+velocity = [66, 79]
+tune = 4.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A2-v09.flac"
+root = 45
+keys = [44, 46]
+velocity = [66, 79]
+tune = 3.1
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C3-v09.flac"
+root = 48
+keys = [47, 49]
+velocity = [66, 79]
+tune = 4.7
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds3-v09.flac"
+root = 51
+keys = [50, 52]
+velocity = [66, 79]
+tune = 2.7
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs3-v09.flac"
+root = 54
+keys = [53, 55]
+velocity = [66, 79]
+tune = 4.5
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A3-v09.flac"
+root = 57
+keys = [56, 58]
+velocity = [66, 79]
+tune = 0.2
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C4-v09.flac"
+root = 60
+keys = [59, 61]
+velocity = [66, 79]
+tune = 1.1
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds4-v09.flac"
+root = 63
+keys = [62, 64]
+velocity = [66, 79]
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs4-v09.flac"
+root = 66
+keys = [65, 67]
+velocity = [66, 79]
+tune = 2.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A4-v09.flac"
+root = 69
+keys = [68, 70]
+velocity = [66, 79]
+tune = -1
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C5-v09.flac"
+root = 72
+keys = [71, 73]
+velocity = [66, 79]
+tune = -3.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds5-v09.flac"
+root = 75
+keys = [74, 76]
+velocity = [66, 79]
+tune = -3.2
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs5-v09.flac"
+root = 78
+keys = [77, 79]
+velocity = [66, 79]
+tune = -4.3
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A5-v09.flac"
+root = 81
+keys = [80, 82]
+velocity = [66, 79]
+tune = -7.1
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C6-v09.flac"
+root = 84
+keys = [83, 85]
+velocity = [66, 79]
+tune = -8.6
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds6-v09.flac"
+root = 87
+keys = [86, 88]
+velocity = [66, 79]
+tune = -9.2
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs6-v09.flac"
+root = 90
+keys = [89, 91]
+velocity = [66, 79]
+tune = -11.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A6-v09.flac"
+root = 93
+keys = [92, 94]
+velocity = [66, 79]
+tune = -11.3
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C7-v09.flac"
+root = 96
+keys = [95, 97]
+velocity = [66, 79]
+tune = -23.5
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Ds7-v09.flac"
+root = 99
+keys = [98, 100]
+velocity = [66, 79]
+tune = -18.5
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/Fs7-v09.flac"
+root = 102
+keys = [101, 103]
+velocity = [66, 79]
+tune = -23.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A7-v09.flac"
+root = 105
+keys = [104, 106]
+velocity = [66, 79]
+tune = -38.8
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/C8-v09.flac"
+root = 108
+keys = [107, 108]
+velocity = [66, 79]
+tune = -99.5
+volume = -2.93
+
+[[region]]
+file = "samples/grand-piano/A0-v12.flac"
+root = 21
+keys = [21, 22]
+velocity = [80, 94]
+tune = 25
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C1-v12.flac"
+root = 24
+keys = [23, 25]
+velocity = [80, 94]
+tune = 24.3
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds1-v12.flac"
+root = 27
+keys = [26, 28]
+velocity = [80, 94]
+tune = 16.5
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs1-v12.flac"
+root = 30
+keys = [29, 31]
+velocity = [80, 94]
+tune = 10.3
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A1-v12.flac"
+root = 33
+keys = [32, 34]
+velocity = [80, 94]
+tune = 6.7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C2-v12.flac"
+root = 36
+keys = [35, 37]
+velocity = [80, 94]
+tune = 8.8
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds2-v12.flac"
+root = 39
+keys = [38, 40]
+velocity = [80, 94]
+tune = 6.8
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs2-v12.flac"
+root = 42
+keys = [41, 43]
+velocity = [80, 94]
+tune = 4.8
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A2-v12.flac"
+root = 45
+keys = [44, 46]
+velocity = [80, 94]
+tune = 3.1
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C3-v12.flac"
+root = 48
+keys = [47, 49]
+velocity = [80, 94]
+tune = 4.5
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds3-v12.flac"
+root = 51
+keys = [50, 52]
+velocity = [80, 94]
+tune = 2.8
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs3-v12.flac"
+root = 54
+keys = [53, 55]
+velocity = [80, 94]
+tune = 4.6
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A3-v12.flac"
+root = 57
+keys = [56, 58]
+velocity = [80, 94]
+tune = 0.3
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C4-v12.flac"
+root = 60
+keys = [59, 61]
+velocity = [80, 94]
+tune = 1.1
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds4-v12.flac"
+root = 63
+keys = [62, 64]
+velocity = [80, 94]
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs4-v12.flac"
+root = 66
+keys = [65, 67]
+velocity = [80, 94]
+tune = 2.7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A4-v12.flac"
+root = 69
+keys = [68, 70]
+velocity = [80, 94]
+tune = -1.1
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C5-v12.flac"
+root = 72
+keys = [71, 73]
+velocity = [80, 94]
+tune = -3.7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds5-v12.flac"
+root = 75
+keys = [74, 76]
+velocity = [80, 94]
+tune = -3.2
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs5-v12.flac"
+root = 78
+keys = [77, 79]
+velocity = [80, 94]
+tune = -4.3
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A5-v12.flac"
+root = 81
+keys = [80, 82]
+velocity = [80, 94]
+tune = -7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C6-v12.flac"
+root = 84
+keys = [83, 85]
+velocity = [80, 94]
+tune = -8.5
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds6-v12.flac"
+root = 87
+keys = [86, 88]
+velocity = [80, 94]
+tune = -9.1
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs6-v12.flac"
+root = 90
+keys = [89, 91]
+velocity = [80, 94]
+tune = -11.9
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A6-v12.flac"
+root = 93
+keys = [92, 94]
+velocity = [80, 94]
+tune = -14.8
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C7-v12.flac"
+root = 96
+keys = [95, 97]
+velocity = [80, 94]
+tune = -23.3
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Ds7-v12.flac"
+root = 99
+keys = [98, 100]
+velocity = [80, 94]
+tune = -18.2
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/Fs7-v12.flac"
+root = 102
+keys = [101, 103]
+velocity = [80, 94]
+tune = -23.7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A7-v12.flac"
+root = 105
+keys = [104, 106]
+velocity = [80, 94]
+tune = -38.7
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/C8-v12.flac"
+root = 108
+keys = [107, 108]
+velocity = [80, 94]
+tune = -99.4
+volume = -1.98
+
+[[region]]
+file = "samples/grand-piano/A0-v14.flac"
+root = 21
+keys = [21, 22]
+velocity = [95, 110]
+tune = 25
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C1-v14.flac"
+root = 24
+keys = [23, 25]
+velocity = [95, 110]
+tune = 24.2
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds1-v14.flac"
+root = 27
+keys = [26, 28]
+velocity = [95, 110]
+tune = 16.4
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs1-v14.flac"
+root = 30
+keys = [29, 31]
+velocity = [95, 110]
+tune = 10.3
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A1-v14.flac"
+root = 33
+keys = [32, 34]
+velocity = [95, 110]
+tune = 6.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C2-v14.flac"
+root = 36
+keys = [35, 37]
+velocity = [95, 110]
+tune = 8.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds2-v14.flac"
+root = 39
+keys = [38, 40]
+velocity = [95, 110]
+tune = 6.9
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs2-v14.flac"
+root = 42
+keys = [41, 43]
+velocity = [95, 110]
+tune = 4.8
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A2-v14.flac"
+root = 45
+keys = [44, 46]
+velocity = [95, 110]
+tune = 3.1
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C3-v14.flac"
+root = 48
+keys = [47, 49]
+velocity = [95, 110]
+tune = 4.6
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds3-v14.flac"
+root = 51
+keys = [50, 52]
+velocity = [95, 110]
+tune = 2.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs3-v14.flac"
+root = 54
+keys = [53, 55]
+velocity = [95, 110]
+tune = 4.5
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A3-v14.flac"
+root = 57
+keys = [56, 58]
+velocity = [95, 110]
+tune = 0.3
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C4-v14.flac"
+root = 60
+keys = [59, 61]
+velocity = [95, 110]
+tune = 1.1
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds4-v14.flac"
+root = 63
+keys = [62, 64]
+velocity = [95, 110]
+tune = -0.1
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs4-v14.flac"
+root = 66
+keys = [65, 67]
+velocity = [95, 110]
+tune = 2.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A4-v14.flac"
+root = 69
+keys = [68, 70]
+velocity = [95, 110]
+tune = -1.2
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C5-v14.flac"
+root = 72
+keys = [71, 73]
+velocity = [95, 110]
+tune = -3.5
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds5-v14.flac"
+root = 75
+keys = [74, 76]
+velocity = [95, 110]
+tune = -3.2
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs5-v14.flac"
+root = 78
+keys = [77, 79]
+velocity = [95, 110]
+tune = -4.3
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A5-v14.flac"
+root = 81
+keys = [80, 82]
+velocity = [95, 110]
+tune = -7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C6-v14.flac"
+root = 84
+keys = [83, 85]
+velocity = [95, 110]
+tune = -8.4
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds6-v14.flac"
+root = 87
+keys = [86, 88]
+velocity = [95, 110]
+tune = -9.1
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs6-v14.flac"
+root = 90
+keys = [89, 91]
+velocity = [95, 110]
+tune = -11.8
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A6-v14.flac"
+root = 93
+keys = [92, 94]
+velocity = [95, 110]
+tune = -14.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C7-v14.flac"
+root = 96
+keys = [95, 97]
+velocity = [95, 110]
+tune = -23.1
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Ds7-v14.flac"
+root = 99
+keys = [98, 100]
+velocity = [95, 110]
+tune = -18
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/Fs7-v14.flac"
+root = 102
+keys = [101, 103]
+velocity = [95, 110]
+tune = -23.7
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A7-v14.flac"
+root = 105
+keys = [104, 106]
+velocity = [95, 110]
+tune = -38.5
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/C8-v14.flac"
+root = 108
+keys = [107, 108]
+velocity = [95, 110]
+tune = -99.4
+volume = -1.12
+
+[[region]]
+file = "samples/grand-piano/A0-v16.flac"
+root = 21
+keys = [21, 22]
+velocity = [111, 127]
+tune = 24.8
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C1-v16.flac"
+root = 24
+keys = [23, 25]
+velocity = [111, 127]
+tune = 24.2
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds1-v16.flac"
+root = 27
+keys = [26, 28]
+velocity = [111, 127]
+tune = 16.3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs1-v16.flac"
+root = 30
+keys = [29, 31]
+velocity = [111, 127]
+tune = 10.3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A1-v16.flac"
+root = 33
+keys = [32, 34]
+velocity = [111, 127]
+tune = 6.7
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C2-v16.flac"
+root = 36
+keys = [35, 37]
+velocity = [111, 127]
+tune = 8.6
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds2-v16.flac"
+root = 39
+keys = [38, 40]
+velocity = [111, 127]
+tune = 6.7
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs2-v16.flac"
+root = 42
+keys = [41, 43]
+velocity = [111, 127]
+tune = 4.8
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A2-v16.flac"
+root = 45
+keys = [44, 46]
+velocity = [111, 127]
+tune = 3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C3-v16.flac"
+root = 48
+keys = [47, 49]
+velocity = [111, 127]
+tune = 4.8
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds3-v16.flac"
+root = 51
+keys = [50, 52]
+velocity = [111, 127]
+tune = 2.6
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs3-v16.flac"
+root = 54
+keys = [53, 55]
+velocity = [111, 127]
+tune = 4.6
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A3-v16.flac"
+root = 57
+keys = [56, 58]
+velocity = [111, 127]
+tune = 0.2
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C4-v16.flac"
+root = 60
+keys = [59, 61]
+velocity = [111, 127]
+tune = 1.1
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds4-v16.flac"
+root = 63
+keys = [62, 64]
+velocity = [111, 127]
+tune = -0.1
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs4-v16.flac"
+root = 66
+keys = [65, 67]
+velocity = [111, 127]
+tune = 2.5
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A4-v16.flac"
+root = 69
+keys = [68, 70]
+velocity = [111, 127]
+tune = -1.3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C5-v16.flac"
+root = 72
+keys = [71, 73]
+velocity = [111, 127]
+tune = -3.4
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds5-v16.flac"
+root = 75
+keys = [74, 76]
+velocity = [111, 127]
+tune = -3.2
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs5-v16.flac"
+root = 78
+keys = [77, 79]
+velocity = [111, 127]
+tune = -4.3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A5-v16.flac"
+root = 81
+keys = [80, 82]
+velocity = [111, 127]
+tune = -7
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C6-v16.flac"
+root = 84
+keys = [83, 85]
+velocity = [111, 127]
+tune = -8.2
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds6-v16.flac"
+root = 87
+keys = [86, 88]
+velocity = [111, 127]
+tune = -9.1
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs6-v16.flac"
+root = 90
+keys = [89, 91]
+velocity = [111, 127]
+tune = -11.9
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A6-v16.flac"
+root = 93
+keys = [92, 94]
+velocity = [111, 127]
+tune = -14.6
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C7-v16.flac"
+root = 96
+keys = [95, 97]
+velocity = [111, 127]
+tune = -23
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Ds7-v16.flac"
+root = 99
+keys = [98, 100]
+velocity = [111, 127]
+tune = -18
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/Fs7-v16.flac"
+root = 102
+keys = [101, 103]
+velocity = [111, 127]
+tune = -23.6
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/A7-v16.flac"
+root = 105
+keys = [104, 106]
+velocity = [111, 127]
+tune = -38.4
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/C8-v16.flac"
+root = 108
+keys = [107, 108]
+velocity = [111, 127]
+tune = -99.3
+volume = -0.34
+
+[[region]]
+file = "samples/grand-piano/key-up-A0.flac"
 root = 21
 keys = [21, 21]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel2.wav"
+file = "samples/grand-piano/key-up-As0.flac"
 root = 22
 keys = [22, 22]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel3.wav"
+file = "samples/grand-piano/key-up-B0.flac"
 root = 23
 keys = [23, 23]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel4.wav"
+file = "samples/grand-piano/key-up-C1.flac"
 root = 24
 keys = [24, 24]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel5.wav"
+file = "samples/grand-piano/key-up-Cs1.flac"
 root = 25
 keys = [25, 25]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel6.wav"
+file = "samples/grand-piano/key-up-D1.flac"
 root = 26
 keys = [26, 26]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel7.wav"
+file = "samples/grand-piano/key-up-Ds1.flac"
 root = 27
 keys = [27, 27]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel8.wav"
+file = "samples/grand-piano/key-up-E1.flac"
 root = 28
 keys = [28, 28]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel9.wav"
+file = "samples/grand-piano/key-up-F1.flac"
 root = 29
 keys = [29, 29]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel10.wav"
+file = "samples/grand-piano/key-up-Fs1.flac"
 root = 30
 keys = [30, 30]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel11.wav"
+file = "samples/grand-piano/key-up-G1.flac"
 root = 31
 keys = [31, 31]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel12.wav"
+file = "samples/grand-piano/key-up-Gs1.flac"
 root = 32
 keys = [32, 32]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel13.wav"
+file = "samples/grand-piano/key-up-A1.flac"
 root = 33
 keys = [33, 33]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel14.wav"
+file = "samples/grand-piano/key-up-As1.flac"
 root = 34
 keys = [34, 34]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel15.wav"
+file = "samples/grand-piano/key-up-B1.flac"
 root = 35
 keys = [35, 35]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel16.wav"
+file = "samples/grand-piano/key-up-C2.flac"
 root = 36
 keys = [36, 36]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel17.wav"
+file = "samples/grand-piano/key-up-Cs2.flac"
 root = 37
 keys = [37, 37]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel18.wav"
+file = "samples/grand-piano/key-up-D2.flac"
 root = 38
 keys = [38, 38]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel19.wav"
+file = "samples/grand-piano/key-up-Ds2.flac"
 root = 39
 keys = [39, 39]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel20.wav"
+file = "samples/grand-piano/key-up-E2.flac"
 root = 40
 keys = [40, 40]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel21.wav"
+file = "samples/grand-piano/key-up-F2.flac"
 root = 41
 keys = [41, 41]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel22.wav"
+file = "samples/grand-piano/key-up-Fs2.flac"
 root = 42
 keys = [42, 42]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel23.wav"
+file = "samples/grand-piano/key-up-G2.flac"
 root = 43
 keys = [43, 43]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel24.wav"
+file = "samples/grand-piano/key-up-Gs2.flac"
 root = 44
 keys = [44, 44]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel25.wav"
+file = "samples/grand-piano/key-up-A2.flac"
 root = 45
 keys = [45, 45]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel26.wav"
+file = "samples/grand-piano/key-up-As2.flac"
 root = 46
 keys = [46, 46]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel27.wav"
+file = "samples/grand-piano/key-up-B2.flac"
 root = 47
 keys = [47, 47]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel28.wav"
+file = "samples/grand-piano/key-up-C3.flac"
 root = 48
 keys = [48, 48]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel29.wav"
+file = "samples/grand-piano/key-up-Cs3.flac"
 root = 49
 keys = [49, 49]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel30.wav"
+file = "samples/grand-piano/key-up-D3.flac"
 root = 50
 keys = [50, 50]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel31.wav"
+file = "samples/grand-piano/key-up-Ds3.flac"
 root = 51
 keys = [51, 51]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel32.wav"
+file = "samples/grand-piano/key-up-E3.flac"
 root = 52
 keys = [52, 52]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel33.wav"
+file = "samples/grand-piano/key-up-F3.flac"
 root = 53
 keys = [53, 53]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel34.wav"
+file = "samples/grand-piano/key-up-Fs3.flac"
 root = 54
 keys = [54, 54]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel35.wav"
+file = "samples/grand-piano/key-up-G3.flac"
 root = 55
 keys = [55, 55]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel36.wav"
+file = "samples/grand-piano/key-up-Gs3.flac"
 root = 56
 keys = [56, 56]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel37.wav"
+file = "samples/grand-piano/key-up-A3.flac"
 root = 57
 keys = [57, 57]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel38.wav"
+file = "samples/grand-piano/key-up-As3.flac"
 root = 58
 keys = [58, 58]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel39.wav"
+file = "samples/grand-piano/key-up-B3.flac"
 root = 59
 keys = [59, 59]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel40.wav"
+file = "samples/grand-piano/key-up-C4.flac"
 root = 60
 keys = [60, 60]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel41.wav"
+file = "samples/grand-piano/key-up-Cs4.flac"
 root = 61
 keys = [61, 61]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel42.wav"
+file = "samples/grand-piano/key-up-D4.flac"
 root = 62
 keys = [62, 62]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel43.wav"
+file = "samples/grand-piano/key-up-Ds4.flac"
 root = 63
 keys = [63, 63]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel44.wav"
+file = "samples/grand-piano/key-up-E4.flac"
 root = 64
 keys = [64, 64]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel45.wav"
+file = "samples/grand-piano/key-up-F4.flac"
 root = 65
 keys = [65, 65]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel46.wav"
+file = "samples/grand-piano/key-up-Fs4.flac"
 root = 66
 keys = [66, 66]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel47.wav"
+file = "samples/grand-piano/key-up-G4.flac"
 root = 67
 keys = [67, 67]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel48.wav"
+file = "samples/grand-piano/key-up-Gs4.flac"
 root = 68
 keys = [68, 68]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel49.wav"
+file = "samples/grand-piano/key-up-A4.flac"
 root = 69
 keys = [69, 69]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel50.wav"
+file = "samples/grand-piano/key-up-As4.flac"
 root = 70
 keys = [70, 70]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel51.wav"
+file = "samples/grand-piano/key-up-B4.flac"
 root = 71
 keys = [71, 71]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel52.wav"
+file = "samples/grand-piano/key-up-C5.flac"
 root = 72
 keys = [72, 72]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel53.wav"
+file = "samples/grand-piano/key-up-Cs5.flac"
 root = 73
 keys = [73, 73]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel54.wav"
+file = "samples/grand-piano/key-up-D5.flac"
 root = 74
 keys = [74, 74]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel55.wav"
+file = "samples/grand-piano/key-up-Ds5.flac"
 root = 75
 keys = [75, 75]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel56.wav"
+file = "samples/grand-piano/key-up-E5.flac"
 root = 76
 keys = [76, 76]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel57.wav"
+file = "samples/grand-piano/key-up-F5.flac"
 root = 77
 keys = [77, 77]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel58.wav"
+file = "samples/grand-piano/key-up-Fs5.flac"
 root = 78
 keys = [78, 78]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel59.wav"
+file = "samples/grand-piano/key-up-G5.flac"
 root = 79
 keys = [79, 79]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel60.wav"
+file = "samples/grand-piano/key-up-Gs5.flac"
 root = 80
 keys = [80, 80]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel61.wav"
+file = "samples/grand-piano/key-up-A5.flac"
 root = 81
 keys = [81, 81]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel62.wav"
+file = "samples/grand-piano/key-up-As5.flac"
 root = 82
 keys = [82, 82]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel63.wav"
+file = "samples/grand-piano/key-up-B5.flac"
 root = 83
 keys = [83, 83]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel64.wav"
+file = "samples/grand-piano/key-up-C6.flac"
 root = 84
 keys = [84, 84]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel65.wav"
+file = "samples/grand-piano/key-up-Cs6.flac"
 root = 85
 keys = [85, 85]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel66.wav"
+file = "samples/grand-piano/key-up-D6.flac"
 root = 86
 keys = [86, 86]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel67.wav"
+file = "samples/grand-piano/key-up-Ds6.flac"
 root = 87
 keys = [87, 87]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel68.wav"
+file = "samples/grand-piano/key-up-E6.flac"
 root = 88
 keys = [88, 88]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel69.wav"
+file = "samples/grand-piano/key-up-F6.flac"
 root = 89
 keys = [89, 89]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel70.wav"
+file = "samples/grand-piano/key-up-Fs6.flac"
 root = 90
 keys = [90, 90]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel71.wav"
+file = "samples/grand-piano/key-up-G6.flac"
 root = 91
 keys = [91, 91]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel72.wav"
+file = "samples/grand-piano/key-up-Gs6.flac"
 root = 92
 keys = [92, 92]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel73.wav"
+file = "samples/grand-piano/key-up-A6.flac"
 root = 93
 keys = [93, 93]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel74.wav"
+file = "samples/grand-piano/key-up-As6.flac"
 root = 94
 keys = [94, 94]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel75.wav"
+file = "samples/grand-piano/key-up-B6.flac"
 root = 95
 keys = [95, 95]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel76.wav"
+file = "samples/grand-piano/key-up-C7.flac"
 root = 96
 keys = [96, 96]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel77.wav"
+file = "samples/grand-piano/key-up-Cs7.flac"
 root = 97
 keys = [97, 97]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel78.wav"
+file = "samples/grand-piano/key-up-D7.flac"
 root = 98
 keys = [98, 98]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel79.wav"
+file = "samples/grand-piano/key-up-Ds7.flac"
 root = 99
 keys = [99, 99]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel80.wav"
+file = "samples/grand-piano/key-up-E7.flac"
 root = 100
 keys = [100, 100]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel81.wav"
+file = "samples/grand-piano/key-up-F7.flac"
 root = 101
 keys = [101, 101]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel82.wav"
+file = "samples/grand-piano/key-up-Fs7.flac"
 root = 102
 keys = [102, 102]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel83.wav"
+file = "samples/grand-piano/key-up-G7.flac"
 root = 103
 keys = [103, 103]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel84.wav"
+file = "samples/grand-piano/key-up-Gs7.flac"
 root = 104
 keys = [104, 104]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel85.wav"
+file = "samples/grand-piano/key-up-A7.flac"
 root = 105
 keys = [105, 105]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel86.wav"
+file = "samples/grand-piano/key-up-As7.flac"
 root = 106
 keys = [106, 106]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel87.wav"
+file = "samples/grand-piano/key-up-B7.flac"
 root = 107
 keys = [107, 107]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34
 
 [[region]]
-file = "samples/rel88.wav"
+file = "samples/grand-piano/key-up-C8.flac"
 root = 108
 keys = [108, 108]
+velocity = [1, 127]
 trigger = "release"
-volume = -37
+volume = -34

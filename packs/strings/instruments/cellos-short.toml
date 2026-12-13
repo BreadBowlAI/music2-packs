@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C2-v1-1.wav"
+file = "samples/cellos-short/cellos-short-C2-v1-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [1, 63]
@@ -22,7 +22,7 @@ round_robin = [1, 2]
 volume = -16.83
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C2-v1-2.wav"
+file = "samples/cellos-short/cellos-short-C2-v1-2.flac"
 root = 36
 keys = [34, 37]
 velocity = [1, 63]
@@ -30,7 +30,7 @@ round_robin = [2, 2]
 volume = -14.22
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C2-v2-1.wav"
+file = "samples/cellos-short/cellos-short-C2-v2-1.flac"
 root = 36
 keys = [34, 37]
 velocity = [64, 127]
@@ -39,7 +39,7 @@ tune = -8
 volume = -8.75
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C2-v2-2.wav"
+file = "samples/cellos-short/cellos-short-C2-v2-2.flac"
 root = 36
 keys = [34, 37]
 velocity = [64, 127]
@@ -47,7 +47,7 @@ round_robin = [2, 2]
 volume = -7.79
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E2-v1-1.wav"
+file = "samples/cellos-short/cellos-short-E2-v1-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [1, 63]
@@ -56,7 +56,7 @@ tune = -12
 volume = -14.6
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E2-v1-2.wav"
+file = "samples/cellos-short/cellos-short-E2-v1-2.flac"
 root = 40
 keys = [38, 41]
 velocity = [1, 63]
@@ -65,7 +65,7 @@ tune = -7
 volume = -12.66
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E2-v2-1.wav"
+file = "samples/cellos-short/cellos-short-E2-v2-1.flac"
 root = 40
 keys = [38, 41]
 velocity = [64, 127]
@@ -73,7 +73,7 @@ round_robin = [1, 2]
 volume = -8.27
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E2-v2-2.wav"
+file = "samples/cellos-short/cellos-short-E2-v2-2.flac"
 root = 40
 keys = [38, 41]
 velocity = [64, 127]
@@ -82,7 +82,7 @@ tune = -15
 volume = -7.29
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G2-v1-1.wav"
+file = "samples/cellos-short/cellos-short-G2-v1-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [1, 63]
@@ -91,7 +91,7 @@ tune = -7
 volume = -15.02
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G2-v1-2.wav"
+file = "samples/cellos-short/cellos-short-G2-v1-2.flac"
 root = 43
 keys = [42, 44]
 velocity = [1, 63]
@@ -99,7 +99,7 @@ round_robin = [2, 2]
 volume = -15.52
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G2-v2-1.wav"
+file = "samples/cellos-short/cellos-short-G2-v2-1.flac"
 root = 43
 keys = [42, 44]
 velocity = [64, 127]
@@ -107,7 +107,7 @@ round_robin = [1, 2]
 volume = -10.4
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G2-v2-2.wav"
+file = "samples/cellos-short/cellos-short-G2-v2-2.flac"
 root = 43
 keys = [42, 44]
 velocity = [64, 127]
@@ -115,7 +115,7 @@ round_robin = [2, 2]
 volume = -7.92
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B2-v1-1.wav"
+file = "samples/cellos-short/cellos-short-B2-v1-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [1, 63]
@@ -124,7 +124,7 @@ tune = 12
 volume = -14.69
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B2-v1-2.wav"
+file = "samples/cellos-short/cellos-short-B2-v1-2.flac"
 root = 47
 keys = [45, 48]
 velocity = [1, 63]
@@ -133,7 +133,7 @@ tune = 6
 volume = -14.61
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B2-v2-1.wav"
+file = "samples/cellos-short/cellos-short-B2-v2-1.flac"
 root = 47
 keys = [45, 48]
 velocity = [64, 127]
@@ -142,7 +142,7 @@ tune = -8
 volume = -9.54
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B2-v2-2.wav"
+file = "samples/cellos-short/cellos-short-B2-v2-2.flac"
 root = 47
 keys = [45, 48]
 velocity = [64, 127]
@@ -150,7 +150,7 @@ round_robin = [2, 2]
 volume = -9.56
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D3-v1-1.wav"
+file = "samples/cellos-short/cellos-short-D3-v1-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 63]
@@ -158,7 +158,7 @@ round_robin = [1, 2]
 volume = -14.96
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D3-v1-2.wav"
+file = "samples/cellos-short/cellos-short-D3-v1-2.flac"
 root = 50
 keys = [49, 51]
 velocity = [1, 63]
@@ -167,7 +167,7 @@ tune = 12
 volume = -13.54
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D3-v2-1.wav"
+file = "samples/cellos-short/cellos-short-D3-v2-1.flac"
 root = 50
 keys = [49, 51]
 velocity = [64, 127]
@@ -175,7 +175,7 @@ round_robin = [1, 2]
 volume = -8.14
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D3-v2-2.wav"
+file = "samples/cellos-short/cellos-short-D3-v2-2.flac"
 root = 50
 keys = [49, 51]
 velocity = [64, 127]
@@ -184,7 +184,7 @@ tune = 6
 volume = -7.35
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F3-v1-1.wav"
+file = "samples/cellos-short/cellos-short-F3-v1-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 63]
@@ -192,7 +192,7 @@ round_robin = [1, 2]
 volume = -12.84
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F3-v1-2.wav"
+file = "samples/cellos-short/cellos-short-F3-v1-2.flac"
 root = 53
 keys = [52, 54]
 velocity = [1, 63]
@@ -200,7 +200,7 @@ round_robin = [2, 2]
 volume = -12.92
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F3-v2-1.wav"
+file = "samples/cellos-short/cellos-short-F3-v2-1.flac"
 root = 53
 keys = [52, 54]
 velocity = [64, 127]
@@ -208,7 +208,7 @@ round_robin = [1, 2]
 volume = -7.13
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F3-v2-2.wav"
+file = "samples/cellos-short/cellos-short-F3-v2-2.flac"
 root = 53
 keys = [52, 54]
 velocity = [64, 127]
@@ -216,7 +216,7 @@ round_robin = [2, 2]
 volume = -6.91
 
 [[region]]
-file = "samples/cellos-short/cellos-short-A3-v1-1.wav"
+file = "samples/cellos-short/cellos-short-A3-v1-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [1, 63]
@@ -224,7 +224,7 @@ round_robin = [1, 2]
 volume = -17.61
 
 [[region]]
-file = "samples/cellos-short/cellos-short-A3-v1-2.wav"
+file = "samples/cellos-short/cellos-short-A3-v1-2.flac"
 root = 57
 keys = [55, 58]
 velocity = [1, 63]
@@ -232,7 +232,7 @@ round_robin = [2, 2]
 volume = -14.32
 
 [[region]]
-file = "samples/cellos-short/cellos-short-A3-v2-1.wav"
+file = "samples/cellos-short/cellos-short-A3-v2-1.flac"
 root = 57
 keys = [55, 58]
 velocity = [64, 127]
@@ -240,7 +240,7 @@ round_robin = [1, 2]
 volume = -8.09
 
 [[region]]
-file = "samples/cellos-short/cellos-short-A3-v2-2.wav"
+file = "samples/cellos-short/cellos-short-A3-v2-2.flac"
 root = 57
 keys = [55, 58]
 velocity = [64, 127]
@@ -249,7 +249,7 @@ tune = -7
 volume = -7.73
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C4-v1-1.wav"
+file = "samples/cellos-short/cellos-short-C4-v1-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [1, 63]
@@ -258,7 +258,7 @@ tune = -10
 volume = -12.95
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C4-v1-2.wav"
+file = "samples/cellos-short/cellos-short-C4-v1-2.flac"
 root = 60
 keys = [59, 61]
 velocity = [1, 63]
@@ -266,7 +266,7 @@ round_robin = [2, 2]
 volume = -12.32
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C4-v2-1.wav"
+file = "samples/cellos-short/cellos-short-C4-v2-1.flac"
 root = 60
 keys = [59, 61]
 velocity = [64, 127]
@@ -275,7 +275,7 @@ tune = -23
 volume = -9.11
 
 [[region]]
-file = "samples/cellos-short/cellos-short-C4-v2-2.wav"
+file = "samples/cellos-short/cellos-short-C4-v2-2.flac"
 root = 60
 keys = [59, 61]
 velocity = [64, 127]
@@ -284,7 +284,7 @@ tune = -13
 volume = -9.05
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E4-v1-1.wav"
+file = "samples/cellos-short/cellos-short-E4-v1-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [1, 63]
@@ -293,7 +293,7 @@ tune = -9
 volume = -15.38
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E4-v1-2.wav"
+file = "samples/cellos-short/cellos-short-E4-v1-2.flac"
 root = 64
 keys = [62, 65]
 velocity = [1, 63]
@@ -301,7 +301,7 @@ round_robin = [2, 2]
 volume = -15.16
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E4-v2-1.wav"
+file = "samples/cellos-short/cellos-short-E4-v2-1.flac"
 root = 64
 keys = [62, 65]
 velocity = [64, 127]
@@ -309,7 +309,7 @@ round_robin = [1, 2]
 volume = -9.95
 
 [[region]]
-file = "samples/cellos-short/cellos-short-E4-v2-2.wav"
+file = "samples/cellos-short/cellos-short-E4-v2-2.flac"
 root = 64
 keys = [62, 65]
 velocity = [64, 127]
@@ -317,7 +317,7 @@ round_robin = [2, 2]
 volume = -9.22
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G4-v1-1.wav"
+file = "samples/cellos-short/cellos-short-G4-v1-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 63]
@@ -326,7 +326,7 @@ tune = 12
 volume = -11.98
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G4-v1-2.wav"
+file = "samples/cellos-short/cellos-short-G4-v1-2.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 63]
@@ -334,7 +334,7 @@ round_robin = [2, 2]
 volume = -11.82
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G4-v2-1.wav"
+file = "samples/cellos-short/cellos-short-G4-v2-1.flac"
 root = 67
 keys = [66, 68]
 velocity = [64, 127]
@@ -343,7 +343,7 @@ tune = 17
 volume = -7.32
 
 [[region]]
-file = "samples/cellos-short/cellos-short-G4-v2-2.wav"
+file = "samples/cellos-short/cellos-short-G4-v2-2.flac"
 root = 67
 keys = [66, 68]
 velocity = [64, 127]
@@ -352,7 +352,7 @@ tune = 14
 volume = -7.2
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B4-v1-1.wav"
+file = "samples/cellos-short/cellos-short-B4-v1-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [1, 63]
@@ -360,7 +360,7 @@ round_robin = [1, 2]
 volume = -14.95
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B4-v1-2.wav"
+file = "samples/cellos-short/cellos-short-B4-v1-2.flac"
 root = 71
 keys = [69, 72]
 velocity = [1, 63]
@@ -368,7 +368,7 @@ round_robin = [2, 2]
 volume = -14.55
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B4-v2-1.wav"
+file = "samples/cellos-short/cellos-short-B4-v2-1.flac"
 root = 71
 keys = [69, 72]
 velocity = [64, 127]
@@ -377,7 +377,7 @@ tune = 5
 volume = -9.22
 
 [[region]]
-file = "samples/cellos-short/cellos-short-B4-v2-2.wav"
+file = "samples/cellos-short/cellos-short-B4-v2-2.flac"
 root = 71
 keys = [69, 72]
 velocity = [64, 127]
@@ -385,7 +385,7 @@ round_robin = [2, 2]
 volume = -8.84
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D5-v1-1.wav"
+file = "samples/cellos-short/cellos-short-D5-v1-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [1, 63]
@@ -394,7 +394,7 @@ tune = 13
 volume = -14.6
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D5-v1-2.wav"
+file = "samples/cellos-short/cellos-short-D5-v1-2.flac"
 root = 74
 keys = [73, 75]
 velocity = [1, 63]
@@ -402,7 +402,7 @@ round_robin = [2, 2]
 volume = -13.74
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D5-v2-1.wav"
+file = "samples/cellos-short/cellos-short-D5-v2-1.flac"
 root = 74
 keys = [73, 75]
 velocity = [64, 127]
@@ -411,7 +411,7 @@ tune = -8
 volume = -7.82
 
 [[region]]
-file = "samples/cellos-short/cellos-short-D5-v2-2.wav"
+file = "samples/cellos-short/cellos-short-D5-v2-2.flac"
 root = 74
 keys = [73, 75]
 velocity = [64, 127]
@@ -420,7 +420,7 @@ tune = 11
 volume = -6.44
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F5-v1-1.wav"
+file = "samples/cellos-short/cellos-short-F5-v1-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [1, 63]
@@ -429,7 +429,7 @@ tune = -6
 volume = -14.03
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F5-v1-2.wav"
+file = "samples/cellos-short/cellos-short-F5-v1-2.flac"
 root = 77
 keys = [76, 79]
 velocity = [1, 63]
@@ -438,7 +438,7 @@ tune = 11
 volume = -11.88
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F5-v2-1.wav"
+file = "samples/cellos-short/cellos-short-F5-v2-1.flac"
 root = 77
 keys = [76, 79]
 velocity = [64, 127]
@@ -447,7 +447,7 @@ tune = -7
 volume = -9.5
 
 [[region]]
-file = "samples/cellos-short/cellos-short-F5-v2-2.wav"
+file = "samples/cellos-short/cellos-short-F5-v2-2.flac"
 root = 77
 keys = [76, 79]
 velocity = [64, 127]

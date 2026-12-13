@@ -14,7 +14,7 @@ voices = 32
 turns = "key"
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-G3-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-G3-v1-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [1, 63]
@@ -23,7 +23,7 @@ tune = 6
 volume = -22.95
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-G3-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-G3-v2-1.flac"
 root = 55
 keys = [53, 55]
 velocity = [64, 127]
@@ -31,7 +31,7 @@ loop = [56162, 129659]
 volume = -16.39
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-A3-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-A3-v1-1.flac"
 root = 57
 keys = [56, 57]
 velocity = [1, 63]
@@ -39,7 +39,7 @@ loop = [142365, 201995]
 volume = -20.48
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-A3-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-A3-v2-1.flac"
 root = 57
 keys = [56, 57]
 velocity = [64, 127]
@@ -48,7 +48,7 @@ tune = 6
 volume = -17.17
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-B3-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-B3-v1-1.flac"
 root = 59
 keys = [58, 60]
 velocity = [1, 63]
@@ -57,7 +57,7 @@ tune = -6
 volume = -21.21
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-B3-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-B3-v2-1.flac"
 root = 59
 keys = [58, 60]
 velocity = [64, 127]
@@ -65,7 +65,7 @@ loop = [51537, 126791]
 volume = -15.26
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-D4-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-D4-v1-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [1, 63]
@@ -73,7 +73,7 @@ loop = [130314, 190511]
 volume = -21.15
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-D4-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-D4-v2-1.flac"
 root = 62
 keys = [61, 63]
 velocity = [64, 127]
@@ -81,7 +81,7 @@ loop = [92658, 157235]
 volume = -16.98
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-F#4-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-F#4-v1-1.flac"
 root = 66
 keys = [64, 67]
 velocity = [1, 63]
@@ -89,7 +89,7 @@ loop = [91958, 140247]
 volume = -22.11
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-F#4-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-F#4-v2-1.flac"
 root = 66
 keys = [64, 67]
 velocity = [64, 127]
@@ -97,7 +97,7 @@ loop = [68940, 115109]
 volume = -15.43
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-A4-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-A4-v1-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [1, 63]
@@ -105,7 +105,7 @@ loop = [96609, 155893]
 volume = -21.58
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-A4-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-A4-v2-1.flac"
 root = 69
 keys = [68, 70]
 velocity = [64, 127]
@@ -113,7 +113,7 @@ loop = [55994, 110917]
 volume = -16.84
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-C5-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-C5-v1-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [1, 63]
@@ -121,7 +121,7 @@ loop = [57110, 108501]
 volume = -21.44
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-C5-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-C5-v2-1.flac"
 root = 72
 keys = [71, 73]
 velocity = [64, 127]
@@ -129,7 +129,7 @@ loop = [66792, 125243]
 volume = -13.75
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-E5-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-E5-v1-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [1, 63]
@@ -138,7 +138,7 @@ tune = -5
 volume = -23.17
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-E5-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-E5-v2-1.flac"
 root = 76
 keys = [74, 77]
 velocity = [64, 127]
@@ -147,7 +147,7 @@ tune = 7
 volume = -15.74
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-G5-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-G5-v1-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [1, 63]
@@ -155,7 +155,7 @@ loop = [122656, 172461]
 volume = -21.45
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-G5-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-G5-v2-1.flac"
 root = 79
 keys = [78, 80]
 velocity = [64, 127]
@@ -163,7 +163,7 @@ loop = [44165, 106953]
 volume = -14.41
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-B5-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-B5-v1-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [1, 63]
@@ -171,7 +171,7 @@ loop = [119042, 163169]
 volume = -24.58
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-B5-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-B5-v2-1.flac"
 root = 83
 keys = [81, 84]
 velocity = [64, 127]
@@ -179,7 +179,7 @@ loop = [31841, 109595]
 volume = -15.68
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-D6-v1-1.wav"
+file = "samples/violins-sustain/violins-sustain-D6-v1-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [1, 63]
@@ -187,7 +187,7 @@ loop = [95224, 139359]
 volume = -21.4
 
 [[region]]
-file = "samples/violins-sustain/violins-sustain-D6-v2-1.wav"
+file = "samples/violins-sustain/violins-sustain-D6-v2-1.flac"
 root = 86
 keys = [85, 88]
 velocity = [64, 127]

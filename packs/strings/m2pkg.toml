@@ -1,6 +1,6 @@
 [package]
 name = "@m2/strings"
-version = "0.1.0"
+version = "0.1.1"
 license = "CC0-1.0"
 description = "Recorded orchestral strings: violin, viola and cello sections (sustain, short, pizzicato), a solo violin, a double bass and a harp, from VSCO 2 Community Edition"
 authors = ["Versilian Studios (recordings)", "music2"]

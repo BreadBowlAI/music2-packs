@@ -17,14 +17,14 @@ voices = 16
 turns = "key"
 
 [[region]]
-file = "samples/upright-bass/upright_21_v1_1.wav"
+file = "samples/upright-bass/upright_21_v1_1.flac"
 root = 21
 keys = [19, 22]
 velocity = [1, 32]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_21_v1_2.wav"
+file = "samples/upright-bass/upright_21_v1_2.flac"
 root = 21
 keys = [19, 22]
 velocity = [1, 32]
@@ -32,7 +32,7 @@ round_robin = [2, 2]
 tune = -2
 
 [[region]]
-file = "samples/upright-bass/upright_24_v1_1.wav"
+file = "samples/upright-bass/upright_24_v1_1.flac"
 root = 24
 keys = [23, 25]
 velocity = [1, 32]
@@ -40,7 +40,7 @@ round_robin = [1, 2]
 tune = 38
 
 [[region]]
-file = "samples/upright-bass/upright_24_v1_2.wav"
+file = "samples/upright-bass/upright_24_v1_2.flac"
 root = 24
 keys = [23, 25]
 velocity = [1, 32]
@@ -48,7 +48,7 @@ round_robin = [2, 2]
 tune = 37
 
 [[region]]
-file = "samples/upright-bass/upright_27_v1_1.wav"
+file = "samples/upright-bass/upright_27_v1_1.flac"
 root = 27
 keys = [26, 28]
 velocity = [1, 32]
@@ -56,7 +56,7 @@ round_robin = [1, 2]
 tune = 18
 
 [[region]]
-file = "samples/upright-bass/upright_27_v1_2.wav"
+file = "samples/upright-bass/upright_27_v1_2.flac"
 root = 27
 keys = [26, 28]
 velocity = [1, 32]
@@ -64,7 +64,7 @@ round_robin = [2, 2]
 tune = 19
 
 [[region]]
-file = "samples/upright-bass/upright_30_v1_1.wav"
+file = "samples/upright-bass/upright_30_v1_1.flac"
 root = 30
 keys = [29, 31]
 velocity = [1, 32]
@@ -72,14 +72,14 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/upright-bass/upright_30_v1_2.wav"
+file = "samples/upright-bass/upright_30_v1_2.flac"
 root = 30
 keys = [29, 31]
 velocity = [1, 32]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_33_v1_1.wav"
+file = "samples/upright-bass/upright_33_v1_1.flac"
 root = 33
 keys = [32, 34]
 velocity = [1, 32]
@@ -87,7 +87,7 @@ round_robin = [1, 2]
 tune = 5
 
 [[region]]
-file = "samples/upright-bass/upright_33_v1_2.wav"
+file = "samples/upright-bass/upright_33_v1_2.flac"
 root = 33
 keys = [32, 34]
 velocity = [1, 32]
@@ -95,7 +95,7 @@ round_robin = [2, 2]
 tune = 9
 
 [[region]]
-file = "samples/upright-bass/upright_36_v1_1.wav"
+file = "samples/upright-bass/upright_36_v1_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [1, 32]
@@ -103,7 +103,7 @@ round_robin = [1, 2]
 tune = 9
 
 [[region]]
-file = "samples/upright-bass/upright_36_v1_2.wav"
+file = "samples/upright-bass/upright_36_v1_2.flac"
 root = 36
 keys = [35, 37]
 velocity = [1, 32]
@@ -111,7 +111,7 @@ round_robin = [2, 2]
 tune = 11
 
 [[region]]
-file = "samples/upright-bass/upright_39_v1_1.wav"
+file = "samples/upright-bass/upright_39_v1_1.flac"
 root = 39
 keys = [38, 40]
 velocity = [1, 32]
@@ -119,7 +119,7 @@ round_robin = [1, 2]
 tune = 5
 
 [[region]]
-file = "samples/upright-bass/upright_39_v1_2.wav"
+file = "samples/upright-bass/upright_39_v1_2.flac"
 root = 39
 keys = [38, 40]
 velocity = [1, 32]
@@ -127,14 +127,14 @@ round_robin = [2, 2]
 tune = 5
 
 [[region]]
-file = "samples/upright-bass/upright_42_v1_1.wav"
+file = "samples/upright-bass/upright_42_v1_1.flac"
 root = 42
 keys = [41, 43]
 velocity = [1, 32]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_42_v1_2.wav"
+file = "samples/upright-bass/upright_42_v1_2.flac"
 root = 42
 keys = [41, 43]
 velocity = [1, 32]
@@ -142,7 +142,7 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/upright-bass/upright_45_v1_1.wav"
+file = "samples/upright-bass/upright_45_v1_1.flac"
 root = 45
 keys = [44, 46]
 velocity = [1, 32]
@@ -150,7 +150,7 @@ round_robin = [1, 2]
 tune = 6
 
 [[region]]
-file = "samples/upright-bass/upright_45_v1_2.wav"
+file = "samples/upright-bass/upright_45_v1_2.flac"
 root = 45
 keys = [44, 46]
 velocity = [1, 32]
@@ -158,21 +158,21 @@ round_robin = [2, 2]
 tune = 11
 
 [[region]]
-file = "samples/upright-bass/upright_48_v1_1.wav"
+file = "samples/upright-bass/upright_48_v1_1.flac"
 root = 48
 keys = [47, 49]
 velocity = [1, 32]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_48_v1_2.wav"
+file = "samples/upright-bass/upright_48_v1_2.flac"
 root = 48
 keys = [47, 49]
 velocity = [1, 32]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_51_v1_1.wav"
+file = "samples/upright-bass/upright_51_v1_1.flac"
 root = 51
 keys = [50, 52]
 velocity = [1, 32]
@@ -180,7 +180,7 @@ round_robin = [1, 2]
 tune = 17
 
 [[region]]
-file = "samples/upright-bass/upright_51_v1_2.wav"
+file = "samples/upright-bass/upright_51_v1_2.flac"
 root = 51
 keys = [50, 52]
 velocity = [1, 32]
@@ -188,7 +188,7 @@ round_robin = [2, 2]
 tune = 19
 
 [[region]]
-file = "samples/upright-bass/upright_54_v1_1.wav"
+file = "samples/upright-bass/upright_54_v1_1.flac"
 root = 54
 keys = [53, 55]
 velocity = [1, 32]
@@ -196,7 +196,7 @@ round_robin = [1, 2]
 tune = 9
 
 [[region]]
-file = "samples/upright-bass/upright_54_v1_2.wav"
+file = "samples/upright-bass/upright_54_v1_2.flac"
 root = 54
 keys = [53, 55]
 velocity = [1, 32]
@@ -204,7 +204,7 @@ round_robin = [2, 2]
 tune = 10
 
 [[region]]
-file = "samples/upright-bass/upright_57_v1_1.wav"
+file = "samples/upright-bass/upright_57_v1_1.flac"
 root = 57
 keys = [56, 58]
 velocity = [1, 32]
@@ -212,7 +212,7 @@ round_robin = [1, 2]
 tune = 6
 
 [[region]]
-file = "samples/upright-bass/upright_57_v1_2.wav"
+file = "samples/upright-bass/upright_57_v1_2.flac"
 root = 57
 keys = [56, 58]
 velocity = [1, 32]
@@ -220,7 +220,7 @@ round_robin = [2, 2]
 tune = 7
 
 [[region]]
-file = "samples/upright-bass/upright_60_v1_1.wav"
+file = "samples/upright-bass/upright_60_v1_1.flac"
 root = 60
 keys = [59, 62]
 velocity = [1, 32]
@@ -228,7 +228,7 @@ round_robin = [1, 2]
 tune = 20
 
 [[region]]
-file = "samples/upright-bass/upright_60_v1_2.wav"
+file = "samples/upright-bass/upright_60_v1_2.flac"
 root = 60
 keys = [59, 62]
 velocity = [1, 32]
@@ -236,7 +236,7 @@ round_robin = [2, 2]
 tune = 18
 
 [[region]]
-file = "samples/upright-bass/upright_21_v2_1.wav"
+file = "samples/upright-bass/upright_21_v2_1.flac"
 root = 21
 keys = [19, 22]
 velocity = [33, 64]
@@ -244,7 +244,7 @@ round_robin = [1, 2]
 tune = -16
 
 [[region]]
-file = "samples/upright-bass/upright_21_v2_2.wav"
+file = "samples/upright-bass/upright_21_v2_2.flac"
 root = 21
 keys = [19, 22]
 velocity = [33, 64]
@@ -252,7 +252,7 @@ round_robin = [2, 2]
 tune = -16
 
 [[region]]
-file = "samples/upright-bass/upright_24_v2_1.wav"
+file = "samples/upright-bass/upright_24_v2_1.flac"
 root = 24
 keys = [23, 25]
 velocity = [33, 64]
@@ -260,7 +260,7 @@ round_robin = [1, 2]
 tune = 33
 
 [[region]]
-file = "samples/upright-bass/upright_24_v2_2.wav"
+file = "samples/upright-bass/upright_24_v2_2.flac"
 root = 24
 keys = [23, 25]
 velocity = [33, 64]
@@ -268,7 +268,7 @@ round_robin = [2, 2]
 tune = 33
 
 [[region]]
-file = "samples/upright-bass/upright_27_v2_1.wav"
+file = "samples/upright-bass/upright_27_v2_1.flac"
 root = 27
 keys = [26, 28]
 velocity = [33, 64]
@@ -276,7 +276,7 @@ round_robin = [1, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_27_v2_2.wav"
+file = "samples/upright-bass/upright_27_v2_2.flac"
 root = 27
 keys = [26, 28]
 velocity = [33, 64]
@@ -284,7 +284,7 @@ round_robin = [2, 2]
 tune = 16
 
 [[region]]
-file = "samples/upright-bass/upright_30_v2_1.wav"
+file = "samples/upright-bass/upright_30_v2_1.flac"
 root = 30
 keys = [29, 31]
 velocity = [33, 64]
@@ -292,7 +292,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/upright-bass/upright_30_v2_2.wav"
+file = "samples/upright-bass/upright_30_v2_2.flac"
 root = 30
 keys = [29, 31]
 velocity = [33, 64]
@@ -300,21 +300,21 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/upright-bass/upright_33_v2_1.wav"
+file = "samples/upright-bass/upright_33_v2_1.flac"
 root = 33
 keys = [32, 34]
 velocity = [33, 64]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_33_v2_2.wav"
+file = "samples/upright-bass/upright_33_v2_2.flac"
 root = 33
 keys = [32, 34]
 velocity = [33, 64]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_36_v2_1.wav"
+file = "samples/upright-bass/upright_36_v2_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [33, 64]
@@ -322,7 +322,7 @@ round_robin = [1, 2]
 tune = 4
 
 [[region]]
-file = "samples/upright-bass/upright_36_v2_2.wav"
+file = "samples/upright-bass/upright_36_v2_2.flac"
 root = 36
 keys = [35, 37]
 velocity = [33, 64]
@@ -330,7 +330,7 @@ round_robin = [2, 2]
 tune = 7
 
 [[region]]
-file = "samples/upright-bass/upright_39_v2_1.wav"
+file = "samples/upright-bass/upright_39_v2_1.flac"
 root = 39
 keys = [38, 40]
 velocity = [33, 64]
@@ -338,7 +338,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/upright-bass/upright_39_v2_2.wav"
+file = "samples/upright-bass/upright_39_v2_2.flac"
 root = 39
 keys = [38, 40]
 velocity = [33, 64]
@@ -346,7 +346,7 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/upright-bass/upright_42_v2_1.wav"
+file = "samples/upright-bass/upright_42_v2_1.flac"
 root = 42
 keys = [41, 43]
 velocity = [33, 64]
@@ -354,7 +354,7 @@ round_robin = [1, 2]
 tune = -6
 
 [[region]]
-file = "samples/upright-bass/upright_42_v2_2.wav"
+file = "samples/upright-bass/upright_42_v2_2.flac"
 root = 42
 keys = [41, 43]
 velocity = [33, 64]
@@ -362,7 +362,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/upright-bass/upright_45_v2_1.wav"
+file = "samples/upright-bass/upright_45_v2_1.flac"
 root = 45
 keys = [44, 46]
 velocity = [33, 64]
@@ -370,7 +370,7 @@ round_robin = [1, 2]
 tune = 13
 
 [[region]]
-file = "samples/upright-bass/upright_45_v2_2.wav"
+file = "samples/upright-bass/upright_45_v2_2.flac"
 root = 45
 keys = [44, 46]
 velocity = [33, 64]
@@ -378,21 +378,21 @@ round_robin = [2, 2]
 tune = 15
 
 [[region]]
-file = "samples/upright-bass/upright_48_v2_1.wav"
+file = "samples/upright-bass/upright_48_v2_1.flac"
 root = 48
 keys = [47, 49]
 velocity = [33, 64]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_48_v2_2.wav"
+file = "samples/upright-bass/upright_48_v2_2.flac"
 root = 48
 keys = [47, 49]
 velocity = [33, 64]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_51_v2_1.wav"
+file = "samples/upright-bass/upright_51_v2_1.flac"
 root = 51
 keys = [50, 52]
 velocity = [33, 64]
@@ -400,7 +400,7 @@ round_robin = [1, 2]
 tune = 13
 
 [[region]]
-file = "samples/upright-bass/upright_51_v2_2.wav"
+file = "samples/upright-bass/upright_51_v2_2.flac"
 root = 51
 keys = [50, 52]
 velocity = [33, 64]
@@ -408,7 +408,7 @@ round_robin = [2, 2]
 tune = 13
 
 [[region]]
-file = "samples/upright-bass/upright_54_v2_1.wav"
+file = "samples/upright-bass/upright_54_v2_1.flac"
 root = 54
 keys = [53, 55]
 velocity = [33, 64]
@@ -416,7 +416,7 @@ round_robin = [1, 2]
 tune = 3
 
 [[region]]
-file = "samples/upright-bass/upright_54_v2_2.wav"
+file = "samples/upright-bass/upright_54_v2_2.flac"
 root = 54
 keys = [53, 55]
 velocity = [33, 64]
@@ -424,7 +424,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/upright-bass/upright_57_v2_1.wav"
+file = "samples/upright-bass/upright_57_v2_1.flac"
 root = 57
 keys = [56, 58]
 velocity = [33, 64]
@@ -432,7 +432,7 @@ round_robin = [1, 2]
 tune = 10
 
 [[region]]
-file = "samples/upright-bass/upright_57_v2_2.wav"
+file = "samples/upright-bass/upright_57_v2_2.flac"
 root = 57
 keys = [56, 58]
 velocity = [33, 64]
@@ -440,7 +440,7 @@ round_robin = [2, 2]
 tune = 9
 
 [[region]]
-file = "samples/upright-bass/upright_60_v2_1.wav"
+file = "samples/upright-bass/upright_60_v2_1.flac"
 root = 60
 keys = [59, 62]
 velocity = [33, 64]
@@ -448,7 +448,7 @@ round_robin = [1, 2]
 tune = 15
 
 [[region]]
-file = "samples/upright-bass/upright_60_v2_2.wav"
+file = "samples/upright-bass/upright_60_v2_2.flac"
 root = 60
 keys = [59, 62]
 velocity = [33, 64]
@@ -456,7 +456,7 @@ round_robin = [2, 2]
 tune = 14
 
 [[region]]
-file = "samples/upright-bass/upright_21_v3_1.wav"
+file = "samples/upright-bass/upright_21_v3_1.flac"
 root = 21
 keys = [19, 22]
 velocity = [65, 96]
@@ -464,7 +464,7 @@ round_robin = [1, 2]
 tune = -22
 
 [[region]]
-file = "samples/upright-bass/upright_21_v3_2.wav"
+file = "samples/upright-bass/upright_21_v3_2.flac"
 root = 21
 keys = [19, 22]
 velocity = [65, 96]
@@ -472,7 +472,7 @@ round_robin = [2, 2]
 tune = -25
 
 [[region]]
-file = "samples/upright-bass/upright_24_v3_1.wav"
+file = "samples/upright-bass/upright_24_v3_1.flac"
 root = 24
 keys = [23, 25]
 velocity = [65, 96]
@@ -480,7 +480,7 @@ round_robin = [1, 2]
 tune = 25
 
 [[region]]
-file = "samples/upright-bass/upright_24_v3_2.wav"
+file = "samples/upright-bass/upright_24_v3_2.flac"
 root = 24
 keys = [23, 25]
 velocity = [65, 96]
@@ -488,7 +488,7 @@ round_robin = [2, 2]
 tune = 22
 
 [[region]]
-file = "samples/upright-bass/upright_27_v3_1.wav"
+file = "samples/upright-bass/upright_27_v3_1.flac"
 root = 27
 keys = [26, 28]
 velocity = [65, 96]
@@ -496,7 +496,7 @@ round_robin = [1, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_27_v3_2.wav"
+file = "samples/upright-bass/upright_27_v3_2.flac"
 root = 27
 keys = [26, 28]
 velocity = [65, 96]
@@ -504,7 +504,7 @@ round_robin = [2, 2]
 tune = 16
 
 [[region]]
-file = "samples/upright-bass/upright_30_v3_1.wav"
+file = "samples/upright-bass/upright_30_v3_1.flac"
 root = 30
 keys = [29, 31]
 velocity = [65, 96]
@@ -512,7 +512,7 @@ round_robin = [1, 2]
 tune = -5
 
 [[region]]
-file = "samples/upright-bass/upright_30_v3_2.wav"
+file = "samples/upright-bass/upright_30_v3_2.flac"
 root = 30
 keys = [29, 31]
 velocity = [65, 96]
@@ -520,7 +520,7 @@ round_robin = [2, 2]
 tune = -8
 
 [[region]]
-file = "samples/upright-bass/upright_33_v3_1.wav"
+file = "samples/upright-bass/upright_33_v3_1.flac"
 root = 33
 keys = [32, 34]
 velocity = [65, 96]
@@ -528,7 +528,7 @@ round_robin = [1, 2]
 tune = -2
 
 [[region]]
-file = "samples/upright-bass/upright_33_v3_2.wav"
+file = "samples/upright-bass/upright_33_v3_2.flac"
 root = 33
 keys = [32, 34]
 velocity = [65, 96]
@@ -536,7 +536,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/upright-bass/upright_36_v3_1.wav"
+file = "samples/upright-bass/upright_36_v3_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [65, 96]
@@ -544,7 +544,7 @@ round_robin = [1, 2]
 tune = 3
 
 [[region]]
-file = "samples/upright-bass/upright_36_v3_2.wav"
+file = "samples/upright-bass/upright_36_v3_2.flac"
 root = 36
 keys = [35, 37]
 velocity = [65, 96]
@@ -552,7 +552,7 @@ round_robin = [2, 2]
 tune = 10
 
 [[region]]
-file = "samples/upright-bass/upright_39_v3_1.wav"
+file = "samples/upright-bass/upright_39_v3_1.flac"
 root = 39
 keys = [38, 40]
 velocity = [65, 96]
@@ -560,7 +560,7 @@ round_robin = [1, 2]
 tune = -10
 
 [[region]]
-file = "samples/upright-bass/upright_39_v3_2.wav"
+file = "samples/upright-bass/upright_39_v3_2.flac"
 root = 39
 keys = [38, 40]
 velocity = [65, 96]
@@ -568,7 +568,7 @@ round_robin = [2, 2]
 tune = -11
 
 [[region]]
-file = "samples/upright-bass/upright_42_v3_1.wav"
+file = "samples/upright-bass/upright_42_v3_1.flac"
 root = 42
 keys = [41, 43]
 velocity = [65, 96]
@@ -576,7 +576,7 @@ round_robin = [1, 2]
 tune = -7
 
 [[region]]
-file = "samples/upright-bass/upright_42_v3_2.wav"
+file = "samples/upright-bass/upright_42_v3_2.flac"
 root = 42
 keys = [41, 43]
 velocity = [65, 96]
@@ -584,7 +584,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/upright-bass/upright_45_v3_1.wav"
+file = "samples/upright-bass/upright_45_v3_1.flac"
 root = 45
 keys = [44, 46]
 velocity = [65, 96]
@@ -592,7 +592,7 @@ round_robin = [1, 2]
 tune = 8
 
 [[region]]
-file = "samples/upright-bass/upright_45_v3_2.wav"
+file = "samples/upright-bass/upright_45_v3_2.flac"
 root = 45
 keys = [44, 46]
 velocity = [65, 96]
@@ -600,7 +600,7 @@ round_robin = [2, 2]
 tune = 5
 
 [[region]]
-file = "samples/upright-bass/upright_48_v3_1.wav"
+file = "samples/upright-bass/upright_48_v3_1.flac"
 root = 48
 keys = [47, 49]
 velocity = [65, 96]
@@ -608,7 +608,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/upright-bass/upright_48_v3_2.wav"
+file = "samples/upright-bass/upright_48_v3_2.flac"
 root = 48
 keys = [47, 49]
 velocity = [65, 96]
@@ -616,7 +616,7 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/upright-bass/upright_51_v3_1.wav"
+file = "samples/upright-bass/upright_51_v3_1.flac"
 root = 51
 keys = [50, 52]
 velocity = [65, 96]
@@ -624,7 +624,7 @@ round_robin = [1, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_51_v3_2.wav"
+file = "samples/upright-bass/upright_51_v3_2.flac"
 root = 51
 keys = [50, 52]
 velocity = [65, 96]
@@ -632,21 +632,21 @@ round_robin = [2, 2]
 tune = 11
 
 [[region]]
-file = "samples/upright-bass/upright_54_v3_1.wav"
+file = "samples/upright-bass/upright_54_v3_1.flac"
 root = 54
 keys = [53, 55]
 velocity = [65, 96]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_54_v3_2.wav"
+file = "samples/upright-bass/upright_54_v3_2.flac"
 root = 54
 keys = [53, 55]
 velocity = [65, 96]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_57_v3_1.wav"
+file = "samples/upright-bass/upright_57_v3_1.flac"
 root = 57
 keys = [56, 58]
 velocity = [65, 96]
@@ -654,7 +654,7 @@ round_robin = [1, 2]
 tune = 11
 
 [[region]]
-file = "samples/upright-bass/upright_57_v3_2.wav"
+file = "samples/upright-bass/upright_57_v3_2.flac"
 root = 57
 keys = [56, 58]
 velocity = [65, 96]
@@ -662,7 +662,7 @@ round_robin = [2, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_60_v3_1.wav"
+file = "samples/upright-bass/upright_60_v3_1.flac"
 root = 60
 keys = [59, 62]
 velocity = [65, 96]
@@ -670,7 +670,7 @@ round_robin = [1, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_60_v3_2.wav"
+file = "samples/upright-bass/upright_60_v3_2.flac"
 root = 60
 keys = [59, 62]
 velocity = [65, 96]
@@ -678,7 +678,7 @@ round_robin = [2, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_21_v4_1.wav"
+file = "samples/upright-bass/upright_21_v4_1.flac"
 root = 21
 keys = [19, 22]
 velocity = [97, 127]
@@ -686,7 +686,7 @@ round_robin = [1, 2]
 tune = -25
 
 [[region]]
-file = "samples/upright-bass/upright_21_v4_2.wav"
+file = "samples/upright-bass/upright_21_v4_2.flac"
 root = 21
 keys = [19, 22]
 velocity = [97, 127]
@@ -694,7 +694,7 @@ round_robin = [2, 2]
 tune = -28
 
 [[region]]
-file = "samples/upright-bass/upright_24_v4_1.wav"
+file = "samples/upright-bass/upright_24_v4_1.flac"
 root = 24
 keys = [23, 25]
 velocity = [97, 127]
@@ -702,7 +702,7 @@ round_robin = [1, 2]
 tune = 23
 
 [[region]]
-file = "samples/upright-bass/upright_24_v4_2.wav"
+file = "samples/upright-bass/upright_24_v4_2.flac"
 root = 24
 keys = [23, 25]
 velocity = [97, 127]
@@ -710,7 +710,7 @@ round_robin = [2, 2]
 tune = 25
 
 [[region]]
-file = "samples/upright-bass/upright_27_v4_1.wav"
+file = "samples/upright-bass/upright_27_v4_1.flac"
 root = 27
 keys = [26, 28]
 velocity = [97, 127]
@@ -718,7 +718,7 @@ round_robin = [1, 2]
 tune = 13
 
 [[region]]
-file = "samples/upright-bass/upright_27_v4_2.wav"
+file = "samples/upright-bass/upright_27_v4_2.flac"
 root = 27
 keys = [26, 28]
 velocity = [97, 127]
@@ -726,7 +726,7 @@ round_robin = [2, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_30_v4_1.wav"
+file = "samples/upright-bass/upright_30_v4_1.flac"
 root = 30
 keys = [29, 31]
 velocity = [97, 127]
@@ -734,7 +734,7 @@ round_robin = [1, 2]
 tune = -8
 
 [[region]]
-file = "samples/upright-bass/upright_30_v4_2.wav"
+file = "samples/upright-bass/upright_30_v4_2.flac"
 root = 30
 keys = [29, 31]
 velocity = [97, 127]
@@ -742,7 +742,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/upright-bass/upright_33_v4_1.wav"
+file = "samples/upright-bass/upright_33_v4_1.flac"
 root = 33
 keys = [32, 34]
 velocity = [97, 127]
@@ -750,7 +750,7 @@ round_robin = [1, 2]
 tune = -5
 
 [[region]]
-file = "samples/upright-bass/upright_33_v4_2.wav"
+file = "samples/upright-bass/upright_33_v4_2.flac"
 root = 33
 keys = [32, 34]
 velocity = [97, 127]
@@ -758,7 +758,7 @@ round_robin = [2, 2]
 tune = -10
 
 [[region]]
-file = "samples/upright-bass/upright_36_v4_1.wav"
+file = "samples/upright-bass/upright_36_v4_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [97, 127]
@@ -766,7 +766,7 @@ round_robin = [1, 2]
 tune = 5
 
 [[region]]
-file = "samples/upright-bass/upright_36_v4_2.wav"
+file = "samples/upright-bass/upright_36_v4_2.flac"
 root = 36
 keys = [35, 37]
 velocity = [97, 127]
@@ -774,7 +774,7 @@ round_robin = [2, 2]
 tune = 9
 
 [[region]]
-file = "samples/upright-bass/upright_39_v4_1.wav"
+file = "samples/upright-bass/upright_39_v4_1.flac"
 root = 39
 keys = [38, 40]
 velocity = [97, 127]
@@ -782,7 +782,7 @@ round_robin = [1, 2]
 tune = -13
 
 [[region]]
-file = "samples/upright-bass/upright_39_v4_2.wav"
+file = "samples/upright-bass/upright_39_v4_2.flac"
 root = 39
 keys = [38, 40]
 velocity = [97, 127]
@@ -790,21 +790,21 @@ round_robin = [2, 2]
 tune = -15
 
 [[region]]
-file = "samples/upright-bass/upright_42_v4_1.wav"
+file = "samples/upright-bass/upright_42_v4_1.flac"
 root = 42
 keys = [41, 43]
 velocity = [97, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_42_v4_2.wav"
+file = "samples/upright-bass/upright_42_v4_2.flac"
 root = 42
 keys = [41, 43]
 velocity = [97, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_45_v4_1.wav"
+file = "samples/upright-bass/upright_45_v4_1.flac"
 root = 45
 keys = [44, 46]
 velocity = [97, 127]
@@ -812,7 +812,7 @@ round_robin = [1, 2]
 tune = 4
 
 [[region]]
-file = "samples/upright-bass/upright_45_v4_2.wav"
+file = "samples/upright-bass/upright_45_v4_2.flac"
 root = 45
 keys = [44, 46]
 velocity = [97, 127]
@@ -820,7 +820,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/upright-bass/upright_48_v4_1.wav"
+file = "samples/upright-bass/upright_48_v4_1.flac"
 root = 48
 keys = [47, 49]
 velocity = [97, 127]
@@ -828,7 +828,7 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/upright-bass/upright_48_v4_2.wav"
+file = "samples/upright-bass/upright_48_v4_2.flac"
 root = 48
 keys = [47, 49]
 velocity = [97, 127]
@@ -836,7 +836,7 @@ round_robin = [2, 2]
 tune = -4
 
 [[region]]
-file = "samples/upright-bass/upright_51_v4_1.wav"
+file = "samples/upright-bass/upright_51_v4_1.flac"
 root = 51
 keys = [50, 52]
 velocity = [97, 127]
@@ -844,7 +844,7 @@ round_robin = [1, 2]
 tune = 14
 
 [[region]]
-file = "samples/upright-bass/upright_51_v4_2.wav"
+file = "samples/upright-bass/upright_51_v4_2.flac"
 root = 51
 keys = [50, 52]
 velocity = [97, 127]
@@ -852,7 +852,7 @@ round_robin = [2, 2]
 tune = 16
 
 [[region]]
-file = "samples/upright-bass/upright_54_v4_1.wav"
+file = "samples/upright-bass/upright_54_v4_1.flac"
 root = 54
 keys = [53, 55]
 velocity = [97, 127]
@@ -860,14 +860,14 @@ round_robin = [1, 2]
 tune = 2
 
 [[region]]
-file = "samples/upright-bass/upright_54_v4_2.wav"
+file = "samples/upright-bass/upright_54_v4_2.flac"
 root = 54
 keys = [53, 55]
 velocity = [97, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/upright-bass/upright_57_v4_1.wav"
+file = "samples/upright-bass/upright_57_v4_1.flac"
 root = 57
 keys = [56, 58]
 velocity = [97, 127]
@@ -875,7 +875,7 @@ round_robin = [1, 2]
 tune = 12
 
 [[region]]
-file = "samples/upright-bass/upright_57_v4_2.wav"
+file = "samples/upright-bass/upright_57_v4_2.flac"
 root = 57
 keys = [56, 58]
 velocity = [97, 127]
@@ -883,7 +883,7 @@ round_robin = [2, 2]
 tune = 13
 
 [[region]]
-file = "samples/upright-bass/upright_60_v4_1.wav"
+file = "samples/upright-bass/upright_60_v4_1.flac"
 root = 60
 keys = [59, 62]
 velocity = [97, 127]
@@ -891,7 +891,7 @@ round_robin = [1, 2]
 tune = -25
 
 [[region]]
-file = "samples/upright-bass/upright_60_v4_2.wav"
+file = "samples/upright-bass/upright_60_v4_2.flac"
 root = 60
 keys = [59, 62]
 velocity = [97, 127]

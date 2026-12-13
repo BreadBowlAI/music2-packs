@@ -1,0 +1,896 @@
+# Written by tools/pack.py from the mixed recordings of Wilkinson Audio's Naked Drums (CC BY 4.0).
+# Every velocity layer and every take (round robin) of the source is kept; turns = "key", so each drum
+# takes its own turns. Layer volumes: each layer starts 2 to 2.5 dB above where the one under it ends;
+# within a layer each take is moved 60 % of the way to the layer's mean loudness, so takes still differ a little.
+# level: a 16-bar pop groove plays with its peaks under -3 dBFS (at about -25 LUFS: drums peak high, so the
+# peak rule, not the other packs' -22 LUFS, sets it). Every instrument here has the same level and volumes.
+label = "Acoustic Snare"
+category = "Drums"
+description = "The kit's snare on D2 (38), a side stick on C#2 (37) and a second snare on E2 (40), for a track of their own"
+tags = ["drums", "snare", "acoustic"]
+engine = "std:sampler"
+mode = "oneshot"
+level = 0
+velocity = 1
+voices = 16
+turns = "key"
+
+# 37: side-stick
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_01.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [1, 10]
+volume = 0.3
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_02.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [2, 10]
+volume = -0.5
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_03.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [3, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_04.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [4, 10]
+volume = -0.4
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_05.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [5, 10]
+volume = 0.5
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_06.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [6, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_07.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [7, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_08.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [8, 10]
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_09.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [9, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/side-stick/side-stick_v1_10.flac"
+root = 37
+keys = [37, 37]
+velocity = [1, 127]
+round_robin = [10, 10]
+volume = 0.3
+
+# 38: snare
+
+[[region]]
+file = "samples/snare/snare_v1_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [1, 10]
+volume = -8.8
+
+[[region]]
+file = "samples/snare/snare_v1_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [2, 10]
+volume = -6.9
+
+[[region]]
+file = "samples/snare/snare_v1_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [3, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v1_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [4, 10]
+volume = -6.2
+
+[[region]]
+file = "samples/snare/snare_v1_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [5, 10]
+volume = -6.7
+
+[[region]]
+file = "samples/snare/snare_v1_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [6, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v1_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [7, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v1_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [8, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v1_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [9, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v1_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [1, 27]
+round_robin = [10, 10]
+volume = -5.5
+
+[[region]]
+file = "samples/snare/snare_v2_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [1, 10]
+volume = -5.8
+
+[[region]]
+file = "samples/snare/snare_v2_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [2, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v2_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [3, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v2_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [4, 10]
+volume = -6.4
+
+[[region]]
+file = "samples/snare/snare_v2_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [5, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v2_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [6, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare/snare_v2_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [7, 10]
+volume = -7.4
+
+[[region]]
+file = "samples/snare/snare_v2_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [8, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v2_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [9, 10]
+volume = -6.5
+
+[[region]]
+file = "samples/snare/snare_v2_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [28, 52]
+round_robin = [10, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare/snare_v3_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [1, 10]
+volume = -5.3
+
+[[region]]
+file = "samples/snare/snare_v3_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [2, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [3, 10]
+volume = -4.8
+
+[[region]]
+file = "samples/snare/snare_v3_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [4, 10]
+volume = -4.9
+
+[[region]]
+file = "samples/snare/snare_v3_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [5, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [6, 10]
+volume = -5.3
+
+[[region]]
+file = "samples/snare/snare_v3_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [7, 10]
+volume = -5.4
+
+[[region]]
+file = "samples/snare/snare_v3_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [8, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v3_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [9, 10]
+volume = -5.6
+
+[[region]]
+file = "samples/snare/snare_v3_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [53, 77]
+round_robin = [10, 10]
+volume = -5.1
+
+[[region]]
+file = "samples/snare/snare_v4_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [1, 10]
+volume = -2.9
+
+[[region]]
+file = "samples/snare/snare_v4_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [2, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [3, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [4, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/snare/snare_v4_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [5, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [6, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [7, 10]
+volume = -3.2
+
+[[region]]
+file = "samples/snare/snare_v4_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [8, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [9, 10]
+volume = -3.3
+
+[[region]]
+file = "samples/snare/snare_v4_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [78, 102]
+round_robin = [10, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/snare/snare_v5_01.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [1, 10]
+
+[[region]]
+file = "samples/snare/snare_v5_02.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [2, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_03.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [3, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/snare/snare_v5_04.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [4, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare/snare_v5_05.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [5, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare/snare_v5_06.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [6, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_07.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [7, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare/snare_v5_08.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [8, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/snare/snare_v5_09.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/snare/snare_v5_10.flac"
+root = 38
+keys = [38, 38]
+velocity = [103, 127]
+round_robin = [10, 10]
+volume = 0.2
+
+# 40: snare-2
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [1, 10]
+volume = -8
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [2, 10]
+volume = -6.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [3, 10]
+volume = -7.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [4, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [5, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [6, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [7, 10]
+volume = -7.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [8, 10]
+volume = -5.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [9, 10]
+volume = -6.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v1_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [1, 27]
+round_robin = [10, 10]
+volume = -7.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [1, 10]
+volume = -6
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [2, 10]
+volume = -3.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [3, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [4, 10]
+volume = -3.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [5, 10]
+volume = -5.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [6, 10]
+volume = -4.4
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [7, 10]
+volume = -4.5
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [8, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [9, 10]
+volume = -3.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v2_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [28, 52]
+round_robin = [10, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [1, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [2, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [3, 10]
+volume = -4.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [4, 10]
+volume = -3.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [5, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [6, 10]
+volume = -3.8
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [7, 10]
+volume = -4.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [8, 10]
+volume = -4.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [9, 10]
+volume = -4
+
+[[region]]
+file = "samples/snare-2/snare-2_v3_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [53, 77]
+round_robin = [10, 10]
+volume = -3.9
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [1, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [2, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [3, 10]
+volume = -3.4
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [4, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [5, 10]
+volume = -2.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [6, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [7, 10]
+volume = -2.6
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [8, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [9, 10]
+volume = -3
+
+[[region]]
+file = "samples/snare-2/snare-2_v4_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [78, 102]
+round_robin = [10, 10]
+volume = -2.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_01.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [1, 10]
+volume = -0.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_02.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [2, 10]
+volume = -0.3
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_03.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [3, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_04.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [4, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_05.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [5, 10]
+volume = -0.1
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_06.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [6, 10]
+volume = 0.2
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_07.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [7, 10]
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_08.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [8, 10]
+volume = 0.7
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_09.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [9, 10]
+
+[[region]]
+file = "samples/snare-2/snare-2_v5_10.flac"
+root = 40
+keys = [40, 40]
+velocity = [103, 127]
+round_robin = [10, 10]

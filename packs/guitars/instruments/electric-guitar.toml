@@ -16,80 +16,80 @@ voices = 24
 turns = "key"
 
 [[region]]
-file = "samples/electric-guitar/electric_C2_s1_soft_1.wav"
+file = "samples/electric-guitar/electric_C2_s1_soft_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [1, 72]
 tune = -5
 
 [[region]]
-file = "samples/electric-guitar/electric_E2_s1_soft_1.wav"
+file = "samples/electric-guitar/electric_E2_s1_soft_1.flac"
 root = 40
 keys = [38, 40]
 velocity = [1, 72]
 tune = 5
 
 [[region]]
-file = "samples/electric-guitar/electric_F2_s1_soft_1.wav"
+file = "samples/electric-guitar/electric_F2_s1_soft_1.flac"
 root = 41
 keys = [41, 42]
 velocity = [1, 72]
 
 [[region]]
-file = "samples/electric-guitar/electric_A2_s2_soft_1.wav"
+file = "samples/electric-guitar/electric_A2_s2_soft_1.flac"
 root = 45
 keys = [43, 46]
 velocity = [1, 72]
 tune = 16
 
 [[region]]
-file = "samples/electric-guitar/electric_C3_s2_soft_1.wav"
+file = "samples/electric-guitar/electric_C3_s2_soft_1.flac"
 root = 48
 keys = [47, 48]
 velocity = [1, 72]
 
 [[region]]
-file = "samples/electric-guitar/electric_D3_s3_soft_1.wav"
+file = "samples/electric-guitar/electric_D3_s3_soft_1.flac"
 root = 50
 keys = [49, 50]
 velocity = [1, 72]
 tune = 4
 
 [[region]]
-file = "samples/electric-guitar/electric_E3_s3_soft_1.wav"
+file = "samples/electric-guitar/electric_E3_s3_soft_1.flac"
 root = 52
 keys = [51, 53]
 velocity = [1, 72]
 
 [[region]]
-file = "samples/electric-guitar/electric_G3_s4_soft_1.wav"
+file = "samples/electric-guitar/electric_G3_s4_soft_1.flac"
 root = 55
 keys = [54, 56]
 velocity = [1, 72]
 tune = 3
 
 [[region]]
-file = "samples/electric-guitar/electric_B3_s5_soft_1.wav"
+file = "samples/electric-guitar/electric_B3_s5_soft_1.flac"
 root = 59
 keys = [57, 59]
 velocity = [1, 72]
 tune = -4
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs4_s5_soft_1.wav"
+file = "samples/electric-guitar/electric_Cs4_s5_soft_1.flac"
 root = 61
 keys = [60, 62]
 velocity = [1, 72]
 tune = -3
 
 [[region]]
-file = "samples/electric-guitar/electric_E4_s6_soft_1.wav"
+file = "samples/electric-guitar/electric_E4_s6_soft_1.flac"
 root = 64
 keys = [63, 65]
 velocity = [1, 72]
 
 [[region]]
-file = "samples/electric-guitar/electric_G4_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_G4_s6_hard_1.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 72]
@@ -97,7 +97,7 @@ round_robin = [1, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_G4_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_G4_s6_hard_2.flac"
 root = 67
 keys = [66, 68]
 velocity = [1, 72]
@@ -105,7 +105,7 @@ round_robin = [2, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_B4_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_B4_s6_hard_1.flac"
 root = 71
 keys = [69, 71]
 velocity = [1, 72]
@@ -113,7 +113,7 @@ round_robin = [1, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_B4_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_B4_s6_hard_2.flac"
 root = 71
 keys = [69, 71]
 velocity = [1, 72]
@@ -121,20 +121,20 @@ round_robin = [2, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_C5_s6_soft_1.wav"
+file = "samples/electric-guitar/electric_C5_s6_soft_1.flac"
 root = 72
 keys = [72, 72]
 velocity = [1, 72]
 
 [[region]]
-file = "samples/electric-guitar/electric_D5_s6_soft_1.wav"
+file = "samples/electric-guitar/electric_D5_s6_soft_1.flac"
 root = 74
 keys = [73, 75]
 velocity = [1, 72]
 tune = -5
 
 [[region]]
-file = "samples/electric-guitar/electric_F5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_F5_s6_hard_1.flac"
 root = 77
 keys = [76, 78]
 velocity = [1, 72]
@@ -142,7 +142,7 @@ round_robin = [1, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_F5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_F5_s6_hard_2.flac"
 root = 77
 keys = [76, 78]
 velocity = [1, 72]
@@ -151,7 +151,7 @@ tune = -3
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_Gs5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_Gs5_s6_hard_1.flac"
 root = 80
 keys = [79, 80]
 velocity = [1, 72]
@@ -159,7 +159,7 @@ round_robin = [1, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_Gs5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_Gs5_s6_hard_2.flac"
 root = 80
 keys = [79, 80]
 velocity = [1, 72]
@@ -167,7 +167,7 @@ round_robin = [2, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_As5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_As5_s6_hard_1.flac"
 root = 82
 keys = [81, 83]
 velocity = [1, 72]
@@ -176,7 +176,7 @@ tune = -3
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_As5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_As5_s6_hard_2.flac"
 root = 82
 keys = [81, 83]
 velocity = [1, 72]
@@ -184,7 +184,7 @@ round_robin = [2, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs6_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_Cs6_s6_hard_1.flac"
 root = 85
 keys = [84, 87]
 velocity = [1, 72]
@@ -192,7 +192,7 @@ round_robin = [1, 2]
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs6_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_Cs6_s6_hard_2.flac"
 root = 85
 keys = [84, 87]
 velocity = [1, 72]
@@ -201,14 +201,14 @@ tune = 3
 volume = -1.5
 
 [[region]]
-file = "samples/electric-guitar/electric_C2_s1_hard_1.wav"
+file = "samples/electric-guitar/electric_C2_s1_hard_1.flac"
 root = 36
 keys = [35, 37]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_C2_s1_hard_2.wav"
+file = "samples/electric-guitar/electric_C2_s1_hard_2.flac"
 root = 36
 keys = [35, 37]
 velocity = [73, 127]
@@ -216,7 +216,7 @@ round_robin = [2, 2]
 tune = 3
 
 [[region]]
-file = "samples/electric-guitar/electric_E2_s1_hard_1.wav"
+file = "samples/electric-guitar/electric_E2_s1_hard_1.flac"
 root = 40
 keys = [38, 40]
 velocity = [73, 127]
@@ -224,7 +224,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/electric-guitar/electric_E2_s1_hard_2.wav"
+file = "samples/electric-guitar/electric_E2_s1_hard_2.flac"
 root = 40
 keys = [38, 40]
 velocity = [73, 127]
@@ -232,21 +232,21 @@ round_robin = [2, 2]
 tune = -5
 
 [[region]]
-file = "samples/electric-guitar/electric_F2_s1_hard_1.wav"
+file = "samples/electric-guitar/electric_F2_s1_hard_1.flac"
 root = 41
 keys = [41, 42]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_F2_s1_hard_2.wav"
+file = "samples/electric-guitar/electric_F2_s1_hard_2.flac"
 root = 41
 keys = [41, 42]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_A2_s2_hard_1.wav"
+file = "samples/electric-guitar/electric_A2_s2_hard_1.flac"
 root = 45
 keys = [43, 46]
 velocity = [73, 127]
@@ -254,7 +254,7 @@ round_robin = [1, 2]
 tune = -5
 
 [[region]]
-file = "samples/electric-guitar/electric_A2_s2_hard_2.wav"
+file = "samples/electric-guitar/electric_A2_s2_hard_2.flac"
 root = 45
 keys = [43, 46]
 velocity = [73, 127]
@@ -262,35 +262,35 @@ round_robin = [2, 2]
 tune = -4
 
 [[region]]
-file = "samples/electric-guitar/electric_C3_s2_hard_1.wav"
+file = "samples/electric-guitar/electric_C3_s2_hard_1.flac"
 root = 48
 keys = [47, 48]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_C3_s2_hard_2.wav"
+file = "samples/electric-guitar/electric_C3_s2_hard_2.flac"
 root = 48
 keys = [47, 48]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_D3_s3_hard_1.wav"
+file = "samples/electric-guitar/electric_D3_s3_hard_1.flac"
 root = 50
 keys = [49, 50]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_D3_s3_hard_2.wav"
+file = "samples/electric-guitar/electric_D3_s3_hard_2.flac"
 root = 50
 keys = [49, 50]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_E3_s3_hard_1.wav"
+file = "samples/electric-guitar/electric_E3_s3_hard_1.flac"
 root = 52
 keys = [51, 53]
 velocity = [73, 127]
@@ -298,7 +298,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/electric-guitar/electric_E3_s3_hard_2.wav"
+file = "samples/electric-guitar/electric_E3_s3_hard_2.flac"
 root = 52
 keys = [51, 53]
 velocity = [73, 127]
@@ -306,7 +306,7 @@ round_robin = [2, 2]
 tune = -6
 
 [[region]]
-file = "samples/electric-guitar/electric_G3_s4_hard_1.wav"
+file = "samples/electric-guitar/electric_G3_s4_hard_1.flac"
 root = 55
 keys = [54, 56]
 velocity = [73, 127]
@@ -314,7 +314,7 @@ round_robin = [1, 2]
 tune = 5
 
 [[region]]
-file = "samples/electric-guitar/electric_G3_s4_hard_2.wav"
+file = "samples/electric-guitar/electric_G3_s4_hard_2.flac"
 root = 55
 keys = [54, 56]
 velocity = [73, 127]
@@ -322,91 +322,91 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/electric-guitar/electric_B3_s5_hard_1.wav"
+file = "samples/electric-guitar/electric_B3_s5_hard_1.flac"
 root = 59
 keys = [57, 59]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_B3_s5_hard_2.wav"
+file = "samples/electric-guitar/electric_B3_s5_hard_2.flac"
 root = 59
 keys = [57, 59]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs4_s5_hard_1.wav"
+file = "samples/electric-guitar/electric_Cs4_s5_hard_1.flac"
 root = 61
 keys = [60, 62]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs4_s5_hard_2.wav"
+file = "samples/electric-guitar/electric_Cs4_s5_hard_2.flac"
 root = 61
 keys = [60, 62]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_E4_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_E4_s6_hard_1.flac"
 root = 64
 keys = [63, 65]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_E4_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_E4_s6_hard_2.flac"
 root = 64
 keys = [63, 65]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_G4_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_G4_s6_hard_1.flac"
 root = 67
 keys = [66, 68]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_G4_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_G4_s6_hard_2.flac"
 root = 67
 keys = [66, 68]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_B4_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_B4_s6_hard_1.flac"
 root = 71
 keys = [69, 71]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_B4_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_B4_s6_hard_2.flac"
 root = 71
 keys = [69, 71]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_C5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_C5_s6_hard_1.flac"
 root = 72
 keys = [72, 72]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_C5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_C5_s6_hard_2.flac"
 root = 72
 keys = [72, 72]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_D5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_D5_s6_hard_1.flac"
 root = 74
 keys = [73, 75]
 velocity = [73, 127]
@@ -414,7 +414,7 @@ round_robin = [1, 2]
 tune = -4
 
 [[region]]
-file = "samples/electric-guitar/electric_D5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_D5_s6_hard_2.flac"
 root = 74
 keys = [73, 75]
 velocity = [73, 127]
@@ -422,14 +422,14 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/electric-guitar/electric_F5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_F5_s6_hard_1.flac"
 root = 77
 keys = [76, 78]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_F5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_F5_s6_hard_2.flac"
 root = 77
 keys = [76, 78]
 velocity = [73, 127]
@@ -437,21 +437,21 @@ round_robin = [2, 2]
 tune = -3
 
 [[region]]
-file = "samples/electric-guitar/electric_Gs5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_Gs5_s6_hard_1.flac"
 root = 80
 keys = [79, 80]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_Gs5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_Gs5_s6_hard_2.flac"
 root = 80
 keys = [79, 80]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_As5_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_As5_s6_hard_1.flac"
 root = 82
 keys = [81, 83]
 velocity = [73, 127]
@@ -459,21 +459,21 @@ round_robin = [1, 2]
 tune = -3
 
 [[region]]
-file = "samples/electric-guitar/electric_As5_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_As5_s6_hard_2.flac"
 root = 82
 keys = [81, 83]
 velocity = [73, 127]
 round_robin = [2, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs6_s6_hard_1.wav"
+file = "samples/electric-guitar/electric_Cs6_s6_hard_1.flac"
 root = 85
 keys = [84, 87]
 velocity = [73, 127]
 round_robin = [1, 2]
 
 [[region]]
-file = "samples/electric-guitar/electric_Cs6_s6_hard_2.wav"
+file = "samples/electric-guitar/electric_Cs6_s6_hard_2.flac"
 root = 85
 keys = [84, 87]
 velocity = [73, 127]
